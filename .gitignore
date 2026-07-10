@@ -6,11 +6,18 @@ dist/
 wheels/
 *.egg-info
 
+# Personal FitWhiz context
+.env
+profile.md
+.fitwhiz/exercises-media/
+
 # Virtual environments
 .venv
 
 # Beads / Dolt files (added by bd init)
 .dolt/
 *.db
+*.sqlite3-wal
+*.sqlite3-shm
 .beads-credential-key
 .beads/proxieddb/
