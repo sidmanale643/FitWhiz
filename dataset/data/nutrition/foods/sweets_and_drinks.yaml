@@ -1,0 +1,969 @@
+foods:
+  - id: chai_milk_sugar
+    schema_version: "1.0.0"
+    name: "Chai (Tea with Milk and Sugar)"
+    alternate_names: ["Indian Milk Tea", "Masala Chai"]
+    local_names:
+      hi: "चाय"
+      ta: "டீ"
+      te: "చాయ్"
+      bn: "চা"
+      ml: "ചായ"
+    category: sweets_and_drinks
+    subcategory: hot_beverage
+    regions: ["North India", "South India", "West India", "East India"]
+    dietary_tags: [vegetarian, gluten_free, nut_free]
+    allergens: [dairy]
+    preparation:
+      method: boiled
+      food_state: cooked
+      homemade_or_restaurant: homemade
+      description: "Black tea leaves brewed with milk and sugar. Traditional Indian chai typically uses whole milk with 1-2 teaspoons of sugar per cup."
+    standard_serving:
+      description: "1 cup chai"
+      weight_g: 150
+      volume_ml: 150
+      piece_count: 1
+      size_details: "Standard Indian chai cup, 150ml"
+    nutrition_per_100g:
+      energy_kcal: 17
+      protein_g: 0.5
+      carbohydrate_g: 2.8
+      total_fat_g: 0.5
+      saturated_fat_g: 0.3
+      monounsaturated_fat_g: 0.1
+      polyunsaturated_fat_g: 0.03
+      trans_fat_g: null
+      fiber_g: 0
+      total_sugars_g: 2.7
+      added_sugars_g: null
+      sodium_mg: 40
+      cholesterol_mg: null
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 26
+      protein_g: 0.8
+      carbohydrate_g: 4.2
+      total_fat_g: 0.7
+      saturated_fat_g: 0.5
+      monounsaturated_fat_g: 0.2
+      polyunsaturated_fat_g: 0.05
+      trans_fat_g: null
+      fiber_g: 0
+      total_sugars_g: 4.1
+      added_sugars_g: null
+      sodium_mg: 60
+      cholesterol_mg: null
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    recipe:
+      is_recipe_based: true
+      ingredients:
+        - name: "Water"
+          weight_g: 100
+          source_id: null
+        - name: "Milk (whole)"
+          weight_g: 50
+          source_id: null
+        - name: "Sugar"
+          weight_g: 5
+          source_id: null
+        - name: "Tea leaves/dust"
+          weight_g: 2
+          source_id: null
+        - name: "Ginger/cardamom (optional)"
+          weight_g: 1
+          source_id: null
+      oil_used_g: null
+      ghee_used_g: null
+      butter_used_g: null
+      cream_used_g: null
+      sugar_used_g: 5
+      cooked_weight_g: 150
+      calculation_notes: "Typical Indian chai: 2/3 water + 1/3 milk, 1 tsp sugar (5g). Nutrition depends heavily on milk type (whole vs toned) and sugar amount."
+    source_ids: ["fatsecret-chai", "caloriesense-chai"]
+    data_quality:
+      confidence: high
+      method: authoritative
+      is_estimated: false
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Per-100ml values from FatSecret. Actual nutrition varies with milk type, sugar amount, and tea concentration. 4-6 cups daily adds 180-300 kcal."
+    notes: "Most consumed beverage in India. 1 cup (150ml) with milk and 1 tsp sugar provides ~30 kcal. Without sugar: ~20 kcal. Black tea: ~2 kcal. Per-100ml from FatSecret database."
+
+  - id: filter_coffee
+    schema_version: "1.0.0"
+    name: "Filter Coffee (Kaapi)"
+    alternate_names: ["South Indian Coffee", "Kaapi", "Madras Coffee"]
+    local_names:
+      hi: "कॉफ़ी"
+      ta: "காபி"
+      te: "కాఫీ"
+      bn: "কফি"
+      ml: "കാപ്പി"
+    category: sweets_and_drinks
+    subcategory: hot_beverage
+    regions: ["South India", "North India", "West India"]
+    dietary_tags: [vegetarian, gluten_free, nut_free]
+    allergens: [dairy]
+    preparation:
+      method: brewed
+      food_state: cooked
+      homemade_or_restaurant: homemade
+      description: "South Indian filter coffee made with a blend of coffee and chicory, brewed in a traditional metal filter, mixed with hot milk and sugar."
+    standard_serving:
+      description: "1 cup filter coffee"
+      weight_g: 150
+      volume_ml: 150
+      piece_count: 1
+      size_details: "Standard davara/tumbler, 150ml"
+    nutrition_per_100g:
+      energy_kcal: 18
+      protein_g: 0.5
+      carbohydrate_g: 3.0
+      total_fat_g: 0.5
+      saturated_fat_g: 0.3
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 0
+      total_sugars_g: 2.8
+      added_sugars_g: null
+      sodium_mg: 35
+      cholesterol_mg: null
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 27
+      protein_g: 0.8
+      carbohydrate_g: 4.5
+      total_fat_g: 0.8
+      saturated_fat_g: 0.5
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 0
+      total_sugars_g: 4.2
+      added_sugars_g: null
+      sodium_mg: 53
+      cholesterol_mg: null
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    recipe:
+      is_recipe_based: true
+      ingredients:
+        - name: "Water"
+          weight_g: 80
+          source_id: null
+        - name: "Milk (whole)"
+          weight_g: 60
+          source_id: null
+        - name: "Sugar"
+          weight_g: 8
+          source_id: null
+        - name: "Coffee-chicory powder"
+          weight_g: 5
+          source_id: null
+      oil_used_g: null
+      ghee_used_g: null
+      butter_used_g: null
+      cream_used_g: null
+      sugar_used_g: 8
+      cooked_weight_g: 150
+      calculation_notes: "South Indian filter coffee uses more sugar than chai. Coffee-chicory blend (typically 60:40 or 70:30 ratio)."
+    source_ids: ["fatsecret-filter-coffee", "ICMR-NIN-IFCT-2017"]
+    data_quality:
+      confidence: medium
+      method: estimated
+      is_estimated: true
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Recipe-based. Sugar and milk amounts vary widely. Coffee has no calories; all calories from milk and sugar."
+    notes: "South Indian staple. Served in davara-tumbler set. Slightly higher sugar than chai. Calories from milk and sugar."
+
+  - id: coconut_water
+    schema_version: "1.0.0"
+    name: "Coconut Water"
+    alternate_names: ["Nariyal Pani", "Tender Coconut Water"]
+    local_names:
+      hi: "नारियल पानी"
+      ta: "தேங்காய் நீர்"
+      te: "కొబ్బరి నీరు"
+      bn: "নারকেলের পানি"
+      ml: "തേങ്ങാവെള്ളം"
+    category: sweets_and_drinks
+    subcategory: cold_beverage
+    regions: ["South India", "West India", "East India", "North India"]
+    dietary_tags: [vegetarian, vegan, gluten_free, nut_free]
+    allergens: []
+    preparation:
+      method: raw
+      food_state: raw
+      homemade_or_restaurant: street_food
+      description: "Clear liquid from tender green coconut. Natural electrolyte drink, consumed fresh."
+    standard_serving:
+      description: "1 tender coconut"
+      weight_g: 300
+      volume_ml: 300
+      piece_count: 1
+      size_details: "1 tender coconut"
+    nutrition_per_100g:
+      energy_kcal: 19
+      protein_g: 0.7
+      carbohydrate_g: 3.7
+      total_fat_g: 0.2
+      saturated_fat_g: 0.2
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 1.1
+      total_sugars_g: 2.6
+      added_sugars_g: 0
+      sodium_mg: 105
+      cholesterol_mg: 0
+      calcium_mg: 24
+      iron_mg: 0.3
+      magnesium_mg: 25
+      phosphorus_mg: 20
+      potassium_mg: 250
+      zinc_mg: 0.1
+      vitamin_a_mcg: null
+      vitamin_c_mg: 2.4
+      vitamin_b12_mcg: 0
+      folate_mcg: 8
+    nutrition_per_serving:
+      energy_kcal: 57
+      protein_g: 2.1
+      carbohydrate_g: 11.1
+      total_fat_g: 0.6
+      saturated_fat_g: 0.6
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 3.3
+      total_sugars_g: 7.8
+      added_sugars_g: 0
+      sodium_mg: 315
+      cholesterol_mg: 0
+      calcium_mg: 72
+      iron_mg: 0.9
+      magnesium_mg: 75
+      phosphorus_mg: 60
+      potassium_mg: 750
+      zinc_mg: 0.3
+      vitamin_a_mcg: null
+      vitamin_c_mg: 7.2
+      vitamin_b12_mcg: 0
+      folate_mcg: 24
+    recipe: null
+    source_ids: ["USDA-FDC-2024", "ICMR-NIN-IFCT-2017"]
+    data_quality:
+      confidence: high
+      method: authoritative
+      is_estimated: false
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "USDA data for raw coconut water. Nutrition varies with maturity of coconut."
+    notes: "Natural electrolyte drink. Rich in potassium (250mg/100g). Low calorie. Hydrating. Popular summer drink."
+
+  - id: lassi_sweet
+    schema_version: "1.0.0"
+    name: "Sweet Lassi"
+    alternate_names: ["Lassi", "Sweet Yogurt Drink"]
+    local_names:
+      hi: "लस्सी"
+      ta: "லஸ்ஸி"
+      te: "లస్సీ"
+      bn: "লাচ্ছি"
+    category: sweets_and_drinks
+    subcategory: cold_beverage
+    regions: ["North India", "West India", "South India"]
+    dietary_tags: [vegetarian, gluten_free, nut_free]
+    allergens: [dairy]
+    preparation:
+      method: blended
+      food_state: raw
+      homemade_or_restaurant: homemade
+      description: "Sweetened yogurt drink made by blending curd (dahi) with water and sugar. Popular summer cooler in North India."
+    standard_serving:
+      description: "1 glass sweet lassi"
+      weight_g: 300
+      volume_ml: 300
+      piece_count: 1
+      size_details: "Standard glass"
+    nutrition_per_100g:
+      energy_kcal: 45
+      protein_g: 1.5
+      carbohydrate_g: 7.0
+      total_fat_g: 1.2
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 0
+      total_sugars_g: 6.5
+      added_sugars_g: null
+      sodium_mg: 30
+      cholesterol_mg: null
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 135
+      protein_g: 4.5
+      carbohydrate_g: 21.0
+      total_fat_g: 3.6
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 0
+      total_sugars_g: 19.5
+      added_sugars_g: null
+      sodium_mg: 90
+      cholesterol_mg: null
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    recipe:
+      is_recipe_based: true
+      ingredients:
+        - name: "Curd (dahi)"
+          weight_g: 150
+          source_id: null
+        - name: "Water"
+          weight_g: 120
+          source_id: null
+        - name: "Sugar"
+          weight_g: 30
+          source_id: null
+      oil_used_g: null
+      ghee_used_g: null
+      butter_used_g: null
+      cream_used_g: null
+      sugar_used_g: 30
+      cooked_weight_g: 300
+      calculation_notes: "Sweet lassi is high in sugar. Traditional Punjabi lassi uses full-fat curd and generous sugar."
+    source_ids: ["ICMR-NIN-IFCT-2017", "fatsecret-lassi"]
+    data_quality:
+      confidence: medium
+      method: estimated
+      is_estimated: true
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Recipe-based. Sugar and curd amounts vary. Salt lassi (chaas) is lower in calories."
+    notes: "Popular summer drink in North India. High in sugar. For lower calories, use less sugar or try salt lassi (chaas)."
+
+  - id: gulab_jamun
+    schema_version: "1.0.0"
+    name: "Gulab Jamun"
+    alternate_names: ["Gulabjam", "Lal Mohan"]
+    local_names:
+      hi: "गुलाब जामुन"
+      ta: "குலாப் ஜாமுன்"
+      te: "గులాబ్ జామున్"
+      bn: "গুলাব জামুন"
+    category: sweets_and_drinks
+    subcategory: sweet
+    regions: ["North India", "South India", "West India", "East India"]
+    dietary_tags: [vegetarian, nut_free]
+    allergens: [dairy, gluten]
+    preparation:
+      method: deep_fried
+      food_state: cooked
+      homemade_or_restaurant: homemade
+      description: "Soft, spongy milk-solid balls deep-fried and soaked in sugar syrup (chasni). Served warm or at room temperature."
+    standard_serving:
+      description: "2 pieces gulab jamun"
+      weight_g: 80
+      piece_count: 2
+      size_details: "2 medium pieces (40g each)"
+    nutrition_per_100g:
+      energy_kcal: 310
+      protein_g: 4.0
+      carbohydrate_g: 50.0
+      total_fat_g: 11.0
+      saturated_fat_g: 6.5
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 0
+      total_sugars_g: 42.0
+      added_sugars_g: null
+      sodium_mg: 65
+      cholesterol_mg: null
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 0
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 248
+      protein_g: 3.2
+      carbohydrate_g: 40.0
+      total_fat_g: 8.8
+      saturated_fat_g: 5.2
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 0
+      total_sugars_g: 33.6
+      added_sugars_g: null
+      sodium_mg: 52
+      cholesterol_mg: null
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 0
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    recipe:
+      is_recipe_based: true
+      ingredients:
+        - name: "Milk powder/khoya"
+          weight_g: 30
+          source_id: null
+        - name: "Refined flour (maida)"
+          weight_g: 10
+          source_id: null
+        - name: "Ghee (for deep frying)"
+          weight_g: 10
+          source_id: null
+        - name: "Sugar (for syrup)"
+          weight_g: 25
+          source_id: null
+        - name: "Water (for syrup)"
+          weight_g: 15
+          source_id: null
+        - name: "Cardamom"
+          weight_g: 0.5
+          source_id: null
+      oil_used_g: 10
+      ghee_used_g: 10
+      butter_used_g: null
+      cream_used_g: null
+      sugar_used_g: 25
+      cooked_weight_g: 80
+      calculation_notes: "Deep-fried milk solids soaked in sugar syrup. Very high in sugar and fat. 2 pieces = 1 serving."
+    source_ids: ["ICMR-NIN-IFCT-2017", "fatsecret-gulab-jamun"]
+    data_quality:
+      confidence: medium
+      method: estimated
+      is_estimated: true
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Recipe-based. Size and sugar syrup amount vary. Very calorie-dense sweet."
+    notes: "Popular Indian sweet. Very high in sugar and fat. Best enjoyed occasionally. 2 pieces = ~250 kcal."
+
+  - id: jalebi
+    schema_version: "1.0.0"
+    name: "Jalebi"
+    alternate_names: ["Jilapi", "Zilapi"]
+    local_names:
+      hi: "जलेबी"
+      ta: "ஜலேபி"
+      te: "జలేబీ"
+      bn: "জিলাপি"
+    category: sweets_and_drinks
+    subcategory: sweet
+    regions: ["North India", "South India", "West India", "East India"]
+    dietary_tags: [vegetarian, vegan, nut_free]
+    allergens: [gluten]
+    preparation:
+      method: deep_fried
+      food_state: cooked
+      homemade_or_restaurant: street_food
+      description: "Bright orange, crispy, spiral-shaped sweet made from fermented batter, deep-fried and soaked in sugar syrup. Served hot."
+    standard_serving:
+      description: "2 pieces jalebi"
+      weight_g: 80
+      piece_count: 2
+      size_details: "2 medium pieces"
+    nutrition_per_100g:
+      energy_kcal: 320
+      protein_g: 3.5
+      carbohydrate_g: 55.0
+      total_fat_g: 10.0
+      saturated_fat_g: 1.5
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 0.5
+      total_sugars_g: 45.0
+      added_sugars_g: null
+      sodium_mg: 45
+      cholesterol_mg: 0
+      calcium_mg: 15
+      iron_mg: 0.8
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 0
+      vitamin_b12_mcg: 0
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 256
+      protein_g: 2.8
+      carbohydrate_g: 44.0
+      total_fat_g: 8.0
+      saturated_fat_g: 1.2
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 0.4
+      total_sugars_g: 36.0
+      added_sugars_g: null
+      sodium_mg: 36
+      cholesterol_mg: 0
+      calcium_mg: 12
+      iron_mg: 0.6
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 0
+      vitamin_b12_mcg: 0
+      folate_mcg: null
+    recipe:
+      is_recipe_based: true
+      ingredients:
+        - name: "Refined flour (maida, fermented batter)"
+          weight_g: 30
+          source_id: null
+        - name: "Ghee (for deep frying, absorbed)"
+          weight_g: 10
+          source_id: null
+        - name: "Sugar (for syrup)"
+          weight_g: 30
+          source_id: null
+        - name: "Water (for syrup)"
+          weight_g: 10
+          source_id: null
+        - name: "Lemon juice (for syrup)"
+          weight_g: 1
+          source_id: null
+        - name: "Saffron/food color"
+          weight_g: 0.1
+          source_id: null
+        - name: "Yogurt (for fermentation)"
+          weight_g: 2
+          source_id: null
+      oil_used_g: 10
+      ghee_used_g: 10
+      butter_used_g: null
+      cream_used_g: null
+      sugar_used_g: 30
+      cooked_weight_g: 80
+      calculation_notes: "Deep-fried fermented batter soaked in sugar syrup. Very high in sugar and fat. Mostly eaten during festivals."
+    source_ids: ["ICMR-NIN-IFCT-2017", "fatsecret-jalebi"]
+    data_quality:
+      confidence: medium
+      method: estimated
+      is_estimated: true
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Recipe-based. Size and syrup amount vary. Very calorie-dense sweet."
+    notes: "Popular Indian sweet. Very high in sugar and fat. Best enjoyed occasionally. Often eaten with rabri."
+
+  - id: rasgulla
+    schema_version: "1.0.0"
+    name: "Rasgulla"
+    alternate_names: ["Rosogulla"]
+    local_names:
+      hi: "रसगुल्ला"
+      ta: "ரஸகுல்லா"
+      te: "రసగుల్లా"
+      bn: "রসগোল্লা"
+    category: sweets_and_drinks
+    subcategory: sweet
+    regions: ["East India", "North India", "South India", "West India"]
+    dietary_tags: [vegetarian, nut_free]
+    allergens: [dairy]
+    preparation:
+      method: boiled
+      food_state: cooked
+      homemade_or_restaurant: homemade
+      description: "Soft, spongy cheese balls made from chhena (paneer) cooked in light sugar syrup. Originated in Bengal."
+    standard_serving:
+      description: "2 pieces rasgulla"
+      weight_g: 80
+      piece_count: 2
+      size_details: "2 medium pieces (40g each)"
+    nutrition_per_100g:
+      energy_kcal: 186
+      protein_g: 3.5
+      carbohydrate_g: 35.0
+      total_fat_g: 3.0
+      saturated_fat_g: 1.8
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 0
+      total_sugars_g: 30.0
+      added_sugars_g: null
+      sodium_mg: 80
+      cholesterol_mg: null
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 0
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 149
+      protein_g: 2.8
+      carbohydrate_g: 28.0
+      total_fat_g: 2.4
+      saturated_fat_g: 1.4
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 0
+      total_sugars_g: 24.0
+      added_sugars_g: null
+      sodium_mg: 64
+      cholesterol_mg: null
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 0
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    recipe:
+      is_recipe_based: true
+      ingredients:
+        - name: "Chhena (paneer, fresh cheese)"
+          weight_g: 50
+          source_id: null
+        - name: "Sugar (for syrup)"
+          weight_g: 25
+          source_id: null
+        - name: "Water (for syrup)"
+          weight_g: 15
+          source_id: null
+        - name: "Cardamom"
+          weight_g: 0.5
+          source_id: null
+      oil_used_g: null
+      ghee_used_g: null
+      butter_used_g: null
+      cream_used_g: null
+      sugar_used_g: 25
+      cooked_weight_g: 80
+      calculation_notes: "Fresh chhena balls cooked in sugar syrup. Lower in fat than gulab jamun (not deep-fried)."
+    source_ids: ["ICMR-NIN-IFCT-2017", "fatsecret-rasgulla"]
+    data_quality:
+      confidence: medium
+      method: estimated
+      is_estimated: true
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Recipe-based. Size and sugar syrup amount vary. Originated in Bengal."
+    notes: "Bengali sweet. Lower in fat than gulab jamun (not deep-fried). Spongy texture from chhena."
+
+  - id: kheer
+    schema_version: "1.0.0"
+    name: "Kheer (Rice Pudding)"
+    alternate_names: ["Payasam", "Rice Kheer"]
+    local_names:
+      hi: "खीर"
+      ta: "பாயசம்"
+      te: "పాయసం"
+      bn: "পায়েস"
+      ml: "പായസം"
+    category: sweets_and_drinks
+    subcategory: sweet
+    regions: ["North India", "South India", "West India", "East India"]
+    dietary_tags: [vegetarian, gluten_free, nut_free]
+    allergens: [dairy]
+    preparation:
+      method: simmered
+      food_state: cooked
+      homemade_or_restaurant: homemade
+      description: "Creamy rice pudding made by slow-cooking rice in milk with sugar and cardamom. Garnished with pistachios and saffron."
+    standard_serving:
+      description: "1 bowl kheer"
+      weight_g: 200
+      piece_count: null
+      size_details: "Standard katori/bowl"
+    nutrition_per_100g:
+      energy_kcal: 97
+      protein_g: 2.5
+      carbohydrate_g: 14.0
+      total_fat_g: 3.2
+      saturated_fat_g: 2.0
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 0.3
+      total_sugars_g: 10.0
+      added_sugars_g: null
+      sodium_mg: 45
+      cholesterol_mg: null
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 0
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 194
+      protein_g: 5.0
+      carbohydrate_g: 28.0
+      total_fat_g: 6.4
+      saturated_fat_g: 4.0
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 0.6
+      total_sugars_g: 20.0
+      added_sugars_g: null
+      sodium_mg: 90
+      cholesterol_mg: null
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 0
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    recipe:
+      is_recipe_based: true
+      ingredients:
+        - name: "Milk (whole)"
+          weight_g: 150
+          source_id: null
+        - name: "Rice (basmati)"
+          weight_g: 15
+          source_id: null
+        - name: "Sugar"
+          weight_g: 20
+          source_id: null
+        - name: "Cardamom"
+          weight_g: 0.5
+          source_id: null
+        - name: "Pistachios (garnish)"
+          weight_g: 2
+          source_id: null
+        - name: "Saffron"
+          weight_g: 0.1
+          source_id: null
+      oil_used_g: null
+      ghee_used_g: null
+      butter_used_g: null
+      cream_used_g: null
+      sugar_used_g: 20
+      cooked_weight_g: 200
+      calculation_notes: "Slow-cooked rice in milk. Milk reduces to creamy consistency. Sugar added to taste."
+    source_ids: ["ICMR-NIN-IFCT-2017", "fatsecret-kheer"]
+    data_quality:
+      confidence: medium
+      method: estimated
+      is_estimated: true
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Recipe-based. Milk and sugar amounts vary. South Indian payasam uses jaggery."
+    notes: "Traditional Indian dessert. Rich in calcium from milk. Moderate in calories for a sweet."
+
+  - id: masala_chai
+    schema_version: "1.0.0"
+    name: "Masala Chai (with Spices)"
+    alternate_names: ["Spiced Tea", "Kadak Chai"]
+    local_names:
+      hi: "मसाला चाय"
+      ta: "மசாலா டீ"
+      te: "మసాలా చాయ్"
+      bn: "মসালা চা"
+    category: sweets_and_drinks
+    subcategory: hot_beverage
+    regions: ["North India", "South India", "West India", "East India"]
+    dietary_tags: [vegetarian, gluten_free, nut_free]
+    allergens: [dairy]
+    preparation:
+      method: boiled
+      food_state: cooked
+      homemade_or_restaurant: homemade
+      description: "Chai brewed with whole spices like ginger, cardamom, cinnamon, cloves, and black pepper. Spices are simmered with tea, milk, and sugar."
+    standard_serving:
+      description: "1 cup masala chai"
+      weight_g: 150
+      volume_ml: 150
+      piece_count: 1
+      size_details: "Standard chai cup, 150ml"
+    nutrition_per_100g:
+      energy_kcal: 18
+      protein_g: 0.5
+      carbohydrate_g: 3.0
+      total_fat_g: 0.5
+      saturated_fat_g: 0.3
+      monounsaturated_fat_g: 0.1
+      polyunsaturated_fat_g: 0.03
+      trans_fat_g: null
+      fiber_g: 0
+      total_sugars_g: 2.8
+      added_sugars_g: null
+      sodium_mg: 40
+      cholesterol_mg: null
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 27
+      protein_g: 0.8
+      carbohydrate_g: 4.5
+      total_fat_g: 0.8
+      saturated_fat_g: 0.5
+      monounsaturated_fat_g: 0.2
+      polyunsaturated_fat_g: 0.05
+      trans_fat_g: null
+      fiber_g: 0
+      total_sugars_g: 4.2
+      added_sugars_g: null
+      sodium_mg: 60
+      cholesterol_mg: null
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    recipe:
+      is_recipe_based: true
+      ingredients:
+        - name: "Water"
+          weight_g: 100
+          source_id: null
+        - name: "Milk (whole)"
+          weight_g: 50
+          source_id: null
+        - name: "Sugar"
+          weight_g: 5
+          source_id: null
+        - name: "Tea leaves"
+          weight_g: 2
+          source_id: null
+        - name: "Ginger (crushed)"
+          weight_g: 2
+          source_id: null
+        - name: "Cardamom"
+          weight_g: 0.5
+          source_id: null
+        - name: "Cinnamon"
+          weight_g: 0.3
+          source_id: null
+        - name: "Cloves"
+          weight_g: 0.2
+          source_id: null
+        - name: "Black pepper"
+          weight_g: 0.2
+          source_id: null
+      oil_used_g: null
+      ghee_used_g: null
+      butter_used_g: null
+      cream_used_g: null
+      sugar_used_g: 5
+      cooked_weight_g: 150
+      calculation_notes: "Same as regular chai but with added spices. Spices add negligible calories but have health benefits."
+    source_ids: ["fatsecret-chai", "caloriesense-chai"]
+    data_quality:
+      confidence: high
+      method: authoritative
+      is_estimated: false
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Per-100ml values from FatSecret. Spices add negligible calories. Same as regular chai."
+    notes: "Spiced version of Indian chai. Spices have anti-inflammatory properties. Same calories as regular chai."

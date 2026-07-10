@@ -1,0 +1,88 @@
+categories:
+  - grains_and_staples
+  - lentils_and_legumes
+  - vegetables_and_curries
+  - meat_fish_and_eggs
+  - dairy
+  - snacks_and_street_food
+  - complete_meals
+  - sweets_and_drinks
+  - condiments_and_spices
+  - fruits
+
+dietary_tags:
+  - vegetarian
+  - vegan
+  - gluten_free
+  - dairy_free
+  - egg_free
+  - nut_free
+  - keto
+  - low_carb
+  - high_protein
+  - Jain
+  - halal
+
+allergens:
+  - gluten
+  - dairy
+  - eggs
+  - peanuts
+  - tree_nuts
+  - soy
+  - fish
+  - shellfish
+  - sesame
+
+preparation_methods:
+  - boiled
+  - steamed
+  - fried
+  - deep_fried
+  - pan_fried
+  - baked
+  - grilled
+  - roasted
+  - raw
+  - fermented
+  - pressure_cooked
+  - sauteed
+  - tandoor
+  - curried
+
+food_states:
+  - raw
+  - cooked
+  - dried
+  - sprouted
+  - roasted
+  - fried
+
+confidence_levels:
+  - high
+  - medium
+  - low
+
+data_methods:
+  - authoritative
+  - calculated
+  - estimated
+  - manufacturer_label
+  - usda_proxy
+
+serving_size_categories:
+  - small
+  - medium
+  - large
+  - piece
+  - bowl
+  - cup
+  - glass
+  - plate
+
+source_types:
+  - government_database
+  - peer_reviewed
+  - manufacturer_label
+  - institutional
+  - secondary_source

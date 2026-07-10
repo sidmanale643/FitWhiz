@@ -1,0 +1,13 @@
+[project]
+name = "indian-food-nutrition-dataset"
+version = "0.1.0"
+description = "Structured nutritional database for common Indian foods"
+requires-python = ">=3.10"
+dependencies = [
+    "pyyaml>=6.0",
+    "jsonschema>=4.20",
+    "openpyxl>=3.1",
+]
+
+[tool.setuptools]
+packages = []

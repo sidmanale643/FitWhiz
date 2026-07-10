@@ -1,0 +1,309 @@
+blocked_count: 0
+completed_count: 52
+foods:
+  chai_milk_sugar:
+    confidence: high
+    source_ids:
+    - fatsecret-chai
+    - caloriesense-chai
+    status: completed
+  chicken_curry:
+    confidence: medium
+    source_ids:
+    - fatsecret-chicken-curry
+    - snapcalorie-chicken-curry
+    status: completed
+  cooked_chicken_breast:
+    confidence: high
+    source_ids:
+    - USDA-FDC-2024
+    status: completed
+  cooked_white_rice:
+    confidence: high
+    source_ids:
+    - USDA-FDC-2024
+    status: completed
+  dal_tadka:
+    confidence: medium
+    source_ids:
+    - ICMR-NIN-IFCT-2017
+    - plantigo-dal-protein
+    status: completed
+  idli:
+    confidence: high
+    source_ids:
+    - USDA-FDC-2024
+    - foodnutrify-idli
+    status: completed
+  masala_dosa:
+    confidence: medium
+    source_ids:
+    - anuvaad-masala-dosa
+    - foodnutrify-idli
+    status: completed
+  paneer:
+    confidence: high
+    source_ids:
+    - ICMR-NIN-IFCT-2017
+    status: completed
+  plain_roti:
+    confidence: high
+    source_ids:
+    - ICMR-NIN-IFCT-2017
+    - shellel-roti-data
+    status: completed
+  samosa:
+    confidence: medium
+    source_ids:
+    - USDA-FDC-2024
+    - fatsecret-samosa
+    status: completed
+  plain_paratha:
+    confidence: medium
+    source_ids:
+    - shellel-paratha-data
+    status: completed
+  naan_plain:
+    confidence: medium
+    source_ids:
+    - USDA-FDC-2024
+    status: completed
+  poori:
+    confidence: medium
+    source_ids:
+    - fatsecret-poori
+    - nutriscan-poori
+    status: completed
+  dalia_broken_wheat:
+    confidence: high
+    source_ids:
+    - USDA-FDC-2024
+    status: completed
+  curd_dahi:
+    confidence: high
+    source_ids:
+    - fertilia-curd
+    - mealplanfit-curd
+    status: completed
+  cow_milk:
+    confidence: high
+    source_ids:
+    - ICMR-NIN-IFCT-2017
+    - USDA-FDC-2024
+    status: completed
+  toned_milk:
+    confidence: high
+    source_ids:
+    - ICMR-NIN-IFCT-2017
+    status: completed
+  ghee:
+    confidence: high
+    source_ids:
+    - USDA-FDC-2024
+    - vitalibrary-ghee
+    status: completed
+  buttermilk_lassi:
+    confidence: medium
+    source_ids:
+    - ICMR-NIN-IFCT-2017
+    status: completed
+  aloo_sabzi:
+    confidence: medium
+    source_ids:
+    - ICMR-NIN-IFCT-2017
+    - USDA-FDC-2024
+    status: completed
+  palak_paneer:
+    confidence: medium
+    source_ids:
+    - ICMR-NIN-IFCT-2017
+    status: completed
+  bhindi_masala:
+    confidence: medium
+    source_ids:
+    - ICMR-NIN-IFCT-2017
+    status: completed
+  mixed_veg_curry:
+    confidence: medium
+    source_ids:
+    - ICMR-NIN-IFCT-2017
+    status: completed
+  chole_chickpea_curry:
+    confidence: medium
+    source_ids:
+    - ICMR-NIN-IFCT-2017
+    - USDA-FDC-2024
+    status: completed
+  rajma_kidney_bean_curry:
+    confidence: medium
+    source_ids:
+    - ICMR-NIN-IFCT-2017
+    - USDA-FDC-2024
+    status: completed
+  sambar:
+    confidence: medium
+    source_ids:
+    - ICMR-NIN-IFCT-2017
+    - USDA-FDC-2024
+    status: completed
+  paneer_butter_masala:
+    confidence: medium
+    source_ids:
+    - indiancalorie-paneer-butter-masala
+    - fatsecret-paneer-butter-masala
+    status: completed
+  chicken_tikka:
+    confidence: medium
+    source_ids:
+    - USDA-FDC-2024
+    - fatsecret-samosa
+    status: completed
+  chicken_biryani:
+    confidence: medium
+    source_ids:
+    - USDA-FDC-2024
+    - fatsecret-samosa
+    status: completed
+  dal_chawal:
+    confidence: medium
+    source_ids:
+    - ICMR-NIN-IFCT-2017
+    - USDA-FDC-2024
+    status: completed
+  vada_pav:
+    confidence: medium
+    source_ids:
+    - fatsecret-vada-pav
+    - ICMR-NIN-IFCT-2017
+    status: completed
+  pav_bhaji:
+    confidence: medium
+    source_ids:
+    - fatsecret-pav-bhaji
+    - ICMR-NIN-IFCT-2017
+    status: completed
+  pani_puri:
+    confidence: medium
+    source_ids:
+    - fatsecret-pani-puri
+    - ICMR-NIN-IFCT-2017
+    status: completed
+  bhel_puri:
+    confidence: medium
+    source_ids:
+    - fatsecret-bhel-puri
+    - ICMR-NIN-IFCT-2017
+    status: completed
+  dhokla:
+    confidence: medium
+    source_ids:
+    - fatsecret-dhokla
+    - ICMR-NIN-IFCT-2017
+    status: completed
+  medu_vada:
+    confidence: medium
+    source_ids:
+    - ICMR-NIN-IFCT-2017
+    - fatsecret-medu-vada
+    status: completed
+  aloo_tikki:
+    confidence: medium
+    source_ids:
+    - fatsecret-aloo-tikki
+    - ICMR-NIN-IFCT-2017
+    status: completed
+  pakora:
+    confidence: medium
+    source_ids:
+    - fatsecret-pakora
+    - ICMR-NIN-IFCT-2017
+    status: completed
+  chole_bhature:
+    confidence: medium
+    source_ids:
+    - fatsecret-chole-bhature
+    - ICMR-NIN-IFCT-2017
+    status: completed
+  boiled_egg:
+    confidence: high
+    source_ids:
+    - USDA-FDC-2024
+    - ICMR-NIN-IFCT-2017
+    status: completed
+  egg_bhurji:
+    confidence: medium
+    source_ids:
+    - USDA-FDC-2024
+    - fatsecret-egg-bhurji
+    status: completed
+  mutton_curry:
+    confidence: medium
+    source_ids:
+    - ICMR-NIN-IFCT-2017
+    - fatsecret-mutton-curry
+    status: completed
+  fish_curry:
+    confidence: medium
+    source_ids:
+    - ICMR-NIN-IFCT-2017
+    - fatsecret-fish-curry
+    status: completed
+  prawn_curry:
+    confidence: medium
+    source_ids:
+    - ICMR-NIN-IFCT-2017
+    - fatsecret-prawn-curry
+    status: completed
+  filter_coffee:
+    confidence: medium
+    source_ids:
+    - fatsecret-filter-coffee
+    - ICMR-NIN-IFCT-2017
+    status: completed
+  coconut_water:
+    confidence: high
+    source_ids:
+    - USDA-FDC-2024
+    - ICMR-NIN-IFCT-2017
+    status: completed
+  lassi_sweet:
+    confidence: medium
+    source_ids:
+    - ICMR-NIN-IFCT-2017
+    - fatsecret-lassi
+    status: completed
+  gulab_jamun:
+    confidence: medium
+    source_ids:
+    - ICMR-NIN-IFCT-2017
+    - fatsecret-gulab-jamun
+    status: completed
+  jalebi:
+    confidence: medium
+    source_ids:
+    - ICMR-NIN-IFCT-2017
+    - fatsecret-jalebi
+    status: completed
+  rasgulla:
+    confidence: medium
+    source_ids:
+    - ICMR-NIN-IFCT-2017
+    - fatsecret-rasgulla
+    status: completed
+  kheer:
+    confidence: medium
+    source_ids:
+    - ICMR-NIN-IFCT-2017
+    - fatsecret-kheer
+    status: completed
+  masala_chai:
+    confidence: high
+    source_ids:
+    - fatsecret-chai
+    - caloriesense-chai
+    status: completed
+in_progress_count: 0
+last_updated: '2026-07-10T12:00:00Z'
+needs_review_count: 0
+not_started_count: 48
+target_count: 100

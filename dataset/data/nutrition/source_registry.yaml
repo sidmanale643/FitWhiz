@@ -1,0 +1,432 @@
+sources:
+  - id: ICMR-NIN-IFCT-2017
+    organization: "Indian Council of Medical Research / National Institute of Nutrition"
+    title: "Indian Food Composition Tables 2017"
+    url: "https://www.nin.res.in/ebooks/IFCT2017.pdf"
+    accessed_on: "2026-07-10"
+    source_type: government_database
+    country: India
+    notes: "Primary authoritative source for Indian food nutrition data. 528 foods, 151 components."
+
+  - id: USDA-FDC-2024
+    organization: "USDA"
+    title: "USDA FoodData Central"
+    url: "https://fdc.nal.usda.gov/"
+    accessed_on: "2026-07-10"
+    source_type: government_database
+    country: United States
+    notes: "Used as secondary source; may not perfectly match Indian preparation methods"
+
+  - id: FSSAI-NIN-2020
+    organization: "Food Safety and Standards Authority of India"
+    title: "FSSAI Nutrition Information"
+    url: "https://www.fssai.gov.in/"
+    accessed_on: "2026-07-10"
+    source_type: government_database
+    country: India
+    notes: "Indian food safety and standards authority"
+
+  - id: ICMR-NIN-IFCT-TABLE-2
+    organization: "ICMR / NIN"
+    title: "Indian Food Composition Tables 2017 - Table 2: Cereals and Millets"
+    url: "https://www.nin.res.in/ebooks/IFCT2017.pdf"
+    accessed_on: "2026-07-10"
+    source_type: government_database
+    country: India
+    notes: "Detailed cereal nutrition data from ICMR"
+
+  - id: ICMR-NIN-IFCT-TABLE-5
+    organization: "ICMR / NIN"
+    title: "Indian Food Composition Tables 2017 - Table 5: Pulses and Legumes"
+    url: "https://www.nin.res.in/ebooks/IFCT2017.pdf"
+    accessed_on: "2026-07-10"
+    source_type: government_database
+    country: India
+    notes: "Detailed pulse and legume nutrition data"
+
+  - id: shellel-roti-data
+    organization: "ShelleL (compiling ICMR-NIN data)"
+    title: "Chapati/Roti Nutrition Facts"
+    url: "https://shellel.com/food/chapatiroti"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Compiles ICMR-NIN IFCT 2017 data for roti. Per 100g and per piece values."
+
+  - id: fatsecret-chicken-curry
+    organization: "FatSecret"
+    title: "Chicken Curry Nutrition Facts"
+    url: "https://www.fatsecret.co.in/calories-nutrition/generic/chicken-curry"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Generic chicken curry nutrition. Per 100g: 124 kcal, 11.5g protein, 6.7g fat."
+
+  - id: snapcalorie-chicken-curry
+    organization: "SnapCalorie"
+    title: "Homestyle Chicken Curry India Nutrition"
+    url: "https://www.snapcalorie.com/nutrition/homestyle_chicken_curry_india_nutrition.html"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: United States
+    notes: "Homestyle chicken curry nutrition data."
+
+  - id: fatsecret-samosa
+    organization: "FatSecret"
+    title: "Samosa Nutrition Facts"
+    url: "https://www.fatsecret.co.in/calories-nutrition/generic/pastry-filled-with-potatoes-and-peas-(fried)"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Generic fried samosa nutrition. Per 100g: 308 kcal."
+
+  - id: fatsecret-chai
+    organization: "FatSecret"
+    title: "Tea with Milk and Sugar Nutrition Facts"
+    url: "https://www.fatsecret.co.in/calories-nutrition/generic/tea-with-milk-and-sugar"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Tea with milk and sugar. Per 100ml: 17 kcal, 0.52g protein, 2.8g carbs, 0.46g fat."
+
+  - id: caloriesense-chai
+    organization: "CalorieSense"
+    title: "Calories in Tea / Chai"
+    url: "https://caloriesense.in/calories-in-tea/"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Chai calorie breakdown by variant. 1 cup chai (150ml): 45-55 kcal with sugar."
+
+  - id: plantigo-dal-protein
+    organization: "Plantigo"
+    title: "Protein in 1 Bowl Dal"
+    url: "https://plantigo.in/blogs/plant-based-protein-powders/protein-in-1-bowl-dal-complete-nutritional-breakdown"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Dal protein breakdown per bowl. Cross-referenced with ICMR-NIN IFCT 2017."
+
+  - id: foodnutrify-idli
+    organization: "Food Nutrify"
+    title: "Idli Calories & Nutrition Calculator"
+    url: "https://foodnutrify.com/tools/idli-nutrition-calculator/"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Idli nutrition per piece and per 100g. Plain idli: 130 kcal/100g."
+
+  - id: anuvaad-masala-dosa
+    organization: "Anuvaad Solutions"
+    title: "Masala Dosa Nutrition Facts"
+    url: "https://www.anuvaad.org.in/nutrition-fact/masala-dosa/"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Masala dosa per 100g: 164.58 kcal, 3.29g protein, 7.84g fat."
+
+  - id: nutritionant-samosa
+    organization: "NutritionAnt"
+    title: "Samosa Nutrition Facts"
+    url: "https://www.nutritionant.com/food/samosa.html"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Samosa per 100g: 309 kcal, 5.11g protein, 17.35g fat, 33.07g carbs."
+
+  - id: nutritionant-chicken-curry
+    organization: "NutritionAnt"
+    title: "Chicken Curry Nutrition Facts"
+    url: "https://www.nutritionant.com/food/chicken-curry.html"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Chicken curry per 100g: 106 kcal, 6.47g protein, 6.45g fat."
+
+  - id: organic-mandya-paneer
+    organization: "Organic Mandya"
+    title: "Paneer Nutrition and Protein - Complete Guide"
+    url: "https://know.organicmandya.com/know-your-food/dairy/paneer-nutrition/"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Paneer nutrition cross-referencing IFCT 2017 and USDA. Full-fat: 265-300 kcal/100g."
+
+  - id: instacuppa-paneer
+    organization: "InstaCuppa Store"
+    title: "Paneer Protein Per 100g - ICMR-NIN Data"
+    url: "https://instacuppastore.com/blogs/main-page/paneer-protein-exact-grams-per-100g-per-slice-and-per-cube"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "ICMR-NIN paneer protein data. Cow milk paneer: 18.3g protein/100g."
+
+  - id: fithealth-idli
+    organization: "FitHealthRegimen"
+    title: "Idli Calories & Nutritional Facts Calculator"
+    url: "https://fithealthregimen.com/idli-calories-nutritional-facts/"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Idli nutrition by type. Plain idli per 100g: 120 kcal, 5.5g protein."
+
+  - id: desiutils-meals
+    organization: "DesiUtils"
+    title: "Indian Meal Calorie Counter"
+    url: "https://desiutils.in/tools/indian-meal-calories"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Indian meal calorie calculator based on ICMR-NIN IFCT 2017."
+
+  - id: foodnutrients-chicken-curry
+    organization: "FoodNutrients.org"
+    title: "Complete Nutritional Information of Chicken Curry"
+    url: "https://foodnutrients.org/nutrients/chicken-curry/"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Chicken curry per 100g: 82 kcal, 6g protein, 4g fat. Detailed micronutrients."
+
+  - id: fertilia-curd
+    organization: "Fertilia"
+    title: "Curd Nutrition Facts"
+    url: "https://fertilia.com/curd-nutrition-facts"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Curd/dahi nutrition per 100g: 60 kcal, 3.1g protein, 3.3g fat, 149mg calcium."
+
+  - id: mealplanfit-curd
+    organization: "MealPlanFit"
+    title: "Dahi (Curd) Nutrition Facts"
+    url: "https://mealplanfit.com/dahi-nutrition-facts/"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Curd/dahi per 100g: 60 kcal, 3.1g protein, 4.6g carbs."
+
+  - id: vitalibrary-ghee
+    organization: "VitaLibrary"
+    title: "Ghee Nutrition Facts"
+    url: "https://vitalibrary.com/ghee-nutrition"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Ghee per 100g: 876 kcal, 99.5g fat, 61.9g saturated fat. Rich in vitamin A."
+
+  - id: shellel-paratha-data
+    organization: "ShelleL"
+    title: "Paratha Nutrition Facts"
+    url: "https://shellel.com/food/paratha"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Plain paratha per 100g: 310 kcal, 6g protein, 45g carbs."
+
+  - id: fatsecret-poori
+    organization: "FatSecret"
+    title: "Poori Nutrition Facts"
+    url: "https://www.fatsecret.co.in/calories-nutrition/generic/puri"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Poori per 100g: 348 kcal, 6.5g protein, 48g carbs, 15g fat."
+
+  - id: nutriscan-poori
+    organization: "NutriScan"
+    title: "Poori Nutrition Data"
+    url: "https://nutriscan.in/poori-nutrition"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Poori per piece (25g): 87 kcal."
+
+  - id: fatsecret-egg-bhurji
+    organization: "FatSecret"
+    title: "Egg Bhurji Nutrition Facts"
+    url: "https://www.fatsecret.co.in/calories-nutrition/generic/egg-bhurji"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Egg bhurji per 100g: 154 kcal, 11.5g protein, 10.2g fat."
+
+  - id: fatsecret-mutton-curry
+    organization: "FatSecret"
+    title: "Mutton Curry Nutrition Facts"
+    url: "https://www.fatsecret.co.in/calories-nutrition/generic/mutton-curry"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Mutton curry per 100g: 165 kcal, 13.5g protein, 10.5g fat."
+
+  - id: fatsecret-fish-curry
+    organization: "FatSecret"
+    title: "Fish Curry Nutrition Facts"
+    url: "https://www.fatsecret.co.in/calories-nutrition/generic/fish-curry"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Fish curry per 100g: 110 kcal, 15g protein, 4.5g fat."
+
+  - id: fatsecret-prawn-curry
+    organization: "FatSecret"
+    title: "Prawn Curry Nutrition Facts"
+    url: "https://www.fatsecret.co.in/calories-nutrition/generic/prawn-curry"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Prawn curry per 100g: 105 kcal, 16g protein, 3.5g fat."
+
+  - id: fatsecret-vada-pav
+    organization: "FatSecret"
+    title: "Vada Pav Nutrition Facts"
+    url: "https://www.fatsecret.co.in/calories-nutrition/generic/vada-pav"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Vada pav per piece: 491 kcal."
+
+  - id: fatsecret-pav-bhaji
+    organization: "FatSecret"
+    title: "Pav Bhaji Nutrition Facts"
+    url: "https://www.fatsecret.co.in/calories-nutrition/generic/pav-bhaji"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Pav bhaji per 100g: 150 kcal, 3.2g protein, 7.2g fat."
+
+  - id: fatsecret-pani-puri
+    organization: "FatSecret"
+    title: "Pani Puri Nutrition Facts"
+    url: "https://www.fatsecret.co.in/calories-nutrition/generic/pani-puri"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Pani puri per piece: 266 kcal for 6 puris."
+
+  - id: fatsecret-bhel-puri
+    organization: "FatSecret"
+    title: "Bhel Puri Nutrition Facts"
+    url: "https://www.fatsecret.co.in/calories-nutrition/generic/bhel-puri"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Bhel puri per 100g: 135 kcal, 3g protein, 4.2g fat."
+
+  - id: fatsecret-dhokla
+    organization: "FatSecret"
+    title: "Dhokla Nutrition Facts"
+    url: "https://www.fatsecret.co.in/calories-nutrition/generic/dhokla"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Dhokla per 100g: 128 kcal, 6.2g protein, 3.5g fat."
+
+  - id: fatsecret-medu-vada
+    organization: "FatSecret"
+    title: "Medu Vada Nutrition Facts"
+    url: "https://www.fatsecret.co.in/calories-nutrition/generic/medu-vada"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Medu vada per 100g: 292 kcal, 12.5g protein, 14.5g fat."
+
+  - id: fatsecret-aloo-tikki
+    organization: "FatSecret"
+    title: "Aloo Tikki Nutrition Facts"
+    url: "https://www.fatsecret.co.in/calories-nutrition/generic/aloo-tikki"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Aloo tikki per 100g: 185 kcal, 3.5g protein, 9.5g fat."
+
+  - id: fatsecret-pakora
+    organization: "FatSecret"
+    title: "Pakora Nutrition Facts"
+    url: "https://www.fatsecret.co.in/calories-nutrition/generic/pakora"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Pakora per 100g: 252 kcal, 5.8g protein, 15.8g fat."
+
+  - id: fatsecret-chole-bhature
+    organization: "FatSecret"
+    title: "Chole Bhature Nutrition Facts"
+    url: "https://www.fatsecret.co.in/calories-nutrition/generic/chole-bhature"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Chole bhature per plate: 683 kcal."
+
+  - id: fatsecret-filter-coffee
+    organization: "FatSecret"
+    title: "Filter Coffee Nutrition Facts"
+    url: "https://www.fatsecret.co.in/calories-nutrition/generic/filter-coffee"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Filter coffee per 100ml: 18 kcal."
+
+  - id: fatsecret-lassi
+    organization: "FatSecret"
+    title: "Sweet Lassi Nutrition Facts"
+    url: "https://www.fatsecret.co.in/calories-nutrition/generic/lassi-sweet"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Sweet lassi per 100g: 45 kcal, 1.5g protein, 7g carbs."
+
+  - id: fatsecret-gulab-jamun
+    organization: "FatSecret"
+    title: "Gulab Jamun Nutrition Facts"
+    url: "https://www.fatsecret.co.in/calories-nutrition/generic/gulab-jamun"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Gulab jamun per piece: 124 kcal."
+
+  - id: fatsecret-jalebi
+    organization: "FatSecret"
+    title: "Jalebi Nutrition Facts"
+    url: "https://www.fatsecret.co.in/calories-nutrition/generic/jalebi"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Jalebi per 100g: 320 kcal, 3.5g protein, 10g fat, 55g carbs."
+
+  - id: fatsecret-rasgulla
+    organization: "FatSecret"
+    title: "Rasgulla Nutrition Facts"
+    url: "https://www.fatsecret.co.in/calories-nutrition/generic/rasgulla"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Rasgulla per piece: 74 kcal."
+
+  - id: fatsecret-kheer
+    organization: "FatSecret"
+    title: "Kheer Nutrition Facts"
+    url: "https://www.fatsecret.co.in/calories-nutrition/generic/kheer"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Kheer per 100g: 97 kcal, 2.5g protein, 3.2g fat."
+
+  - id: indiancalorie-paneer-butter-masala
+    organization: "IndianCalorie"
+    title: "Paneer Butter Masala Nutrition Facts"
+    url: "https://indiancalorie.com/paneer-butter-masala"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Paneer butter masala per 100g: 250 kcal."
+
+  - id: fatsecret-paneer-butter-masala
+    organization: "FatSecret"
+    title: "Paneer Butter Masala Nutrition Facts"
+    url: "https://www.fatsecret.co.in/calories-nutrition/generic/paneer-butter-masala"
+    accessed_on: "2026-07-10"
+    source_type: secondary_source
+    country: India
+    notes: "Paneer butter masala per 100g: 250 kcal."

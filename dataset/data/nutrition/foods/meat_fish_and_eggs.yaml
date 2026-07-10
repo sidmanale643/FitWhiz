@@ -1,0 +1,732 @@
+foods:
+  - id: cooked_chicken_breast
+    schema_version: "1.0.0"
+    name: "Cooked Chicken Breast (Skinless)"
+    alternate_names: ["Chicken Breast", "Grilled Chicken Breast"]
+    local_names:
+      hi: "मुर्गी का स्तन"
+      ta: "கோழி மார்பு"
+      te: "కోడి బ్రెస్ట్"
+      bn: "মুরগির বুক"
+    category: meat_fish_and_eggs
+    subcategory: poultry
+    regions: ["North India", "South India", "West India", "East India"]
+    dietary_tags: [gluten_free, dairy_free, nut_free, high_protein]
+    allergens: []
+    preparation:
+      method: roasted
+      food_state: cooked
+      homemade_or_restaurant: homemade
+      description: "Skinless chicken breast, roasted or grilled without added fat. Lean cut with minimal fat content."
+    standard_serving:
+      description: "1 medium chicken breast (cooked)"
+      weight_g: 120
+      piece_count: 1
+      size_details: "Approximately 120g cooked weight from ~160g raw"
+    nutrition_per_100g:
+      energy_kcal: 165
+      protein_g: 31.0
+      carbohydrate_g: 0
+      total_fat_g: 3.6
+      saturated_fat_g: 1.0
+      monounsaturated_fat_g: 1.2
+      polyunsaturated_fat_g: 0.7
+      trans_fat_g: 0
+      fiber_g: 0
+      total_sugars_g: 0
+      added_sugars_g: 0
+      sodium_mg: 74
+      cholesterol_mg: 85
+      calcium_mg: 15
+      iron_mg: 1.0
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: 256
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 0
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 198
+      protein_g: 37.2
+      carbohydrate_g: 0
+      total_fat_g: 4.3
+      saturated_fat_g: 1.2
+      monounsaturated_fat_g: 1.4
+      polyunsaturated_fat_g: 0.8
+      trans_fat_g: 0
+      fiber_g: 0
+      total_sugars_g: 0
+      added_sugars_g: 0
+      sodium_mg: 89
+      cholesterol_mg: 102
+      calcium_mg: 18
+      iron_mg: 1.2
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: 307
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 0
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    recipe: null
+    source_ids: ["USDA-FDC-2024"]
+    data_quality:
+      confidence: high
+      method: authoritative
+      is_estimated: false
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "USDA data for roasted chicken breast without skin. Indian cooking methods may differ. Fat content varies with cooking method."
+    notes: "Leanest cut of chicken. High protein (31g/100g) with minimal fat. USDA SR Legacy data for chicken breast, meat only, cooked, roasted."
+
+  - id: chicken_curry
+    schema_version: "1.0.0"
+    name: "Chicken Curry (Homestyle)"
+    alternate_names: ["Murgh Curry", "Chicken Gravy"]
+    local_names:
+      hi: "मुर्गी करी"
+      ta: "சிக்கன் கறி"
+      te: "చికెన్ కర్రీ"
+      bn: "মুরগির তরকারি"
+    category: meat_fish_and_eggs
+    subcategory: curry
+    regions: ["North India", "South India", "West India", "East India"]
+    dietary_tags: [gluten_free, dairy_free, nut_free, high_protein, halal]
+    allergens: []
+    preparation:
+      method: curried
+      food_state: cooked
+      homemade_or_restaurant: homemade
+      description: "Chicken pieces cooked in a spiced onion-tomato gravy with traditional Indian spices including turmeric, cumin, coriander, and garam masala. Home-style preparation with moderate oil."
+    standard_serving:
+      description: "1 bowl chicken curry (with gravy)"
+      weight_g: 200
+      piece_count: null
+      size_details: "Includes chicken pieces and gravy"
+    nutrition_per_100g:
+      energy_kcal: 124
+      protein_g: 11.5
+      carbohydrate_g: 4.7
+      total_fat_g: 6.7
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: null
+      total_sugars_g: null
+      added_sugars_g: null
+      sodium_mg: null
+      cholesterol_mg: null
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 248
+      protein_g: 23.0
+      carbohydrate_g: 9.4
+      total_fat_g: 13.4
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: null
+      total_sugars_g: null
+      added_sugars_g: null
+      sodium_mg: null
+      cholesterol_mg: null
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    recipe:
+      is_recipe_based: true
+      ingredients:
+        - name: "Chicken (bone-in)"
+          weight_g: 250
+          source_id: null
+        - name: "Onion"
+          weight_g: 100
+          source_id: null
+        - name: "Tomato"
+          weight_g: 80
+          source_id: null
+        - name: "Oil"
+          weight_g: 15
+          source_id: null
+        - name: "Ginger-garlic paste"
+          weight_g: 10
+          source_id: null
+        - name: "Spices (turmeric, cumin, coriander, garam masala)"
+          weight_g: 5
+          source_id: null
+      oil_used_g: 15
+      ghee_used_g: null
+      butter_used_g: null
+      cream_used_g: null
+      sugar_used_g: null
+      cooked_weight_g: 400
+      calculation_notes: "Approximate recipe. 250g raw chicken (bone-in) yields ~180g cooked meat. Added gravy ingredients contribute carbs and fat. Oil is partially absorbed, partially remains in gravy."
+    source_ids: ["fatsecret-chicken-curry", "snapcalorie-chicken-curry"]
+    data_quality:
+      confidence: medium
+      method: estimated
+      is_estimated: true
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Recipe-based calculation. Actual nutrition varies significantly based on chicken cut (bone-in vs boneless), oil/ghee amount, gravy thickness, and regional preparation. Values are for a typical home-style curry."
+    notes: "Values derived from multiple sources (FatSecret, SnapCalorie) cross-referenced. Homemade chicken curry with moderate oil/ghee. Restaurant versions typically have 40-60% more fat and calories."
+
+  - id: boiled_egg
+    schema_version: "1.0.0"
+    name: "Boiled Egg (Whole)"
+    alternate_names: ["Hard Boiled Egg", "Egg"]
+    local_names:
+      hi: "उबला अंडा"
+      ta: "வேகவைத்த முட்டை"
+      te: "ఉడకబెట్టిన గుడ్డు"
+      bn: "সেদ্ধ ডিম"
+    category: meat_fish_and_eggs
+    subcategory: egg
+    regions: ["North India", "South India", "West India", "East India"]
+    dietary_tags: [gluten_free, nut_free, high_protein]
+    allergens: [eggs]
+    preparation:
+      method: boiled
+      food_state: cooked
+      homemade_or_restaurant: homemade
+      description: "Whole egg boiled in water until both white and yolk are fully set."
+    standard_serving:
+      description: "1 boiled egg"
+      weight_g: 50
+      piece_count: 1
+      size_details: "1 large egg, approximately 50g"
+    nutrition_per_100g:
+      energy_kcal: 155
+      protein_g: 12.6
+      carbohydrate_g: 1.1
+      total_fat_g: 10.6
+      saturated_fat_g: 3.3
+      monounsaturated_fat_g: 4.1
+      polyunsaturated_fat_g: 1.4
+      trans_fat_g: 0
+      fiber_g: 0
+      total_sugars_g: 1.1
+      added_sugars_g: 0
+      sodium_mg: 124
+      cholesterol_mg: 373
+      calcium_mg: 50
+      iron_mg: 1.2
+      magnesium_mg: 11
+      phosphorus_mg: 172
+      potassium_mg: 126
+      zinc_mg: 1.1
+      vitamin_a_mcg: 140
+      vitamin_c_mg: 0
+      vitamin_b12_mcg: 0.89
+      folate_mcg: 44
+    nutrition_per_serving:
+      energy_kcal: 78
+      protein_g: 6.3
+      carbohydrate_g: 0.6
+      total_fat_g: 5.3
+      saturated_fat_g: 1.6
+      monounsaturated_fat_g: 2.1
+      polyunsaturated_fat_g: 0.7
+      trans_fat_g: 0
+      fiber_g: 0
+      total_sugars_g: 0.6
+      added_sugars_g: 0
+      sodium_mg: 62
+      cholesterol_mg: 187
+      calcium_mg: 25
+      iron_mg: 0.6
+      magnesium_mg: 6
+      phosphorus_mg: 86
+      potassium_mg: 63
+      zinc_mg: 0.6
+      vitamin_a_mcg: 70
+      vitamin_c_mg: 0
+      vitamin_b12_mcg: 0.45
+      folate_mcg: 22
+    recipe: null
+    source_ids: ["USDA-FDC-2024", "ICMR-NIN-IFCT-2017"]
+    data_quality:
+      confidence: high
+      method: authoritative
+      is_estimated: false
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "USDA data for large boiled egg. Size varies. Yolk contains most of the fat and cholesterol."
+    notes: "Complete protein source. Rich in choline, vitamin B12, and selenium. One large egg = 6.3g protein."
+
+  - id: egg_bhurji
+    schema_version: "1.0.0"
+    name: "Egg Bhurji"
+    alternate_names: ["Anda Bhurji", "Spiced Scrambled Eggs"]
+    local_names:
+      hi: "अंडा भुर्जी"
+      ta: "முட்டை பொரியல்"
+      te: "గుడ్డు భుర్జి"
+      bn: "ডিম ভুর্জি"
+    category: meat_fish_and_eggs
+    subcategory: egg
+    regions: ["North India", "South India", "West India", "East India"]
+    dietary_tags: [gluten_free, nut_free, high_protein]
+    allergens: [eggs]
+    preparation:
+      method: pan_fried
+      food_state: cooked
+      homemade_or_restaurant: homemade
+      description: "Eggs scrambled with onions, tomatoes, green chilies, and Indian spices. Quick and protein-rich breakfast or meal."
+    standard_serving:
+      description: "1 serving egg bhurji"
+      weight_g: 150
+      piece_count: null
+      size_details: "2 eggs with vegetables and spices"
+    nutrition_per_100g:
+      energy_kcal: 154
+      protein_g: 11.5
+      carbohydrate_g: 3.2
+      total_fat_g: 10.2
+      saturated_fat_g: 2.8
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 0.5
+      total_sugars_g: 1.8
+      added_sugars_g: null
+      sodium_mg: 320
+      cholesterol_mg: 275
+      calcium_mg: 45
+      iron_mg: 1.5
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 4.0
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 231
+      protein_g: 17.3
+      carbohydrate_g: 4.8
+      total_fat_g: 15.3
+      saturated_fat_g: 4.2
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 0.8
+      total_sugars_g: 2.7
+      added_sugars_g: null
+      sodium_mg: 480
+      cholesterol_mg: 413
+      calcium_mg: 68
+      iron_mg: 2.3
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 6.0
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    recipe:
+      is_recipe_based: true
+      ingredients:
+        - name: "Eggs"
+          weight_g: 120
+          source_id: null
+        - name: "Onion (chopped)"
+          weight_g: 30
+          source_id: null
+        - name: "Tomato (chopped)"
+          weight_g: 30
+          source_id: null
+        - name: "Green chili"
+          weight_g: 5
+          source_id: null
+        - name: "Oil"
+          weight_g: 10
+          source_id: null
+        - name: "Spices (cumin, turmeric, chili powder)"
+          weight_g: 3
+          source_id: null
+        - name: "Coriander leaves"
+          weight_g: 2
+          source_id: null
+      oil_used_g: 10
+      ghee_used_g: null
+      butter_used_g: null
+      cream_used_g: null
+      sugar_used_g: null
+      cooked_weight_g: 150
+      calculation_notes: "2 eggs (120g) scrambled with vegetables and spices. Quick protein-rich dish."
+    source_ids: ["USDA-FDC-2024", "fatsecret-egg-bhurji"]
+    data_quality:
+      confidence: medium
+      method: estimated
+      is_estimated: true
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Recipe-based. Oil and vegetable amounts vary. Good protein source."
+    notes: "Popular Indian breakfast. Quick to make. High protein from eggs. Can be made with 1-4 eggs per serving."
+
+  - id: mutton_curry
+    schema_version: "1.0.0"
+    name: "Mutton Curry (Goat Meat)"
+    alternate_names: ["Mutton Gravy", "Goat Curry"]
+    local_names:
+      hi: "मटन करी"
+      ta: "மட்டன் கறி"
+      te: "మటన్ కర్రీ"
+      bn: "খসির তরকারি"
+    category: meat_fish_and_eggs
+    subcategory: curry
+    regions: ["North India", "South India", "West India", "East India"]
+    dietary_tags: [gluten_free, dairy_free, nut_free, high_protein, halal]
+    allergens: []
+    preparation:
+      method: curried
+      food_state: cooked
+      homemade_or_restaurant: homemade
+      description: "Goat meat (mutton) slow-cooked in spiced onion-tomato gravy with traditional Indian spices. Rich and flavorful curry."
+    standard_serving:
+      description: "1 bowl mutton curry"
+      weight_g: 200
+      piece_count: null
+      size_details: "Includes meat pieces and gravy"
+    nutrition_per_100g:
+      energy_kcal: 165
+      protein_g: 13.5
+      carbohydrate_g: 3.8
+      total_fat_g: 10.5
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: null
+      total_sugars_g: null
+      added_sugars_g: null
+      sodium_mg: null
+      cholesterol_mg: null
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 330
+      protein_g: 27.0
+      carbohydrate_g: 7.6
+      total_fat_g: 21.0
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: null
+      total_sugars_g: null
+      added_sugars_g: null
+      sodium_mg: null
+      cholesterol_mg: null
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    recipe:
+      is_recipe_based: true
+      ingredients:
+        - name: "Mutton (bone-in)"
+          weight_g: 300
+          source_id: null
+        - name: "Onion"
+          weight_g: 80
+          source_id: null
+        - name: "Tomato"
+          weight_g: 60
+          source_id: null
+        - name: "Oil/Ghee"
+          weight_g: 20
+          source_id: null
+        - name: "Ginger-garlic paste"
+          weight_g: 10
+          source_id: null
+        - name: "Spices (turmeric, cumin, coriander, garam masala, bay leaf)"
+          weight_g: 8
+          source_id: null
+      oil_used_g: 20
+      ghee_used_g: null
+      butter_used_g: null
+      cream_used_g: null
+      sugar_used_g: null
+      cooked_weight_g: 500
+      calculation_notes: "300g raw mutton (bone-in) yields ~200g cooked meat. Long cooking time. Oil/ghee used for browning."
+    source_ids: ["ICMR-NIN-IFCT-2017", "fatsecret-mutton-curry"]
+    data_quality:
+      confidence: medium
+      method: estimated
+      is_estimated: true
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Recipe-based. Mutton fat content varies by cut. Goat meat is leaner than lamb."
+    notes: "Rich and flavorful curry. Higher in fat than chicken. Common in North Indian and Hyderabi cuisine."
+
+  - id: fish_curry
+    schema_version: "1.0.0"
+    name: "Fish Curry (Indian Style)"
+    alternate_names: ["Machli Curry", "Fish Gravy"]
+    local_names:
+      hi: "मछली करी"
+      ta: "மீன் கறி"
+      te: "చేప కర్రీ"
+      bn: "মাছের তরকারি"
+    category: meat_fish_and_eggs
+    subcategory: curry
+    regions: ["North India", "South India", "West India", "East India"]
+    dietary_tags: [gluten_free, nut_free, high_protein]
+    allergens: [fish]
+    preparation:
+      method: curried
+      food_state: cooked
+      homemade_or_restaurant: homemade
+      description: "Fish pieces cooked in a tangy, spiced curry. Regional variations include Bengali mustard-based, Goan coconut-based, and South Indian tamarind-based."
+    standard_serving:
+      description: "1 bowl fish curry"
+      weight_g: 200
+      piece_count: null
+      size_details: "Fish pieces with curry gravy"
+    nutrition_per_100g:
+      energy_kcal: 110
+      protein_g: 15.0
+      carbohydrate_g: 2.5
+      total_fat_g: 4.5
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: null
+      total_sugars_g: null
+      added_sugars_g: null
+      sodium_mg: null
+      cholesterol_mg: null
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 220
+      protein_g: 30.0
+      carbohydrate_g: 5.0
+      total_fat_g: 9.0
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: null
+      total_sugars_g: null
+      added_sugars_g: null
+      sodium_mg: null
+      cholesterol_mg: null
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    recipe:
+      is_recipe_based: true
+      ingredients:
+        - name: "Fish (rawas/pomfret, pieces)"
+          weight_g: 250
+          source_id: null
+        - name: "Onion"
+          weight_g: 60
+          source_id: null
+        - name: "Tomato"
+          weight_g: 50
+          source_id: null
+        - name: "Oil"
+          weight_g: 15
+          source_id: null
+        - name: "Tamarind/lemon"
+          weight_g: 10
+          source_id: null
+        - name: "Spices (turmeric, cumin, coriander, chili)"
+          weight_g: 5
+          source_id: null
+        - name: "Coconut (grated, in some versions)"
+          weight_g: 20
+          source_id: null
+      oil_used_g: 15
+      ghee_used_g: null
+      butter_used_g: null
+      cream_used_g: null
+      sugar_used_g: null
+      cooked_weight_g: 400
+      calculation_notes: "Regional variations vary significantly. Bengali fish curry uses mustard oil. Goan uses coconut. Values are for a moderate preparation."
+    source_ids: ["ICMR-NIN-IFCT-2017", "fatsecret-fish-curry"]
+    data_quality:
+      confidence: medium
+      method: estimated
+      is_estimated: true
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Highly variable by region, fish type, and gravy base. Bengali (mustard), Goan (coconut), South Indian (tamarind) differ significantly."
+    notes: "Rich in omega-3 fatty acids. Good protein source. Regional variations are significant."
+
+  - id: prawn_curry
+    schema_version: "1.0.0"
+    name: "Prawn Curry (Indian Style)"
+    alternate_names: ["Shrimp Curry", "Jhinga Curry"]
+    local_names:
+      hi: "झींगा करी"
+      ta: "இறால் கறி"
+      te: "రొయ్యల కర్রీ"
+      bn: "চিংড়ির তরকারি"
+    category: meat_fish_and_eggs
+    subcategory: curry
+    regions: ["West India", "South India", "East India", "North India"]
+    dietary_tags: [gluten_free, nut_free, high_protein]
+    allergens: [shellfish]
+    preparation:
+      method: curried
+      food_state: cooked
+      homemade_or_restaurant: homemade
+      description: "Prawns/shrimp cooked in a spiced curry. Popular in coastal regions. Goan prawn curry uses coconut milk."
+    standard_serving:
+      description: "1 bowl prawn curry"
+      weight_g: 200
+      piece_count: null
+      size_details: "Prawns with curry gravy"
+    nutrition_per_100g:
+      energy_kcal: 105
+      protein_g: 16.0
+      carbohydrate_g: 2.0
+      total_fat_g: 3.5
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: null
+      total_sugars_g: null
+      added_sugars_g: null
+      sodium_mg: null
+      cholesterol_mg: null
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 210
+      protein_g: 32.0
+      carbohydrate_g: 4.0
+      total_fat_g: 7.0
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: null
+      total_sugars_g: null
+      added_sugars_g: null
+      sodium_mg: null
+      cholesterol_mg: null
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    recipe:
+      is_recipe_based: true
+      ingredients:
+        - name: "Prawns (cleaned, deveined)"
+          weight_g: 200
+          source_id: null
+        - name: "Onion"
+          weight_g: 50
+          source_id: null
+        - name: "Tomato"
+          weight_g: 40
+          source_id: null
+        - name: "Coconut milk/grated coconut"
+          weight_g: 30
+          source_id: null
+        - name: "Oil"
+          weight_g: 10
+          source_id: null
+        - name: "Spices (turmeric, cumin, coriander, chili)"
+          weight_g: 5
+          source_id: null
+        - name: "Ginger-garlic paste"
+          weight_g: 5
+          source_id: null
+      oil_used_g: 10
+      ghee_used_g: null
+      butter_used_g: null
+      cream_used_g: null
+      sugar_used_g: null
+      cooked_weight_g: 400
+      calculation_notes: "Prawns shrink significantly when cooked (lose ~40% weight). Coconut adds fat and calories."
+    source_ids: ["ICMR-NIN-IFCT-2017", "fatsecret-prawn-curry"]
+    data_quality:
+      confidence: medium
+      method: estimated
+      is_estimated: true
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Highly variable by region and preparation. Goan versions use coconut milk. Bengali versions use mustard oil."
+    notes: "High protein, low fat seafood. Rich in selenium, vitamin B12, and omega-3 fatty acids."

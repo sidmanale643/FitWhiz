@@ -1,0 +1,112 @@
+foods:
+  - id: dal_tadka
+    schema_version: "1.0.0"
+    name: "Dal Tadka (Toor Dal)"
+    alternate_names: ["Toor Dal Tadka", "Arhar Dal", "Pigeon Pea Dal"]
+    local_names:
+      hi: "तूर दाल तड़का"
+      ta: "துவரம் பருப்பு"
+      te: "కంది పప్పు"
+      bn: "মসুর ডাল"
+      ml: "തുവര പരിപ്പ്"
+    category: lentils_and_legumes
+    subcategory: dal
+    regions: ["North India", "South India", "West India", "East India"]
+    dietary_tags: [vegetarian, vegan, gluten_free, nut_free, high_protein]
+    allergens: []
+    preparation:
+      method: pressure_cooked
+      food_state: cooked
+      homemade_or_restaurant: homemade
+      description: "Toor dal (pigeon peas) pressure-cooked until soft, then tempered with oil/ghee, cumin, mustard seeds, garlic, onion, and tomato. Standard Indian dal preparation."
+    standard_serving:
+      description: "1 bowl cooked dal"
+      weight_g: 200
+      piece_count: null
+      size_details: "Standard katori/bowl"
+    nutrition_per_100g:
+      energy_kcal: 128
+      protein_g: 7.5
+      carbohydrate_g: 21.5
+      total_fat_g: 0.4
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: null
+      total_sugars_g: null
+      added_sugars_g: null
+      sodium_mg: null
+      cholesterol_mg: 0
+      calcium_mg: 25
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: 0
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 256
+      protein_g: 15.0
+      carbohydrate_g: 43.0
+      total_fat_g: 0.8
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: null
+      total_sugars_g: null
+      added_sugars_g: null
+      sodium_mg: null
+      cholesterol_mg: 0
+      calcium_mg: 50
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: 0
+      folate_mcg: null
+    recipe:
+      is_recipe_based: true
+      ingredients:
+        - name: "Toor dal (raw)"
+          weight_g: 60
+          source_id: "ICMR-NIN-IFCT-2017"
+        - name: "Water"
+          weight_g: 300
+          source_id: null
+        - name: "Oil/Ghee"
+          weight_g: 5
+          source_id: null
+        - name: "Onion"
+          weight_g: 30
+          source_id: null
+        - name: "Tomato"
+          weight_g: 30
+          source_id: null
+        - name: "Spices (cumin, mustard, turmeric, garlic)"
+          weight_g: 5
+          source_id: null
+      oil_used_g: 5
+      ghee_used_g: null
+      butter_used_g: null
+      cream_used_g: null
+      sugar_used_g: null
+      cooked_weight_g: 400
+      calculation_notes: "60g raw toor dal yields ~150g cooked dal after absorption of water. Added vegetables and tempering increase total weight. Per-100g values calculated from total recipe nutrition divided by cooked weight."
+    source_ids: ["ICMR-NIN-IFCT-2017", "plantigo-dal-protein"]
+    data_quality:
+      confidence: medium
+      method: calculated
+      is_estimated: true
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Recipe-based calculation. Actual nutrition varies with water ratio (thick vs watery dal), oil/ghee amount, and added ingredients. Thick dal has higher protein per 100g than watery dal."
+    notes: "Most commonly consumed dal in North India. Good source of plant protein. ICMR-NIN IFCT 2017 provides base values for raw toor dal. Cooked values are calculated based on typical home preparation."

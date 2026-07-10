@@ -1,0 +1,190 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/sidmanale/dataset/schemas/indian_food_nutrition.schema.json",
+  "title": "Indian Food Nutrition Record",
+  "description": "Schema for a single food item in the Indian nutrition database",
+  "type": "object",
+  "required": ["id", "schema_version", "name", "category", "standard_serving", "nutrition_per_100g", "data_quality", "source_ids"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*$",
+      "description": "Unique food identifier, snake_case"
+    },
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "alternate_names": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "local_names": {
+      "type": "object",
+      "patternProperties": {
+        "^[a-z]{2}$": { "type": "string" }
+      }
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "grains_and_staples", "lentils_and_legumes", "vegetables_and_curries",
+        "meat_fish_and_eggs", "dairy", "snacks_and_street_food",
+        "complete_meals", "sweets_and_drinks", "condiments_and_spices", "fruits"
+      ]
+    },
+    "subcategory": {
+      "type": ["string", "null"]
+    },
+    "regions": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "dietary_tags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "vegetarian", "vegan", "gluten_free", "dairy_free", "egg_free",
+          "nut_free", "keto", "low_carb", "high_protein", "Jain", "halal"
+        ]
+      }
+    },
+    "allergens": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "gluten", "dairy", "eggs", "peanuts", "tree_nuts", "soy",
+          "fish", "shellfish", "sesame"
+        ]
+      }
+    },
+    "preparation": {
+      "type": "object",
+      "properties": {
+        "method": {
+          "type": ["string", "null"],
+          "enum": [
+            "boiled", "steamed", "fried", "deep_fried", "pan_fried", "baked",
+            "grilled", "roasted", "raw", "fermented", "pressure_cooked",
+            "sauteed", "tandoor", "curried", null
+          ]
+        },
+        "food_state": {
+          "type": ["string", "null"],
+          "enum": ["raw", "cooked", "dried", "sprouted", "roasted", "fried", null]
+        },
+        "homemade_or_restaurant": {
+          "type": ["string", "null"],
+          "enum": ["homemade", "restaurant", "street_food", "packaged", null]
+        },
+        "description": {
+          "type": ["string", "null"]
+        }
+      }
+    },
+    "standard_serving": {
+      "type": "object",
+      "required": ["description", "weight_g"],
+      "properties": {
+        "description": { "type": "string" },
+        "weight_g": { "type": "number", "minimum": 0 },
+        "volume_ml": { "type": ["number", "null"], "minimum": 0 },
+        "piece_count": { "type": ["number", "null"], "minimum": 0 },
+        "size_details": { "type": ["string", "null"] }
+      }
+    },
+    "nutrition_per_100g": {
+      "$ref": "#/$defs/nutrition_values"
+    },
+    "nutrition_per_serving": {
+      "$ref": "#/$defs/nutrition_values"
+    },
+    "recipe": {
+      "type": ["object", "null"],
+      "properties": {
+        "is_recipe_based": { "type": "boolean" },
+        "ingredients": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["name", "weight_g"],
+            "properties": {
+              "name": { "type": "string" },
+              "weight_g": { "type": "number", "minimum": 0 },
+              "source_id": { "type": ["string", "null"] }
+            }
+          }
+        },
+        "oil_used_g": { "type": ["number", "null"], "minimum": 0 },
+        "ghee_used_g": { "type": ["number", "null"], "minimum": 0 },
+        "butter_used_g": { "type": ["number", "null"], "minimum": 0 },
+        "cream_used_g": { "type": ["number", "null"], "minimum": 0 },
+        "sugar_used_g": { "type": ["number", "null"], "minimum": 0 },
+        "cooked_weight_g": { "type": ["number", "null"], "minimum": 0 },
+        "calculation_notes": { "type": ["string", "null"] }
+      }
+    },
+    "source_ids": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string" }
+    },
+    "data_quality": {
+      "type": "object",
+      "required": ["confidence", "method", "is_estimated", "manually_reviewed"],
+      "properties": {
+        "confidence": {
+          "type": "string",
+          "enum": ["high", "medium", "low"]
+        },
+        "method": {
+          "type": "string",
+          "enum": ["authoritative", "calculated", "estimated", "manufacturer_label", "usda_proxy"]
+        },
+        "is_estimated": { "type": "boolean" },
+        "manually_reviewed": { "type": "boolean" },
+        "last_researched_at": { "type": ["string", "null"] },
+        "last_verified_at": { "type": ["string", "null"] },
+        "limitations": { "type": ["string", "null"] }
+      }
+    },
+    "notes": { "type": ["string", "null"] }
+  },
+  "$defs": {
+    "nutrition_values": {
+      "type": "object",
+      "properties": {
+        "energy_kcal": { "type": ["number", "null"] },
+        "protein_g": { "type": ["number", "null"] },
+        "carbohydrate_g": { "type": ["number", "null"] },
+        "total_fat_g": { "type": ["number", "null"] },
+        "saturated_fat_g": { "type": ["number", "null"] },
+        "monounsaturated_fat_g": { "type": ["number", "null"] },
+        "polyunsaturated_fat_g": { "type": ["number", "null"] },
+        "trans_fat_g": { "type": ["number", "null"] },
+        "fiber_g": { "type": ["number", "null"] },
+        "total_sugars_g": { "type": ["number", "null"] },
+        "added_sugars_g": { "type": ["number", "null"] },
+        "sodium_mg": { "type": ["number", "null"] },
+        "cholesterol_mg": { "type": ["number", "null"] },
+        "calcium_mg": { "type": ["number", "null"] },
+        "iron_mg": { "type": ["number", "null"] },
+        "magnesium_mg": { "type": ["number", "null"] },
+        "phosphorus_mg": { "type": ["number", "null"] },
+        "potassium_mg": { "type": ["number", "null"] },
+        "zinc_mg": { "type": ["number", "null"] },
+        "vitamin_a_mcg": { "type": ["number", "null"] },
+        "vitamin_c_mg": { "type": ["number", "null"] },
+        "vitamin_b12_mcg": { "type": ["number", "null"] },
+        "folate_mcg": { "type": ["number", "null"] }
+      }
+    }
+  },
+  "additionalProperties": false
+}

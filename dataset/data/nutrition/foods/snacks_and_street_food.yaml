@@ -1,0 +1,1147 @@
+foods:
+  - id: samosa
+    schema_version: "1.0.0"
+    name: "Samosa (Potato & Peas)"
+    alternate_names: ["Aloo Samosa", "Vegetable Samosa"]
+    local_names:
+      hi: "समोसा"
+      ta: "சமோசா"
+      te: "సమోసా"
+      bn: "সমুচা"
+      ml: "സമോസ"
+    category: snacks_and_street_food
+    subcategory: fried_snack
+    regions: ["North India", "South India", "West India", "East India"]
+    dietary_tags: [vegetarian, vegan, nut_free]
+    allergens: [gluten]
+    preparation:
+      method: deep_fried
+      food_state: cooked
+      homemade_or_restaurant: street_food
+      description: "Triangular pastry made from refined flour (maida) dough, filled with spiced potato and peas mixture, then deep-fried until golden and crispy."
+    standard_serving:
+      description: "1 medium samosa"
+      weight_g: 100
+      piece_count: 1
+      size_details: "Standard street-style medium samosa, approximately 8-10cm"
+    nutrition_per_100g:
+      energy_kcal: 309
+      protein_g: 5.1
+      carbohydrate_g: 33.1
+      total_fat_g: 17.4
+      saturated_fat_g: 4.4
+      monounsaturated_fat_g: 6.2
+      polyunsaturated_fat_g: 5.0
+      trans_fat_g: null
+      fiber_g: 1.8
+      total_sugars_g: 1.3
+      added_sugars_g: null
+      sodium_mg: 388
+      cholesterol_mg: 14
+      calcium_mg: 32
+      iron_mg: 2.2
+      magnesium_mg: null
+      phosphorus_mg: 72
+      potassium_mg: 165
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 0.4
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 309
+      protein_g: 5.1
+      carbohydrate_g: 33.1
+      total_fat_g: 17.4
+      saturated_fat_g: 4.4
+      monounsaturated_fat_g: 6.2
+      polyunsaturated_fat_g: 5.0
+      trans_fat_g: null
+      fiber_g: 1.8
+      total_sugars_g: 1.3
+      added_sugars_g: null
+      sodium_mg: 388
+      cholesterol_mg: 14
+      calcium_mg: 32
+      iron_mg: 2.2
+      magnesium_mg: null
+      phosphorus_mg: 72
+      potassium_mg: 165
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 0.4
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    recipe:
+      is_recipe_based: true
+      ingredients:
+        - name: "Refined flour (maida)"
+          weight_g: 30
+          source_id: null
+        - name: "Potato (boiled, mashed)"
+          weight_g: 35
+          source_id: null
+        - name: "Green peas"
+          weight_g: 10
+          source_id: null
+        - name: "Oil (for deep frying, absorbed)"
+          weight_g: 15
+          source_id: null
+        - name: "Spices (cumin, coriander, chili, garam masala)"
+          weight_g: 3
+          source_id: null
+        - name: "Onion"
+          weight_g: 7
+          source_id: null
+      oil_used_g: 15
+      ghee_used_g: null
+      butter_used_g: null
+      cream_used_g: null
+      sugar_used_g: null
+      cooked_weight_g: 100
+      calculation_notes: "Approximate recipe for 1 medium samosa. Dough absorbs oil during deep frying. Typical oil absorption is 10-15% of weight."
+    source_ids: ["USDA-FDC-2024", "fatsecret-samosa"]
+    data_quality:
+      confidence: medium
+      method: estimated
+      is_estimated: true
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "USDA data for samosa (turnovers filled with potatoes and peas, fried). Indian street samosas may have higher oil absorption. Size varies significantly (50-200g)."
+    notes: "Popular Indian snack. High in calories and fat due to deep frying. Per-100g values from USDA FoodData Central. Street samosas may vary in size and oil content."
+
+  - id: vada_pav
+    schema_version: "1.0.0"
+    name: "Vada Pav"
+    alternate_names: ["Wada Pav", "Bombay Burger"]
+    local_names:
+      hi: "वड़ा पाव"
+      ta: "வடா பாவ்"
+      te: "వడా పావ్"
+      bn: "বড়া পাও"
+    category: snacks_and_street_food
+    subcategory: fried_snack
+    regions: ["West India", "North India", "South India"]
+    dietary_tags: [vegetarian, nut_free]
+    allergens: [gluten]
+    preparation:
+      method: deep_fried
+      food_state: cooked
+      homemade_or_restaurant: street_food
+      description: "Spiced potato fritter (batata vada) placed inside a soft bread roll (pav) with green chutney and fried chili. Mumbai's iconic street food."
+    standard_serving:
+      description: "1 vada pav"
+      weight_g: 180
+      piece_count: 1
+      size_details: "One complete vada pav with pav, vada, and chutneys"
+    nutrition_per_100g:
+      energy_kcal: 273
+      protein_g: 5.5
+      carbohydrate_g: 34.2
+      total_fat_g: 12.4
+      saturated_fat_g: 2.1
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 2.8
+      total_sugars_g: 3.2
+      added_sugars_g: null
+      sodium_mg: 362
+      cholesterol_mg: 0
+      calcium_mg: 51
+      iron_mg: 2.5
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 4.2
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 491
+      protein_g: 9.9
+      carbohydrate_g: 61.6
+      total_fat_g: 22.3
+      saturated_fat_g: 3.8
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 5.0
+      total_sugars_g: 5.8
+      added_sugars_g: null
+      sodium_mg: 652
+      cholesterol_mg: 0
+      calcium_mg: 92
+      iron_mg: 4.5
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 7.6
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    recipe:
+      is_recipe_based: true
+      ingredients:
+        - name: "Pav (bread roll)"
+          weight_g: 60
+          source_id: null
+        - name: "Potato (boiled, mashed)"
+          weight_g: 80
+          source_id: null
+        - name: "Gram flour (besan, for coating)"
+          weight_g: 15
+          source_id: null
+        - name: "Oil (for deep frying, absorbed)"
+          weight_g: 20
+          source_id: null
+        - name: "Green chutney"
+          weight_g: 5
+          source_id: null
+        - name: "Spices (mustard seeds, turmeric, chili, garlic)"
+          weight_g: 3
+          source_id: null
+      oil_used_g: 20
+      ghee_used_g: null
+      butter_used_g: null
+      cream_used_g: null
+      sugar_used_g: null
+      cooked_weight_g: 180
+      calculation_notes: "One vada pav = 1 pav + 1 batata vada + chutneys. Deep-fried vada absorbs oil."
+    source_ids: ["fatsecret-vada-pav", "ICMR-NIN-IFCT-2017"]
+    data_quality:
+      confidence: medium
+      method: estimated
+      is_estimated: true
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Recipe-based calculation. Street vada pav varies in size and oil content. Chutneys add sodium and sugar."
+    notes: "Mumbai's iconic street food. High in calories and fat from deep frying. Available across India."
+
+  - id: pav_bhaji
+    schema_version: "1.0.0"
+    name: "Pav Bhaji"
+    alternate_names: ["Pav Bhaji Masala"]
+    local_names:
+      hi: "पाव भाजी"
+      ta: "பாவ் பாஜி"
+      te: "పావ్ భాజి"
+      bn: "পাও ভাজি"
+    category: snacks_and_street_food
+    subcategory: cooked_curry
+    regions: ["West India", "North India", "South India"]
+    dietary_tags: [vegetarian, nut_free]
+    allergens: [gluten, dairy]
+    preparation:
+      method: pan_fried
+      food_state: cooked
+      homemade_or_restaurant: street_food
+      description: "Spiced mashed vegetable curry (bhaji) served with butter-toasted bread rolls (pav). The bhaji contains potatoes, tomatoes, onions, and mixed vegetables cooked with pav bhaji masala."
+    standard_serving:
+      description: "1 plate pav bhaji"
+      weight_g: 300
+      piece_count: 2
+      size_details: "2 pav + 1 bowl bhaji with butter"
+    nutrition_per_100g:
+      energy_kcal: 150
+      protein_g: 3.2
+      carbohydrate_g: 18.5
+      total_fat_g: 7.2
+      saturated_fat_g: 2.8
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 2.5
+      total_sugars_g: 3.0
+      added_sugars_g: null
+      sodium_mg: 310
+      cholesterol_mg: 12
+      calcium_mg: 42
+      iron_mg: 1.8
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 12.0
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 450
+      protein_g: 9.6
+      carbohydrate_g: 55.5
+      total_fat_g: 21.6
+      saturated_fat_g: 8.4
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 7.5
+      total_sugars_g: 9.0
+      added_sugars_g: null
+      sodium_mg: 930
+      cholesterol_mg: 36
+      calcium_mg: 126
+      iron_mg: 5.4
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 36.0
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    recipe:
+      is_recipe_based: true
+      ingredients:
+        - name: "Pav (bread roll)"
+          weight_g: 120
+          source_id: null
+        - name: "Potato (boiled, mashed)"
+          weight_g: 100
+          source_id: null
+        - name: "Tomato"
+          weight_g: 50
+          source_id: null
+        - name: "Onion"
+          weight_g: 30
+          source_id: null
+        - name: "Mixed vegetables (cauliflower, peas, capsicum)"
+          weight_g: 50
+          source_id: null
+        - name: "Butter"
+          weight_g: 15
+          source_id: null
+        - name: "Pav bhaji masala"
+          weight_g: 5
+          source_id: null
+        - name: "Oil"
+          weight_g: 5
+          source_id: null
+      oil_used_g: 20
+      ghee_used_g: null
+      butter_used_g: 15
+      cream_used_g: null
+      sugar_used_g: null
+      cooked_weight_g: 300
+      calculation_notes: "Recipe for 1 plate: 2 pav + bhaji. Butter is key ingredient in bhaji and for toasting pav."
+    source_ids: ["fatsecret-pav-bhaji", "ICMR-NIN-IFCT-2017"]
+    data_quality:
+      confidence: medium
+      method: estimated
+      is_estimated: true
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Recipe-based calculation. Street versions use more butter. Homemade versions vary."
+    notes: "Popular Mumbai street food. Rich in vegetables but high in butter. Served with onion and lemon."
+
+  - id: pani_puri
+    schema_version: "1.0.0"
+    name: "Pani Puri (Gol Gappa)"
+    alternate_names: ["Gol Gappa", "Puchka", "Pani Puri"]
+    local_names:
+      hi: "पानी पुरी"
+      ta: "பானி பூரி"
+      te: "పానీ పూరీ"
+      bn: "ফুচকা"
+    category: snacks_and_street_food
+    subcategory: fried_snack
+    regions: ["North India", "South India", "West India", "East India"]
+    dietary_tags: [vegetarian, nut_free]
+    allergens: [gluten]
+    preparation:
+      method: deep_fried
+      food_state: cooked
+      homemade_or_restaurant: street_food
+      description: "Hollow crispy puri filled with spiced water (pani), tamarind chutney, chickpeas, potato, and onions. Eaten in one bite."
+    standard_serving:
+      description: "6 pani puri"
+      weight_g: 180
+      piece_count: 6
+      size_details: "6 puris with filling and pani"
+    nutrition_per_100g:
+      energy_kcal: 148
+      protein_g: 3.2
+      carbohydrate_g: 18.5
+      total_fat_g: 6.8
+      saturated_fat_g: 1.0
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 2.1
+      total_sugars_g: 2.5
+      added_sugars_g: null
+      sodium_mg: 285
+      cholesterol_mg: 0
+      calcium_mg: 35
+      iron_mg: 1.8
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 3.5
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 266
+      protein_g: 5.8
+      carbohydrate_g: 33.3
+      total_fat_g: 12.2
+      saturated_fat_g: 1.8
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 3.8
+      total_sugars_g: 4.5
+      added_sugars_g: null
+      sodium_mg: 513
+      cholesterol_mg: 0
+      calcium_mg: 63
+      iron_mg: 3.2
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 6.3
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    recipe:
+      is_recipe_based: true
+      ingredients:
+        - name: "Puri (fried hollow shell)"
+          weight_g: 15
+          source_id: null
+        - name: "Spiced water (pani)"
+          weight_g: 50
+          source_id: null
+        - name: "Potato (boiled, mashed)"
+          weight_g: 15
+          source_id: null
+        - name: "Chickpeas (cooked)"
+          weight_g: 10
+          source_id: null
+        - name: "Tamarind chutney"
+          weight_g: 5
+          source_id: null
+        - name: "Onion (finely chopped)"
+          weight_g: 5
+          source_id: null
+      oil_used_g: 5
+      ghee_used_g: null
+      butter_used_g: null
+      cream_used_g: null
+      sugar_used_g: null
+      cooked_weight_g: 180
+      calculation_notes: "Per 6 puris. Each puri ~15g + filling + pani. Very low fat per piece but eaten in quantity."
+    source_ids: ["fatsecret-pani-puri", "ICMR-NIN-IFCT-2017"]
+    data_quality:
+      confidence: medium
+      method: estimated
+      is_estimated: true
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Recipe-based. Pani and chutney composition varies. Low calorie per piece."
+    notes: "Popular street snack across India. Each piece is low calorie but typically 6-8 eaten per serving."
+
+  - id: bhel_puri
+    schema_version: "1.0.0"
+    name: "Bhel Puri"
+    alternate_names: ["Bhelpuri"]
+    local_names:
+      hi: "भेल पुरी"
+      ta: "பேல் பூரி"
+      te: "భేల్ పూరీ"
+      bn: "ভেলপুরি"
+    category: snacks_and_street_food
+    subcategory: mixed_snack
+    regions: ["North India", "South India", "West India", "East India"]
+    dietary_tags: [vegetarian, vegan, nut_free]
+    allergens: [gluten]
+    preparation:
+      method: raw
+      food_state: cooked
+      homemade_or_restaurant: street_food
+      description: "Puffed rice mixed with chopped onions, tomatoes, potatoes, sev, chutneys, and spices. A savory chaat item."
+    standard_serving:
+      description: "1 plate bhel puri"
+      weight_g: 150
+      piece_count: null
+      size_details: "Standard paper plate serving"
+    nutrition_per_100g:
+      energy_kcal: 135
+      protein_g: 3.0
+      carbohydrate_g: 22.0
+      total_fat_g: 4.2
+      saturated_fat_g: 0.6
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 1.8
+      total_sugars_g: 3.5
+      added_sugars_g: null
+      sodium_mg: 312
+      cholesterol_mg: 0
+      calcium_mg: 28
+      iron_mg: 1.5
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 6.0
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 203
+      protein_g: 4.5
+      carbohydrate_g: 33.0
+      total_fat_g: 6.3
+      saturated_fat_g: 0.9
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 2.7
+      total_sugars_g: 5.3
+      added_sugars_g: null
+      sodium_mg: 468
+      cholesterol_mg: 0
+      calcium_mg: 42
+      iron_mg: 2.3
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 9.0
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    recipe:
+      is_recipe_based: true
+      ingredients:
+        - name: "Puffed rice (murmura)"
+          weight_g: 50
+          source_id: null
+        - name: "Sev (fried gram flour noodles)"
+          weight_g: 15
+          source_id: null
+        - name: "Potato (boiled, chopped)"
+          weight_g: 30
+          source_id: null
+        - name: "Onion (chopped)"
+          weight_g: 20
+          source_id: null
+        - name: "Tomato (chopped)"
+          weight_g: 15
+          source_id: null
+        - name: "Tamarind chutney"
+          weight_g: 10
+          source_id: null
+        - name: "Green chutney"
+          weight_g: 5
+          source_id: null
+        - name: "Spices (chaat masala, cumin, chili)"
+          weight_g: 3
+          source_id: null
+        - name: "Coriander leaves"
+          weight_g: 2
+          source_id: null
+      oil_used_g: 3
+      ghee_used_g: null
+      butter_used_g: null
+      cream_used_g: null
+      sugar_used_g: null
+      cooked_weight_g: 150
+      calculation_notes: "Mixed chaat. Low fat unless heavily topped with sev. Chutneys add sodium and sugar."
+    source_ids: ["fatsecret-bhel-puri", "ICMR-NIN-IFCT-2017"]
+    data_quality:
+      confidence: medium
+      method: estimated
+      is_estimated: true
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Recipe-based. Street versions vary in sev quantity and chutney amounts."
+    notes: "Mumbai chaat item. Light snack when made with less sev. Available across India."
+
+  - id: dhokla
+    schema_version: "1.0.0"
+    name: "Dhokla"
+    alternate_names: ["Khaman Dhokla", "Steamed Dhokla"]
+    local_names:
+      hi: "ढोकला"
+      ta: "தோசை"
+      te: "ఢోక్లా"
+      bn: "ধোকলা"
+    category: snacks_and_street_food
+    subcategory: steamed_snack
+    regions: ["West India", "North India", "South India"]
+    dietary_tags: [vegetarian, vegan, nut_free]
+    allergens: [gluten]
+    preparation:
+      method: steamed
+      food_state: cooked
+      homemade_or_restaurant: street_food
+      description: "Steamed savory cake made from fermented gram flour (besan) batter. Light, spongy, and seasoned with mustard seeds, curry leaves, and green chilies."
+    standard_serving:
+      description: "1 plate dhokla"
+      weight_g: 120
+      piece_count: 4
+      size_details: "4 square pieces"
+    nutrition_per_100g:
+      energy_kcal: 128
+      protein_g: 6.2
+      carbohydrate_g: 18.5
+      total_fat_g: 3.5
+      saturated_fat_g: 0.5
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 1.2
+      total_sugars_g: 2.0
+      added_sugars_g: null
+      sodium_mg: 285
+      cholesterol_mg: 0
+      calcium_mg: 42
+      iron_mg: 1.8
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 2.5
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 154
+      protein_g: 7.4
+      carbohydrate_g: 22.2
+      total_fat_g: 4.2
+      saturated_fat_g: 0.6
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 1.4
+      total_sugars_g: 2.4
+      added_sugars_g: null
+      sodium_mg: 342
+      cholesterol_mg: 0
+      calcium_mg: 50
+      iron_mg: 2.2
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 3.0
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    recipe:
+      is_recipe_based: true
+      ingredients:
+        - name: "Gram flour (besan)"
+          weight_g: 50
+          source_id: null
+        - name: "Semolina (rava)"
+          weight_g: 10
+          source_id: null
+        - name: "Yogurt"
+          weight_g: 20
+          source_id: null
+        - name: "Oil"
+          weight_g: 5
+          source_id: null
+        - name: "Sugar"
+          weight_g: 3
+          source_id: null
+        - name: "Spices (mustard seeds, curry leaves, green chili)"
+          weight_g: 3
+          source_id: null
+        - name: "Fruit salt (ENO)"
+          weight_g: 1
+          source_id: null
+      oil_used_g: 5
+      ghee_used_g: null
+      butter_used_g: null
+      cream_used_g: null
+      sugar_used_g: 3
+      cooked_weight_g: 120
+      calculation_notes: "Steamed, not fried. Low fat. Fermentation improves protein bioavailability."
+    source_ids: ["fatsecret-dhokla", "ICMR-NIN-IFCT-2017"]
+    data_quality:
+      confidence: medium
+      method: estimated
+      is_estimated: true
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Recipe-based. Khaman is a variant made with chickpea flour. Nutrition similar."
+    notes: "Gujarati steamed snack. Light and healthy compared to fried snacks. Popular breakfast item."
+
+  - id: medu_vada
+    schema_version: "1.0.0"
+    name: "Medu Vada"
+    alternate_names: ["Uzhunnu Vada", "Garelu"]
+    local_names:
+      hi: "मेदु वड़ा"
+      ta: "உளுந்து வடை"
+      te: "మేదు వడ"
+      bn: "মেদু বড়া"
+    category: snacks_and_street_food
+    subcategory: fried_snack
+    regions: ["South India", "North India", "West India"]
+    dietary_tags: [vegetarian, vegan, nut_free, high_protein]
+    allergens: []
+    preparation:
+      method: deep_fried
+      food_state: cooked
+      homemade_or_restaurant: street_food
+      description: "Savory deep-fried doughnut made from urad dal (black gram) batter. Crispy outside, soft inside. Common South Indian breakfast item."
+    standard_serving:
+      description: "2 medu vada"
+      weight_g: 100
+      piece_count: 2
+      size_details: "2 medium vadas, approximately 5cm diameter each"
+    nutrition_per_100g:
+      energy_kcal: 292
+      protein_g: 12.5
+      carbohydrate_g: 28.0
+      total_fat_g: 14.5
+      saturated_fat_g: 2.0
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 2.5
+      total_sugars_g: 1.5
+      added_sugars_g: null
+      sodium_mg: 380
+      cholesterol_mg: 0
+      calcium_mg: 35
+      iron_mg: 2.8
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 0
+      vitamin_b12_mcg: 0
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 292
+      protein_g: 12.5
+      carbohydrate_g: 28.0
+      total_fat_g: 14.5
+      saturated_fat_g: 2.0
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 2.5
+      total_sugars_g: 1.5
+      added_sugars_g: null
+      sodium_mg: 380
+      cholesterol_mg: 0
+      calcium_mg: 35
+      iron_mg: 2.8
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 0
+      vitamin_b12_mcg: 0
+      folate_mcg: null
+    recipe:
+      is_recipe_based: true
+      ingredients:
+        - name: "Urad dal (soaked, ground)"
+          weight_g: 60
+          source_id: null
+        - name: "Oil (for deep frying, absorbed)"
+          weight_g: 20
+          source_id: null
+        - name: "Green chili"
+          weight_g: 3
+          source_id: null
+        - name: "Ginger"
+          weight_g: 2
+          source_id: null
+        - name: "Curry leaves"
+          weight_g: 1
+          source_id: null
+        - name: "Black pepper"
+          weight_g: 1
+          source_id: null
+        - name: "Salt"
+          weight_g: 1
+          source_id: null
+      oil_used_g: 20
+      ghee_used_g: null
+      butter_used_g: null
+      cream_used_g: null
+      sugar_used_g: null
+      cooked_weight_g: 100
+      calculation_notes: "Deep-fried urad dal batter. High protein from urad dal. Oil absorption ~30% of batter weight."
+    source_ids: ["ICMR-NIN-IFCT-2017", "fatsecret-medu-vada"]
+    data_quality:
+      confidence: medium
+      method: estimated
+      is_estimated: true
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Recipe-based. Oil absorption varies. Street vadas may be larger."
+    notes: "South Indian breakfast staple. High in protein from urad dal. Served with sambar and coconut chutney."
+
+  - id: aloo_tikki
+    schema_version: "1.0.0"
+    name: "Aloo Tikki"
+    alternate_names: ["Potato Cutlet", "Aloo Tikki Chaat"]
+    local_names:
+      hi: "आलू टिक्की"
+      ta: "ஆலு டிக்கி"
+      te: "ఆలూ టిక్కీ"
+      bn: "আলু টিক্কি"
+    category: snacks_and_street_food
+    subcategory: fried_snack
+    regions: ["North India", "South India", "West India", "East India"]
+    dietary_tags: [vegetarian, nut_free]
+    allergens: [gluten]
+    preparation:
+      method: pan_fried
+      food_state: cooked
+      homemade_or_restaurant: street_food
+      description: "Spiced potato patties shallow-fried until golden brown. Served as chaat with chutneys, yogurt, and sev."
+    standard_serving:
+      description: "2 aloo tikki"
+      weight_g: 120
+      piece_count: 2
+      size_details: "2 medium patties, approximately 6cm diameter"
+    nutrition_per_100g:
+      energy_kcal: 185
+      protein_g: 3.5
+      carbohydrate_g: 22.0
+      total_fat_g: 9.5
+      saturated_fat_g: 1.5
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 2.0
+      total_sugars_g: 1.8
+      added_sugars_g: null
+      sodium_mg: 320
+      cholesterol_mg: 0
+      calcium_mg: 30
+      iron_mg: 1.5
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 8.0
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 222
+      protein_g: 4.2
+      carbohydrate_g: 26.4
+      total_fat_g: 11.4
+      saturated_fat_g: 1.8
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 2.4
+      total_sugars_g: 2.2
+      added_sugars_g: null
+      sodium_mg: 384
+      cholesterol_mg: 0
+      calcium_mg: 36
+      iron_mg: 1.8
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 9.6
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    recipe:
+      is_recipe_based: true
+      ingredients:
+        - name: "Potato (boiled, mashed)"
+          weight_g: 80
+          source_id: null
+        - name: "Breadcrumbs"
+          weight_g: 10
+          source_id: null
+        - name: "Oil (for shallow frying)"
+          weight_g: 10
+          source_id: null
+        - name: "Spices (cumin, coriander, chili, garam masala)"
+          weight_g: 3
+          source_id: null
+        - name: "Green peas"
+          weight_g: 10
+          source_id: null
+        - name: "Ginger (grated)"
+          weight_g: 2
+          source_id: null
+        - name: "Coriander leaves"
+          weight_g: 2
+          source_id: null
+      oil_used_g: 10
+      ghee_used_g: null
+      butter_used_g: null
+      cream_used_g: null
+      sugar_used_g: null
+      cooked_weight_g: 120
+      calculation_notes: "Shallow-fried potato patties. Less oil than deep-fried snacks. Can be made healthier with less oil."
+    source_ids: ["fatsecret-aloo-tikki", "ICMR-NIN-IFCT-2017"]
+    data_quality:
+      confidence: medium
+      method: estimated
+      is_estimated: true
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Recipe-based. Oil content varies with cooking method."
+    notes: "Popular North Indian snack. Lower in calories than deep-fried snacks. Can be served plain or as chaat."
+
+  - id: pakora
+    schema_version: "1.0.0"
+    name: "Pakora (Vegetable Fritters)"
+    alternate_names: ["Pakoda", "Bhajia", "Vegetable Pakora"]
+    local_names:
+      hi: "पकौड़ा"
+      ta: "பகோடா"
+      te: "పకోడా"
+      bn: "পকোড়া"
+    category: snacks_and_street_food
+    subcategory: fried_snack
+    regions: ["North India", "South India", "West India", "East India"]
+    dietary_tags: [vegetarian, vegan, nut_free]
+    allergens: [gluten]
+    preparation:
+      method: deep_fried
+      food_state: cooked
+      homemade_or_restaurant: street_food
+      description: "Mixed vegetable fritters made by dipping sliced vegetables (onion, potato, cauliflower, chili) in spiced gram flour (besan) batter and deep-frying until crispy."
+    standard_serving:
+      description: "1 plate pakora"
+      weight_g: 100
+      piece_count: 6
+      size_details: "6-8 medium pieces"
+    nutrition_per_100g:
+      energy_kcal: 252
+      protein_g: 5.8
+      carbohydrate_g: 22.0
+      total_fat_g: 15.8
+      saturated_fat_g: 2.2
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 2.5
+      total_sugars_g: 2.0
+      added_sugars_g: null
+      sodium_mg: 340
+      cholesterol_mg: 0
+      calcium_mg: 35
+      iron_mg: 2.0
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 4.0
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 252
+      protein_g: 5.8
+      carbohydrate_g: 22.0
+      total_fat_g: 15.8
+      saturated_fat_g: 2.2
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 2.5
+      total_sugars_g: 2.0
+      added_sugars_g: null
+      sodium_mg: 340
+      cholesterol_mg: 0
+      calcium_mg: 35
+      iron_mg: 2.0
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 4.0
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    recipe:
+      is_recipe_based: true
+      ingredients:
+        - name: "Mixed vegetables (onion, potato, cauliflower)"
+          weight_g: 50
+          source_id: null
+        - name: "Gram flour (besan, batter)"
+          weight_g: 25
+          source_id: null
+        - name: "Oil (for deep frying, absorbed)"
+          weight_g: 15
+          source_id: null
+        - name: "Spices (cumin, coriander, chili, turmeric)"
+          weight_g: 3
+          source_id: null
+        - name: "Green chili"
+          weight_g: 2
+          source_id: null
+        - name: "Salt"
+          weight_g: 1
+          source_id: null
+        - name: "Water (for batter)"
+          weight_g: 4
+          source_id: null
+      oil_used_g: 15
+      ghee_used_g: null
+      butter_used_g: null
+      cream_used_g: null
+      sugar_used_g: null
+      cooked_weight_g: 100
+      calculation_notes: "Deep-fried fritters. Besan batter absorbs oil. Common during monsoon season."
+    source_ids: ["fatsecret-pakora", "ICMR-NIN-IFCT-2017"]
+    data_quality:
+      confidence: medium
+      method: estimated
+      is_estimated: true
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Recipe-based. Oil absorption varies. Commonly served with tea."
+    notes: "Popular monsoon snack. Deep-fried, so high in calories. Served with green or tamarind chutney."
+
+  - id: chole_bhature
+    schema_version: "1.0.0"
+    name: "Chole Bhature"
+    alternate_names: ["Chana Bhatura", "Chole Bhature"]
+    local_names:
+      hi: "छोले भटूरे"
+      ta: "சோளே பாதுரே"
+      te: "ఛోలే భాటూరే"
+      bn: "ছোলে ভাতুরে"
+    category: snacks_and_street_food
+    subcategory: fried_curry
+    regions: ["North India", "West India", "East India"]
+    dietary_tags: [vegetarian, nut_free]
+    allergens: [gluten]
+    preparation:
+      method: deep_fried
+      food_state: cooked
+      homemade_or_restaurant: street_food
+      description: "Spiced chickpea curry (chole) served with deep-fried puffed bread (bhature). A rich and filling Punjabi dish."
+    standard_serving:
+      description: "1 plate chole bhature"
+      weight_g: 350
+      piece_count: 2
+      size_details: "2 bhature + 1 bowl chole"
+    nutrition_per_100g:
+      energy_kcal: 195
+      protein_g: 6.5
+      carbohydrate_g: 22.0
+      total_fat_g: 8.5
+      saturated_fat_g: 1.8
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 3.5
+      total_sugars_g: 2.5
+      added_sugars_g: null
+      sodium_mg: 320
+      cholesterol_mg: 0
+      calcium_mg: 55
+      iron_mg: 3.0
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 6.0
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 683
+      protein_g: 22.8
+      carbohydrate_g: 77.0
+      total_fat_g: 29.8
+      saturated_fat_g: 6.3
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 12.3
+      total_sugars_g: 8.8
+      added_sugars_g: null
+      sodium_mg: 1120
+      cholesterol_mg: 0
+      calcium_mg: 193
+      iron_mg: 10.5
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 21.0
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    recipe:
+      is_recipe_based: true
+      ingredients:
+        - name: "Chickpeas (cooked)"
+          weight_g: 150
+          source_id: null
+        - name: "Refined flour (maida, for bhature)"
+          weight_g: 80
+          source_id: null
+        - name: "Oil (for deep frying, absorbed)"
+          weight_g: 25
+          source_id: null
+        - name: "Onion"
+          weight_g: 30
+          source_id: null
+        - name: "Tomato"
+          weight_g: 30
+          source_id: null
+        - name: "Spices (chole masala, cumin, coriander, chili)"
+          weight_g: 5
+          source_id: null
+        - name: "Ginger-garlic paste"
+          weight_g: 5
+          source_id: null
+        - name: "Green chili"
+          weight_g: 3
+          source_id: null
+        - name: "Coriander leaves"
+          weight_g: 2
+          source_id: null
+      oil_used_g: 25
+      ghee_used_g: null
+      butter_used_g: null
+      cream_used_g: null
+      sugar_used_g: null
+      cooked_weight_g: 350
+      calculation_notes: "2 bhature (fried) + chole (chickpea curry). Very high calorie, high fat, high carb meal."
+    source_ids: ["fatsecret-chole-bhature", "ICMR-NIN-IFCT-2017"]
+    data_quality:
+      confidence: medium
+      method: estimated
+      is_estimated: true
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Recipe-based. Street versions use more oil. Very calorie-dense meal."
+    notes: "Popular Punjabi dish. Very high in calories and fat. Best enjoyed occasionally. High protein from chickpeas."

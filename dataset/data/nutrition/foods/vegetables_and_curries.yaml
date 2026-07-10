@@ -1,0 +1,1111 @@
+foods:
+  - id: aloo_sabzi
+    schema_version: "1.0.0"
+    name: "Aloo Sabzi (Potato Curry)"
+    alternate_names: ["Potato Curry", "Aloo Tamatar"]
+    local_names:
+      hi: "आलू सब्ज़ी"
+      ta: "உருளைக்கிழங்கு கறி"
+      te: "ఆలూ కూర"
+      bn: "আলুর তরকারি"
+    category: vegetables_and_curries
+    subcategory: curry
+    regions: ["North India", "South India", "West India", "East India"]
+    dietary_tags: [vegetarian, vegan, gluten_free, nut_free]
+    allergens: []
+    preparation:
+      method: sauteed
+      food_state: cooked
+      homemade_or_restaurant: homemade
+      description: "Potatoes cooked with onions, tomatoes, and spices. Common everyday vegetable dish."
+    standard_serving:
+      description: "1 bowl aloo sabzi"
+      weight_g: 150
+      piece_count: null
+      size_details: "Standard katori/bowl"
+    nutrition_per_100g:
+      energy_kcal: 115
+      protein_g: 1.8
+      carbohydrate_g: 16.5
+      total_fat_g: 5.0
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 2.5
+      total_sugars_g: null
+      added_sugars_g: null
+      sodium_mg: null
+      cholesterol_mg: 0
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 173
+      protein_g: 2.7
+      carbohydrate_g: 24.8
+      total_fat_g: 7.5
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 3.8
+      total_sugars_g: null
+      added_sugars_g: null
+      sodium_mg: null
+      cholesterol_mg: 0
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    recipe:
+      is_recipe_based: true
+      ingredients:
+        - name: "Potato"
+          weight_g: 150
+          source_id: null
+        - name: "Onion"
+          weight_g: 30
+          source_id: null
+        - name: "Tomato"
+          weight_g: 30
+          source_id: null
+        - name: "Oil"
+          weight_g: 8
+          source_id: null
+        - name: "Spices"
+          weight_g: 3
+          source_id: null
+      oil_used_g: 8
+      cooked_weight_g: 200
+      calculation_notes: "Typical home-style aloo sabzi."
+    source_ids: ["desiutils-meals"]
+    data_quality:
+      confidence: medium
+      method: estimated
+      is_estimated: true
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Recipe-based estimate. Oil amount varies significantly."
+    notes: "Common everyday vegetable. Oil amount is the main variable."
+
+  - id: palak-paneer
+    schema_version: "1.0.0"
+    name: "Palak Paneer"
+    alternate_names: ["Spinach Cottage Cheese"]
+    local_names:
+      hi: "पालक पनीर"
+      ta: "பாலக் பன்னீர்"
+      te: "పాలక్ పనీర్"
+      bn: "পালং পনির"
+    category: vegetables_and_curries
+    subcategory: curry
+    regions: ["North India"]
+    dietary_tags: [vegetarian, gluten_free, nut_free, high_protein]
+    allergens: [dairy]
+    preparation:
+      method: sauteed
+      food_state: cooked
+      homemade_or_restaurant: homemade
+      description: "Paneer cubes in a spiced spinach gravy. Rich in iron and protein."
+    standard_serving:
+      description: "1 bowl palak paneer"
+      weight_g: 200
+      piece_count: null
+      size_details: "Standard katori/bowl"
+    nutrition_per_100g:
+      energy_kcal: 160
+      protein_g: 10.0
+      carbohydrate_g: 5.5
+      total_fat_g: 11.0
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 2.0
+      total_sugars_g: null
+      added_sugars_g: null
+      sodium_mg: null
+      cholesterol_mg: null
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 320
+      protein_g: 20.0
+      carbohydrate_g: 11.0
+      total_fat_g: 22.0
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 4.0
+      total_sugars_g: null
+      added_sugars_g: null
+      sodium_mg: null
+      cholesterol_mg: null
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    recipe:
+      is_recipe_based: true
+      ingredients:
+        - name: "Paneer"
+          weight_g: 100
+          source_id: null
+        - name: "Spinach"
+          weight_g: 150
+          source_id: null
+        - name: "Onion"
+          weight_g: 30
+          source_id: null
+        - name: "Tomato"
+          weight_g: 20
+          source_id: null
+        - name: "Oil/Ghee"
+          weight_g: 10
+          source_id: null
+        - name: "Spices"
+          weight_g: 3
+          source_id: null
+      oil_used_g: 10
+      cooked_weight_g: 300
+      calculation_notes: "Typical home recipe with 100g paneer per 200g serving."
+    source_ids: ["desiutils-meals"]
+    data_quality:
+      confidence: medium
+      method: estimated
+      is_estimated: true
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Recipe-based estimate. Paneer and oil amounts vary."
+    notes: "Rich in iron from spinach and protein from paneer."
+
+  - id: bhindi_masala
+    schema_version: "1.0.0"
+    name: "Bhindi Masala (Okra Stir Fry)"
+    alternate_names: ["Okra Curry", "Lady's Finger"]
+    local_names:
+      hi: "भिंडी मसाला"
+      ta: "வெந்தைக்காய் கறி"
+      te: "భిండి మసాలా"
+      bn: "ভিন্ডি ভাজি"
+    category: vegetables_and_curries
+    subcategory: dry_vegetable
+    regions: ["North India", "West India", "South India"]
+    dietary_tags: [vegetarian, vegan, gluten_free, nut_free]
+    allergens: []
+    preparation:
+      method: sauteed
+      food_state: cooked
+      homemade_or_restaurant: homemade
+      description: "Okra cooked with onions, tomatoes, and spices. Dry preparation."
+    standard_serving:
+      description: "1 bowl bhindi masala"
+      weight_g: 150
+      piece_count: null
+      size_details: "Standard katori/bowl"
+    nutrition_per_100g:
+      energy_kcal: 100
+      protein_g: 2.5
+      carbohydrate_g: 10.0
+      total_fat_g: 5.5
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 3.0
+      total_sugars_g: null
+      added_sugars_g: null
+      sodium_mg: null
+      cholesterol_mg: 0
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 150
+      protein_g: 3.8
+      carbohydrate_g: 15.0
+      total_fat_g: 8.3
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 4.5
+      total_sugars_g: null
+      added_sugars_g: null
+      sodium_mg: null
+      cholesterol_mg: 0
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    recipe: null
+    source_ids: ["ICMR-NIN-IFCT-2017"]
+    data_quality:
+      confidence: medium
+      method: estimated
+      is_estimated: true
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Estimated from okra base data with oil/cooking adjustments."
+    notes: "Okra is low in calories. Fat content depends on oil used."
+
+  - id: mixed_veg_curry
+    schema_version: "1.0.0"
+    name: "Mixed Vegetable Curry"
+    alternate_names: ["Mix Veg", "Seasonal Vegetable Curry"]
+    local_names:
+      hi: "मिक्स सब्ज़ी"
+      ta: "கலவை காய்கறி"
+      te: "మిక్స్ కూర"
+      bn: "মিক্স সবজি"
+    category: vegetables_and_curries
+    subcategory: curry
+    regions: ["North India", "South India", "West India", "East India"]
+    dietary_tags: [vegetarian, vegan, gluten_free, nut_free]
+    allergens: []
+    preparation:
+      method: curried
+      food_state: cooked
+      homemade_or_restaurant: homemade
+      description: "Seasonal mixed vegetables cooked with onions, tomatoes, and spices."
+    standard_serving:
+      description: "1 bowl mixed veg curry"
+      weight_g: 200
+      piece_count: null
+      size_details: "Standard katori/bowl"
+    nutrition_per_100g:
+      energy_kcal: 85
+      protein_g: 2.0
+      carbohydrate_g: 10.0
+      total_fat_g: 4.0
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 3.0
+      total_sugars_g: null
+      added_sugars_g: null
+      sodium_mg: null
+      cholesterol_mg: 0
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 170
+      protein_g: 4.0
+      carbohydrate_g: 20.0
+      total_fat_g: 8.0
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 6.0
+      total_sugars_g: null
+      added_sugars_g: null
+      sodium_mg: null
+      cholesterol_mg: 0
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    recipe:
+      is_recipe_based: true
+      ingredients:
+        - name: "Mixed seasonal vegetables"
+          weight_g: 300
+          source_id: null
+        - name: "Onion"
+          weight_g: 30
+          source_id: null
+        - name: "Tomato"
+          weight_g: 30
+          source_id: null
+        - name: "Oil"
+          weight_g: 10
+          source_id: null
+        - name: "Spices"
+          weight_g: 3
+          source_id: null
+      oil_used_g: 10
+      cooked_weight_g: 350
+      calculation_notes: "Typical mixed vegetable curry with moderate oil."
+    source_ids: ["desiutils-meals"]
+    data_quality:
+      confidence: medium
+      method: estimated
+      is_estimated: true
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Nutrition varies with vegetable mix and oil amount."
+    notes: "Light vegetable curry. Good source of fiber and vitamins."
+
+  - id: chole_chickpea_curry
+    schema_version: "1.0.0"
+    name: "Chole (Chickpea Curry)"
+    alternate_names: ["Chana Masala", "Chickpea Curry"]
+    local_names:
+      hi: "छोले"
+      ta: "சோள் கறி"
+      te: "ఛోలే"
+      bn: "ছোলা"
+      ml: "ചോള കറി"
+    category: lentils_and_legumes
+    subcategory: curry
+    regions: ["North India", "West India"]
+    dietary_tags: [vegetarian, vegan, gluten_free, nut_free, high_protein]
+    allergens: []
+    preparation:
+      method: curried
+      food_state: cooked
+      homemade_or_restaurant: homemade
+      description: "Chickpeas cooked in a spiced onion-tomato gravy. Rich in protein and fiber."
+    standard_serving:
+      description: "1 bowl chole"
+      weight_g: 200
+      piece_count: null
+      size_details: "Standard katori/bowl"
+    nutrition_per_100g:
+      energy_kcal: 145
+      protein_g: 7.0
+      carbohydrate_g: 18.0
+      total_fat_g: 5.0
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 5.0
+      total_sugars_g: null
+      added_sugars_g: null
+      sodium_mg: null
+      cholesterol_mg: 0
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 290
+      protein_g: 14.0
+      carbohydrate_g: 36.0
+      total_fat_g: 10.0
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 10.0
+      total_sugars_g: null
+      added_sugars_g: null
+      sodium_mg: null
+      cholesterol_mg: 0
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    recipe:
+      is_recipe_based: true
+      ingredients:
+        - name: "Chickpeas (cooked)"
+          weight_g: 150
+          source_id: null
+        - name: "Onion"
+          weight_g: 30
+          source_id: null
+        - name: "Tomato"
+          weight_g: 30
+          source_id: null
+        - name: "Oil"
+          weight_g: 10
+          source_id: null
+        - name: "Spices"
+          weight_g: 3
+          source_id: null
+      oil_used_g: 10
+      cooked_weight_g: 250
+      calculation_notes: "Chickpeas cooked with masala gravy."
+    source_ids: ["ICMR-NIN-IFCT-2017"]
+    data_quality:
+      confidence: medium
+      method: estimated
+      is_estimated: true
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Recipe-based estimate. Oil and chickpea ratio vary."
+    notes: "High in protein and fiber. Popular North Indian dish."
+
+  - id: rajma_kidney_bean_curry
+    schema_version: "1.0.0"
+    name: "Rajma (Kidney Bean Curry)"
+    alternate_names: ["Kidney Bean Curry", "Rajma Masala"]
+    local_names:
+      hi: "राजमा"
+      ta: "ராஜ்மா"
+      te: "రాజ్‌మా"
+      bn: "রাজমা"
+      ml: "രാജ്മ"
+    category: lentils_and_legumes
+    subcategory: curry
+    regions: ["North India", "West India"]
+    dietary_tags: [vegetarian, vegan, gluten_free, nut_free, high_protein]
+    allergens: []
+    preparation:
+      method: curried
+      food_state: cooked
+      homemade_or_restaurant: homemade
+      description: "Kidney beans cooked in a spiced onion-tomato gravy. Protein-rich legume dish."
+    standard_serving:
+      description: "1 bowl rajma"
+      weight_g: 200
+      piece_count: null
+      size_details: "Standard katori/bowl"
+    nutrition_per_100g:
+      energy_kcal: 130
+      protein_g: 7.5
+      carbohydrate_g: 18.0
+      total_fat_g: 3.0
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 5.5
+      total_sugars_g: null
+      added_sugars_g: null
+      sodium_mg: null
+      cholesterol_mg: 0
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 260
+      protein_g: 15.0
+      carbohydrate_g: 36.0
+      total_fat_g: 6.0
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 11.0
+      total_sugars_g: null
+      added_sugars_g: null
+      sodium_mg: null
+      cholesterol_mg: 0
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    recipe:
+      is_recipe_based: true
+      ingredients:
+        - name: "Kidney beans (cooked)"
+          weight_g: 150
+          source_id: null
+        - name: "Onion"
+          weight_g: 30
+          source_id: null
+        - name: "Tomato"
+          weight_g: 30
+          source_id: null
+        - name: "Oil"
+          weight_g: 8
+          source_id: null
+        - name: "Spices"
+          weight_g: 3
+          source_id: null
+      oil_used_g: 8
+      cooked_weight_g: 250
+      calculation_notes: "Kidney beans cooked with masala gravy."
+    source_ids: ["ICMR-NIN-IFCT-2017"]
+    data_quality:
+      confidence: medium
+      method: estimated
+      is_estimated: true
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Recipe-based estimate. Oil and bean ratio vary."
+    notes: "Excellent source of plant protein and fiber. Popular in North India."
+
+  - id: sambar
+    schema_version: "1.0.0"
+    name: "Sambar"
+    alternate_names: ["Sambar Curry"]
+    local_names:
+      hi: "सांभर"
+      ta: "சாம்பார்"
+      te: "సాంబార్"
+      kn: "ಸಾಂಬಾರ್"
+      ml: "സാമ്പാർ"
+    category: lentils_and_legumes
+    subcategory: curry
+    regions: ["South India"]
+    dietary_tags: [vegetarian, vegan, gluten_free, nut_free]
+    allergens: []
+    preparation:
+      method: pressure_cooked
+      food_state: cooked
+      homemade_or_restaurant: homemade
+      description: "Lentil-based vegetable stew with tamarind and sambar powder. Staple South Indian dish."
+    standard_serving:
+      description: "1 bowl sambar"
+      weight_g: 200
+      piece_count: null
+      size_details: "Standard katori/bowl"
+    nutrition_per_100g:
+      energy_kcal: 65
+      protein_g: 3.0
+      carbohydrate_g: 10.0
+      total_fat_g: 1.5
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 2.5
+      total_sugars_g: null
+      added_sugars_g: null
+      sodium_mg: null
+      cholesterol_mg: 0
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 130
+      protein_g: 6.0
+      carbohydrate_g: 20.0
+      total_fat_g: 3.0
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 5.0
+      total_sugars_g: null
+      added_sugars_g: null
+      sodium_mg: null
+      cholesterol_mg: 0
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    recipe:
+      is_recipe_based: true
+      ingredients:
+        - name: "Toor dal (cooked)"
+          weight_g: 50
+          source_id: null
+        - name: "Mixed vegetables"
+          weight_g: 100
+          source_id: null
+        - name: "Tamarind"
+          weight_g: 5
+          source_id: null
+        - name: "Oil"
+          weight_g: 3
+          source_id: null
+        - name: "Sambar powder"
+          weight_g: 5
+          source_id: null
+      oil_used_g: 3
+      cooked_weight_g: 250
+      calculation_notes: "Lentil-based stew with vegetables."
+    source_ids: ["desiutils-meals"]
+    data_quality:
+      confidence: medium
+      method: estimated
+      is_estimated: true
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Watery sambar has lower calories per 100g. Thick sambar higher."
+    notes: "Low-calorie, nutrient-dense. High in vegetables and lentils."
+
+  - id: paneer_butter_masala
+    schema_version: "1.0.0"
+    name: "Paneer Butter Masala"
+    alternate_names: ["Paneer Makhani"]
+    local_names:
+      hi: "पनीर बटर मसाला"
+      ta: "பன்னீர் பட்டர் மசாலா"
+      te: "పనీర్ బటర్ మసాలా"
+      bn: "পনির বাটার মসালা"
+    category: vegetables_and_curries
+    subcategory: curry
+    regions: ["North India"]
+    dietary_tags: [vegetarian, gluten_free, nut_free, high_protein]
+    allergens: [dairy]
+    preparation:
+      method: curried
+      food_state: cooked
+      homemade_or_restaurant: restaurant
+      description: "Paneer cubes in a rich, creamy tomato-butter gravy. Restaurant favorite."
+    standard_serving:
+      description: "1 bowl paneer butter masala"
+      weight_g: 200
+      piece_count: null
+      size_details: "Standard restaurant serving"
+    nutrition_per_100g:
+      energy_kcal: 210
+      protein_g: 10.0
+      carbohydrate_g: 8.5
+      total_fat_g: 15.0
+      saturated_fat_g: 7.5
+      monounsaturated_fat_g: 4.5
+      polyunsaturated_fat_g: 1.5
+      trans_fat_g: null
+      fiber_g: 1.2
+      total_sugars_g: 2.5
+      added_sugars_g: null
+      sodium_mg: 350
+      cholesterol_mg: 30
+      calcium_mg: 180
+      iron_mg: 0.8
+      magnesium_mg: 20
+      phosphorus_mg: 120
+      potassium_mg: 170
+      zinc_mg: 0.5
+      vitamin_a_mcg: 120
+      vitamin_c_mg: 8
+      vitamin_b12_mcg: 0.3
+      folate_mcg: 15
+    nutrition_per_serving:
+      energy_kcal: 420
+      protein_g: 20.0
+      carbohydrate_g: 17.0
+      total_fat_g: 30.0
+      saturated_fat_g: 15.0
+      monounsaturated_fat_g: 9.0
+      polyunsaturated_fat_g: 3.0
+      trans_fat_g: null
+      fiber_g: 2.4
+      total_sugars_g: 5.0
+      added_sugars_g: null
+      sodium_mg: 700
+      cholesterol_mg: 60
+      calcium_mg: 360
+      iron_mg: 1.6
+      magnesium_mg: 40
+      phosphorus_mg: 240
+      potassium_mg: 340
+      zinc_mg: 1.0
+      vitamin_a_mcg: 240
+      vitamin_c_mg: 16
+      vitamin_b12_mcg: 0.6
+      folate_mcg: 30
+    recipe:
+      is_recipe_based: true
+      ingredients:
+        - name: "Paneer"
+          weight_g: 100
+          source_id: null
+        - name: "Tomato puree"
+          weight_g: 80
+          source_id: null
+        - name: "Butter"
+          weight_g: 15
+          source_id: null
+        - name: "Cream"
+          weight_g: 10
+          source_id: null
+        - name: "Onion"
+          weight_g: 20
+          source_id: null
+        - name: "Spices"
+          weight_g: 3
+          source_id: null
+      oil_used_g: null
+      butter_used_g: 15
+      cream_used_g: 10
+      cooked_weight_g: 250
+      calculation_notes: "Rich restaurant-style preparation with butter and cream."
+    source_ids: ["indiancalorie-paneer-butter-masala", "fatsecret-paneer-butter-masala"]
+    data_quality:
+      confidence: medium
+      method: estimated
+      is_estimated: true
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Restaurant versions have significantly more butter/cream. Homemade lighter."
+    notes: "Rich, high-calorie dish. Restaurant versions much higher in fat."
+
+  - id: chicken_tikka
+    schema_version: "1.0.0"
+    name: "Chicken Tikka"
+    alternate_names: ["Tandoori Chicken Tikka"]
+    local_names:
+      hi: "चिकन टिक्का"
+      ta: "சிக்கன் டிக்கா"
+      te: "చికెన్ టిక్కా"
+      bn: "চিকেন টিক্কা"
+    category: meat_fish_and_eggs
+    subcategory: grilled
+    regions: ["North India"]
+    dietary_tags: [gluten_free, dairy_free, nut_free, high_protein, halal]
+    allergens: []
+    preparation:
+      method: tandoor
+      food_state: cooked
+      homemade_or_restaurant: restaurant
+      description: "Marinated chicken pieces grilled in a tandoor. Yogurt and spice marination."
+    standard_serving:
+      description: "4-5 chicken tikka pieces"
+      weight_g: 150
+      piece_count: 5
+      size_details: "Boneless pieces, approximately 30g each"
+    nutrition_per_100g:
+      energy_kcal: 170
+      protein_g: 25.0
+      carbohydrate_g: 3.0
+      total_fat_g: 6.5
+      saturated_fat_g: 2.0
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 0.5
+      total_sugars_g: 1.5
+      added_sugars_g: null
+      sodium_mg: null
+      cholesterol_mg: null
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 255
+      protein_g: 37.5
+      carbohydrate_g: 4.5
+      total_fat_g: 9.8
+      saturated_fat_g: 3.0
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 0.8
+      total_sugars_g: 2.3
+      added_sugars_g: null
+      sodium_mg: null
+      cholesterol_mg: null
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    recipe: null
+    source_ids: ["USDA-FDC-2024"]
+    data_quality:
+      confidence: medium
+      method: estimated
+      is_estimated: true
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Based on grilled chicken breast data with marinade adjustments."
+    notes: "High protein, relatively low fat compared to curried preparations."
+
+  - id: chicken_biryani
+    schema_version: "1.0.0"
+    name: "Chicken Biryani"
+    alternate_names: ["Murg Biryani"]
+    local_names:
+      hi: "चिकन बिरयानी"
+      ta: "சிக்கன் பிரியாணி"
+      te: "చికెన్ బిర్యానీ"
+      bn: "মুর্গির বিরিয়ানি"
+      ml: "ചിക്കൻ ബിരിയാണി"
+    category: complete_meals
+    subcategory: rice_dish
+    regions: ["North India", "South India", "Hyderabad"]
+    dietary_tags: [gluten_free, nut_free, halal]
+    allergens: []
+    preparation:
+      method: pressure_cooked
+      food_state: cooked
+      homemade_or_restaurant: restaurant
+      description: "Fragrant rice layered with spiced chicken, cooked with saffron, ghee, and whole spices."
+    standard_serving:
+      description: "1 plate chicken biryani"
+      weight_g: 300
+      piece_count: null
+      size_details: "Standard restaurant plate"
+    nutrition_per_100g:
+      energy_kcal: 180
+      protein_g: 12.0
+      carbohydrate_g: 22.0
+      total_fat_g: 5.5
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 1.0
+      total_sugars_g: null
+      added_sugars_g: null
+      sodium_mg: null
+      cholesterol_mg: null
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 540
+      protein_g: 36.0
+      carbohydrate_g: 66.0
+      total_fat_g: 16.5
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 3.0
+      total_sugars_g: null
+      added_sugars_g: null
+      sodium_mg: null
+      cholesterol_mg: null
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    recipe:
+      is_recipe_based: true
+      ingredients:
+        - name: "Basmati rice (cooked)"
+          weight_g: 180
+          source_id: null
+        - name: "Chicken (bone-in)"
+          weight_g: 100
+          source_id: null
+        - name: "Yogurt"
+          weight_g: 20
+          source_id: null
+        - name: "Ghee/Oil"
+          weight_g: 10
+          source_id: null
+        - name: "Whole spices"
+          weight_g: 3
+          source_id: null
+        - name: "Saffron"
+          weight_g: 0.5
+          source_id: null
+      oil_used_g: 10
+      cooked_weight_g: 350
+      calculation_notes: "Typical chicken biryani recipe."
+    source_ids: ["desiutils-meals"]
+    data_quality:
+      confidence: medium
+      method: estimated
+      is_estimated: true
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Restaurant biryani uses more ghee/oil. Homemade version assumed."
+    notes: "Complete meal. Protein from chicken, carbs from rice."
+
+  - id: dal_chawal
+    schema_version: "1.0.0"
+    name: "Dal Chawal (Lentils and Rice)"
+    alternate_names: ["Dal Rice"]
+    local_names:
+      hi: "दाल चावल"
+      ta: "தால் சாதம்"
+      te: "దాల్ అన్నం"
+      bn: "ডাল ভাত"
+      ml: "ദാൽ ചോറ്"
+    category: complete_meals
+    subcategory: rice_and_lentils
+    regions: ["North India", "South India", "West India", "East India"]
+    dietary_tags: [vegetarian, vegan, gluten_free, nut_free, high_protein]
+    allergens: []
+    preparation:
+      method: boiled
+      food_state: cooked
+      homemade_or_restaurant: homemade
+      description: "Simple meal of cooked lentils (dal) served with steamed rice. Most common Indian meal."
+    standard_serving:
+      description: "1 bowl dal + 1 bowl rice"
+      weight_g: 300
+      piece_count: null
+      size_details: "150g dal + 150g rice"
+    nutrition_per_100g:
+      energy_kcal: 110
+      protein_g: 5.0
+      carbohydrate_g: 18.0
+      total_fat_g: 0.5
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 2.0
+      total_sugars_g: null
+      added_sugars_g: null
+      sodium_mg: null
+      cholesterol_mg: 0
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 330
+      protein_g: 15.0
+      carbohydrate_g: 54.0
+      total_fat_g: 1.5
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 6.0
+      total_sugars_g: null
+      added_sugars_g: null
+      sodium_mg: null
+      cholesterol_mg: 0
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    recipe:
+      is_recipe_based: true
+      ingredients:
+        - name: "Toor dal (cooked)"
+          weight_g: 150
+          source_id: null
+        - name: "White rice (cooked)"
+          weight_g: 150
+          source_id: null
+      oil_used_g: null
+      cooked_weight_g: 300
+      calculation_notes: "Combined dal and rice. Values per 100g of combined dish."
+    source_ids: ["desiutils-meals"]
+    data_quality:
+      confidence: high
+      method: calculated
+      is_estimated: false
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Simple combination of two foods. Nutrition varies with dal type."
+    notes: "Most common Indian meal. Complete protein when combined."

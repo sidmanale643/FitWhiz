@@ -1,0 +1,507 @@
+foods:
+  - id: plain_roti
+    schema_version: "1.0.0"
+    name: "Plain Roti (Chapati/Phulka)"
+    alternate_names: ["Chapati", "Phulka", "Roti"]
+    local_names:
+      hi: "रोटी / चपाती"
+      ta: "ரொட்டி"
+      te: "రొట్టె"
+      kn: "ರೊಟ್ಟಿ"
+      ml: "റൊട്ടി"
+    category: grains_and_staples
+    subcategory: flatbread
+    regions: ["North India", "South India", "West India", "East India"]
+    dietary_tags: [vegetarian, vegan, nut_free]
+    allergens: [gluten]
+    preparation:
+      method: pan_fried
+      food_state: cooked
+      homemade_or_restaurant: homemade
+      description: "Whole wheat flour dough rolled thin and cooked on a tava/griddle, then puffed over open flame."
+    standard_serving:
+      description: "1 medium roti"
+      weight_g: 40
+      piece_count: 1
+      size_details: "Approximately 15cm diameter"
+    nutrition_per_100g:
+      energy_kcal: 202
+      protein_g: 5.9
+      carbohydrate_g: 35.6
+      total_fat_g: 3.6
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 6.3
+      total_sugars_g: 1.0
+      added_sugars_g: null
+      sodium_mg: 1.2
+      cholesterol_mg: 0
+      calcium_mg: 17.2
+      iron_mg: 2.3
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 0
+      vitamin_b12_mcg: 0
+      folate_mcg: 5.8
+    nutrition_per_serving:
+      energy_kcal: 81
+      protein_g: 2.4
+      carbohydrate_g: 14.2
+      total_fat_g: 1.4
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 2.5
+      total_sugars_g: 0.4
+      added_sugars_g: null
+      sodium_mg: 0.5
+      cholesterol_mg: 0
+      calcium_mg: 6.9
+      iron_mg: 0.9
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 0
+      vitamin_b12_mcg: 0
+      folate_mcg: 2.3
+    recipe: null
+    source_ids: ["ICMR-NIN-IFCT-2017", "shellel-roti-data"]
+    data_quality:
+      confidence: high
+      method: authoritative
+      is_estimated: false
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Values for plain roti without ghee/butter."
+    notes: "Most commonly consumed bread in India. Whole wheat flour provides fiber."
+
+  - id: cooked_white_rice
+    schema_version: "1.0.0"
+    name: "Cooked White Rice"
+    alternate_names: ["Plain Rice", "Steamed Rice"]
+    local_names:
+      hi: "चावल"
+      ta: "சாதம்"
+      te: "అన్నం"
+      bn: "ভাত"
+      ml: "ചോറ്"
+    category: grains_and_staples
+    subcategory: rice
+    regions: ["North India", "South India", "West India", "East India"]
+    dietary_tags: [vegetarian, vegan, gluten_free, nut_free]
+    allergens: []
+    preparation:
+      method: boiled
+      food_state: cooked
+      homemade_or_restaurant: homemade
+      description: "White rice boiled in water until soft. No added fat or salt."
+    standard_serving:
+      description: "1 bowl cooked rice"
+      weight_g: 150
+      piece_count: null
+      size_details: "Standard katori/bowl"
+    nutrition_per_100g:
+      energy_kcal: 130
+      protein_g: 2.7
+      carbohydrate_g: 28.2
+      total_fat_g: 0.3
+      saturated_fat_g: 0.1
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: 0
+      fiber_g: 0.4
+      total_sugars_g: 0.1
+      added_sugars_g: 0
+      sodium_mg: 1
+      cholesterol_mg: 0
+      calcium_mg: 10
+      iron_mg: 1.2
+      magnesium_mg: null
+      phosphorus_mg: 43
+      potassium_mg: 35
+      zinc_mg: null
+      vitamin_a_mcg: 0
+      vitamin_c_mg: 0
+      vitamin_b12_mcg: 0
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 195
+      protein_g: 4.1
+      carbohydrate_g: 42.3
+      total_fat_g: 0.5
+      saturated_fat_g: 0.2
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: 0
+      fiber_g: 0.6
+      total_sugars_g: 0.2
+      added_sugars_g: 0
+      sodium_mg: 2
+      cholesterol_mg: 0
+      calcium_mg: 15
+      iron_mg: 1.8
+      magnesium_mg: null
+      phosphorus_mg: 65
+      potassium_mg: 53
+      zinc_mg: null
+      vitamin_a_mcg: 0
+      vitamin_c_mg: 0
+      vitamin_b12_mcg: 0
+      folate_mcg: null
+    recipe: null
+    source_ids: ["USDA-FDC-2024"]
+    data_quality:
+      confidence: high
+      method: authoritative
+      is_estimated: false
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "USDA data. Indian varieties may differ slightly."
+    notes: "Staple food across India. Lower in fiber than brown rice."
+
+  - id: plain_paratha
+    schema_version: "1.0.0"
+    name: "Plain Paratha"
+    alternate_names: ["Paratha", "Parantha"]
+    local_names:
+      hi: "पराठा"
+      ta: "பரோட்டா"
+      te: "పరాటా"
+      bn: "পরোটা"
+    category: grains_and_staples
+    subcategory: flatbread
+    regions: ["North India"]
+    dietary_tags: [vegetarian, nut_free]
+    allergens: [gluten, dairy]
+    preparation:
+      method: pan_fried
+      food_state: cooked
+      homemade_or_restaurant: homemade
+      description: "Whole wheat flatbread cooked with oil/ghee on a griddle. Thicker and richer than roti due to oil used in cooking."
+    standard_serving:
+      description: "1 medium paratha"
+      weight_g: 100
+      piece_count: 1
+      size_details: "Approximately 18-20cm diameter"
+    nutrition_per_100g:
+      energy_kcal: 298
+      protein_g: 5.1
+      carbohydrate_g: 30.7
+      total_fat_g: 16.9
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 5.4
+      total_sugars_g: 0.9
+      added_sugars_g: null
+      sodium_mg: 62.1
+      cholesterol_mg: null
+      calcium_mg: 14.8
+      iron_mg: 2.0
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 0
+      vitamin_b12_mcg: null
+      folate_mcg: 7.8
+    nutrition_per_serving:
+      energy_kcal: 298
+      protein_g: 5.1
+      carbohydrate_g: 30.7
+      total_fat_g: 16.9
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 5.4
+      total_sugars_g: 0.9
+      added_sugars_g: null
+      sodium_mg: 62.1
+      cholesterol_mg: null
+      calcium_mg: 14.8
+      iron_mg: 2.0
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 0
+      vitamin_b12_mcg: null
+      folate_mcg: 7.8
+    recipe: null
+    source_ids: ["ICMR-NIN-IFCT-2017", "shellel-paratha-data"]
+    data_quality:
+      confidence: high
+      method: authoritative
+      is_estimated: false
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Higher calorie than roti due to oil/ghee used in cooking."
+    notes: "Richer than roti. Fat content varies with amount of oil/ghee used."
+
+  - id: naan_plain
+    schema_version: "1.0.0"
+    name: "Naan (Plain)"
+    alternate_names: ["Plain Naan"]
+    local_names:
+      hi: "नान"
+      ta: "நான்"
+      te: "నాన్"
+      bn: "নান"
+    category: grains_and_staples
+    subcategory: flatbread
+    regions: ["North India"]
+    dietary_tags: [vegetarian, nut_free]
+    allergens: [gluten, dairy]
+    preparation:
+      method: tandoor
+      food_state: cooked
+      homemade_or_restaurant: restaurant
+      description: "Leavened white flour bread baked in a tandoor oven. Made from refined flour (maida), yogurt, and yeast."
+    standard_serving:
+      description: "1 piece naan"
+      weight_g: 90
+      piece_count: 1
+      size_details: "Standard restaurant naan"
+    nutrition_per_100g:
+      energy_kcal: 291
+      protein_g: 9.6
+      carbohydrate_g: 50.4
+      total_fat_g: 5.7
+      saturated_fat_g: 1.3
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: 0.04
+      fiber_g: 2.2
+      total_sugars_g: 3.5
+      added_sugars_g: null
+      sodium_mg: 418
+      cholesterol_mg: null
+      calcium_mg: 76
+      iron_mg: 2.9
+      magnesium_mg: null
+      phosphorus_mg: 90
+      potassium_mg: 113
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 0
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 262
+      protein_g: 8.6
+      carbohydrate_g: 45.4
+      total_fat_g: 5.1
+      saturated_fat_g: 1.2
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: 0.04
+      fiber_g: 2.0
+      total_sugars_g: 3.2
+      added_sugars_g: null
+      sodium_mg: 376
+      cholesterol_mg: null
+      calcium_mg: 68
+      iron_mg: 2.6
+      magnesium_mg: null
+      phosphorus_mg: 81
+      potassium_mg: 102
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 0
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    recipe: null
+    source_ids: ["USDA-FDC-2024"]
+    data_quality:
+      confidence: high
+      method: authoritative
+      is_estimated: false
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "USDA data for commercially prepared naan. Homemade may differ."
+    notes: "Made from refined flour (maida). Higher calories than roti."
+
+  - id: poori
+    schema_version: "1.0.0"
+    name: "Poori (Puri)"
+    alternate_names: ["Puri", "Deep-fried Wheat Bread"]
+    local_names:
+      hi: "पूरी"
+      ta: "பூரி"
+      te: "పూరి"
+      bn: "পুরি"
+      ml: "പൂരി"
+    category: grains_and_staples
+    subcategory: flatbread
+    regions: ["North India", "South India", "West India", "East India"]
+    dietary_tags: [vegetarian, nut_free]
+    allergens: [gluten]
+    preparation:
+      method: deep_fried
+      food_state: cooked
+      homemade_or_restaurant: homemade
+      description: "Whole wheat bread deep-fried until puffed and golden."
+    standard_serving:
+      description: "2 medium pooris"
+      weight_g: 80
+      piece_count: 2
+      size_details: "Each approximately 10-12cm diameter"
+    nutrition_per_100g:
+      energy_kcal: 296
+      protein_g: 7.5
+      carbohydrate_g: 46.7
+      total_fat_g: 9.4
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 4.7
+      total_sugars_g: 0.2
+      added_sugars_g: null
+      sodium_mg: 685
+      cholesterol_mg: null
+      calcium_mg: 28
+      iron_mg: 2.8
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: 161
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 0
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 237
+      protein_g: 6.0
+      carbohydrate_g: 37.4
+      total_fat_g: 7.5
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 3.8
+      total_sugars_g: 0.2
+      added_sugars_g: null
+      sodium_mg: 548
+      cholesterol_mg: null
+      calcium_mg: 22
+      iron_mg: 2.2
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: 129
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: 0
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    recipe: null
+    source_ids: ["fatsecret-poori", "nutriscan-poori"]
+    data_quality:
+      confidence: high
+      method: authoritative
+      is_estimated: false
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Deep-fried, higher in fat than roti."
+    notes: "Deep-fried bread. Higher calories and fat than roti. Occasional food."
+
+  - id: dalia_broken_wheat
+    schema_version: "1.0.0"
+    name: "Dalia (Broken Wheat Porridge)"
+    alternate_names: ["Broken Wheat", "Lapsi"]
+    local_names:
+      hi: "दलिया"
+      ta: "கோதுமை உடைத்த பருப்பு"
+      te: "గోధుమ పుక్కలి"
+      bn: "খেচুরি"
+    category: grains_and_staples
+    subcategory: porridge
+    regions: ["North India", "West India"]
+    dietary_tags: [vegetarian, vegan, nut_free, high_protein]
+    allergens: [gluten]
+    preparation:
+      method: boiled
+      food_state: cooked
+      homemade_or_restaurant: homemade
+      description: "Broken wheat cooked in water or milk. Light and nutritious porridge."
+    standard_serving:
+      description: "1 bowl cooked dalia"
+      weight_g: 200
+      piece_count: null
+      size_details: "Standard katori/bowl"
+    nutrition_per_100g:
+      energy_kcal: 125
+      protein_g: 3.5
+      carbohydrate_g: 23.0
+      total_fat_g: 2.0
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 3.0
+      total_sugars_g: null
+      added_sugars_g: null
+      sodium_mg: null
+      cholesterol_mg: 0
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    nutrition_per_serving:
+      energy_kcal: 250
+      protein_g: 7.0
+      carbohydrate_g: 46.0
+      total_fat_g: 4.0
+      saturated_fat_g: null
+      monounsaturated_fat_g: null
+      polyunsaturated_fat_g: null
+      trans_fat_g: null
+      fiber_g: 6.0
+      total_sugars_g: null
+      added_sugars_g: null
+      sodium_mg: null
+      cholesterol_mg: 0
+      calcium_mg: null
+      iron_mg: null
+      magnesium_mg: null
+      phosphorus_mg: null
+      potassium_mg: null
+      zinc_mg: null
+      vitamin_a_mcg: null
+      vitamin_c_mg: null
+      vitamin_b12_mcg: null
+      folate_mcg: null
+    recipe: null
+    source_ids: ["ICMR-NIN-IFCT-2017"]
+    data_quality:
+      confidence: medium
+      method: estimated
+      is_estimated: true
+      manually_reviewed: true
+      last_researched_at: "2026-07-10"
+      last_verified_at: "2026-07-10"
+      limitations: "Values estimated from raw broken wheat data with water absorption. Actual values depend on preparation."
+    notes: "Nutritious porridge. Good source of fiber. Can be made savory or sweet."
