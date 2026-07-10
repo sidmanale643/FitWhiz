@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f0e8" />
+    <title>FitWhiz — Your fitness, made simple</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/assets/app.css?v=20260710-10" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+          <a href="#dashboard" class="brand" aria-label="FitWhiz home">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 40 40"><path d="M13 27c4-2 9-6 13-14 2 8-1 16-8 18-3 1-6-1-8-3 7-1 10-4 12-8-3 4-6 6-9 7Z"/></svg>
+            </span>
+            <span class="brand-name">fitwhiz</span>
+          </a>
+          <button class="sidebar-toggle" id="sidebarToggle" type="button" aria-label="Collapse sidebar" aria-expanded="true">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 7-5 5 5 5"/></svg>
+          </button>
+        </div>
+
+        <nav class="main-nav" aria-label="Main navigation">
+          <p class="nav-label">Workspace</p>
+          <a href="#dashboard" class="nav-item active" data-page="dashboard" data-label="Dashboard" aria-label="Dashboard">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13h6V4H4v9Zm0 7h6v-4H4v4Zm10 0h6v-9h-6v9Zm0-16v4h6V4h-6Z"/></svg>
+            <span>Dashboard</span>
+          </a>
+          <a href="#coach" class="nav-item" data-page="coach" data-label="Ask FitWhiz" aria-label="Ask FitWhiz">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a7.7 7.7 0 0 1-8 7 9 9 0 0 1-2.1-.3L5 20l1-4.1A6.5 6.5 0 0 1 4 11c0-3.9 3.6-7 8-7s8 3.1 8 7Z"/></svg>
+            <span>Ask FitWhiz</span>
+            <span class="ai-pill">AI</span>
+          </a>
+          <a href="#nutrition" class="nav-item" data-page="nutrition" data-label="Nutrition" aria-label="Nutrition">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c-3.8 0-7-3.4-7-8.2C5 8.5 7.4 5 11.5 5c.1-1.4.8-2.5 2-3 .4 1.6.2 2.7-.5 3.4 3.6.8 6 3.4 6 7.4C19 17.6 15.8 21 12 21Z"/></svg>
+            <span>Nutrition</span>
+          </a>
+          <a href="#workouts" class="nav-item" data-page="workouts" data-label="Workouts" aria-label="Workouts">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8v8M3 10v4m15-6v8m3-6v4M6 12h12"/></svg>
+            <span>Workouts</span>
+          </a>
+
+          <p class="nav-label nav-label-spaced">Account</p>
+          <a href="#profile" class="nav-item" data-page="profile" data-label="Profile" aria-label="Profile">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm7 8a7 7 0 0 0-14 0"/></svg>
+            <span>Profile</span>
+          </a>
+          <a href="#settings" class="nav-item" data-page="settings" data-label="Settings" aria-label="Settings">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Zm7-3.5 2-1-2-3-2.2.5L15 6l.3-2h-3.6L12 6 9.2 7.5 7 7 5 10l2 1v3l-2 1 2 3 2.2-.5L12 19l-.3 2h3.6l-.3-2 1.8-1.5L19 18l2-3-2-1v-2Z"/></svg>
+            <span>Settings</span>
+          </a>
+        </nav>
+
+        <div class="sidebar-upgrade" id="profilePrompt">
+          <div class="upgrade-icon">✦</div>
+          <strong>Personalize your targets</strong>
+          <span>Add your profile to calculate calorie and macro goals.</span>
+          <button class="text-button" data-go="profile">Open profile →</button>
+        </div>
+
+        <div class="sidebar-user">
+          <div class="avatar" id="sidebarAvatar">FW</div>
+          <div><strong id="sidebarName">Local profile</strong><span>Stored on this device</span></div>
+        </div>
+      </aside>
+
+      <div class="main-area">
+        <button class="mobile-menu icon-button" id="menuButton" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar">
+          <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+
+        <main>
+          <section class="page active" id="dashboardPage" data-page-view="dashboard">
+            <div class="page-heading dashboard-heading">
+              <div>
+                <p class="eyebrow" id="dashboardDate">Today</p>
+                <h1><span id="dashboardGreeting">Your dashboard</span> <span>👋</span></h1>
+                <p>Everything here comes from your saved profile, meals, and workouts.</p>
+              </div>
+              <button class="primary-button" data-go="coach">
+                <svg viewBox="0 0 24 24"><path d="m12 3 1.4 4.1L17 9l-3.6 1.9L12 15l-1.4-4.1L7 9l3.6-1.9L12 3Z"/></svg>
+                Ask FitWhiz
+              </button>
+            </div>
+
+            <div class="metric-grid">
+              <article class="metric-card calories-card">
+                <div class="metric-top">
+                  <span class="metric-icon coral"><svg viewBox="0 0 24 24"><path d="M13 3c1 4-3 5-1 9 1-2 3-2 4-5 3 3 4 6 3 9a7 7 0 0 1-14-1c0-3 2-6 5-8 0 3 0 5 2 6-1-4 1-7 1-10Z"/></svg></span>
+                  <span class="trend neutral" id="calorieStatus">No target</span>
+                </div>
+                <div class="metric-value"><span id="todayCalories">0</span> <small>kcal</small></div>
+                <div class="metric-label">of <span id="calorieTargetLabel">—</span> daily goal</div>
+                <div class="progress-track"><span id="calorieProgress" style="width:0%"></span></div>
+                <div class="metric-foot"><span>Consumed</span><strong id="calorieRemaining">Set up your profile</strong></div>
+              </article>
+
+              <article class="metric-card">
+                <div class="metric-top">
+                  <span class="metric-icon lime"><svg viewBox="0 0 24 24"><path d="M5 18h14M7 15l2-5 3 3 3-7 2 9"/></svg></span>
+                  <span class="trend neutral" id="proteinStatus">No target</span>
+                </div>
+                <div class="metric-value"><span id="todayProtein">0</span> <small>g</small></div>
+                <div class="metric-label">of <span id="proteinTargetLabel">—</span>g protein target</div>
+                <div class="progress-track green"><span id="proteinProgress" style="width:0%"></span></div>
+                <div class="metric-foot"><span>Protein</span><strong id="proteinRemaining">Set up your profile</strong></div>
+              </article>
+
+              <article class="metric-card">
+                <div class="metric-top">
+                  <span class="metric-icon blue"><svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8m0-12.8L5.6 18.4"/></svg></span>
+                  <span class="trend neutral" id="weeklyWorkoutCount">0 in 7 days</span>
+                </div>
+                <div class="metric-value"><span id="todayWorkoutCount">0</span> <small>today</small></div>
+                <div class="metric-label">logged workouts</div>
+                <div class="metric-foot"><span>Activity</span><strong id="latestWorkoutName">Nothing logged today</strong></div>
+              </article>
+
+              <article class="metric-card">
+                <div class="metric-top">
+                  <span class="metric-icon purple"><svg viewBox="0 0 24 24"><path d="M7 4v16m10-16v16M4 8h16M4 16h16"/></svg></span>
+                  <span class="trend neutral" id="weightStatus">No measurement</span>
+                </div>
+                <div class="metric-value"><span id="latestWeight">—</span> <small>kg</small></div>
+                <div class="metric-label" id="weightGoalLabel">Add weight in your profile</div>
+                <div class="metric-foot"><span>Weight</span><strong id="weightRemaining">No goal set</strong></div>
+              </article>
+            </div>
+
+            <div class="dashboard-grid">
+              <article class="panel nutrition-panel">
+                <div class="panel-header">
+                  <div><p class="eyebrow">Nutrition</p><h2>Weekly calories</h2></div>
+                  <span class="select-button">Last 7 days</span>
+                </div>
+                <div class="chart-summary"><strong id="weeklyCalorieAverage">0</strong><span>daily average</span><span class="summary-up" id="weeklyLoggedDays">0 logged days</span></div>
+                <div class="bar-chart" id="calorieChart" aria-label="Weekly calorie intake bar chart">
+                  <div class="bars" id="weeklyCalorieBars"></div>
+                </div>
+                <div class="chart-legend"><span><i class="legend-consumed"></i>Consumed</span></div>
+              </article>
+
+              <article class="panel macros-panel">
+                <div class="panel-header">
+                  <div><p class="eyebrow">Today</p><h2>Macro balance</h2></div>
+                </div>
+                <div class="macro-donut-wrap">
+                  <div class="macro-donut" id="macroDonut" aria-label="0 percent of macros complete"><div><strong id="macroCompletion">0%</strong><span>complete</span></div></div>
+                </div>
+                <div class="macro-list">
+                  <div><i class="protein-dot"></i><span><strong>Protein</strong><small id="macroProtein">0 / —</small></span><b id="macroProteinPercent">—</b></div>
+                  <div><i class="carb-dot"></i><span><strong>Carbs</strong><small id="macroCarbs">0 / —</small></span><b id="macroCarbsPercent">—</b></div>
+                  <div><i class="fat-dot"></i><span><strong>Fats</strong><small id="macroFat">0 / —</small></span><b id="macroFatPercent">—</b></div>
+                </div>
+              </article>
+
+              <article class="panel meals-panel">
+                <div class="panel-header">
+                  <div><p class="eyebrow">Today</p><h2>Recent meals</h2></div>
+                  <button class="text-button" data-go="nutrition">View all <span>→</span></button>
+                </div>
+                <div class="meal-list" id="mealList"><p class="empty-log">No meals logged today.</p></div>
+                <button class="add-meal-button" data-open-log="meal"><span>+</span> Log a meal</button>
+              </article>
+
+              <article class="panel workout-panel">
+                <div class="panel-header">
+                  <div><p class="eyebrow">Today</p><h2>Logged workouts</h2></div>
+                </div>
+                <div class="workout-log-list" id="todayWorkoutList"><p class="empty-log">No workouts logged today.</p></div>
+                <button class="start-workout-button" data-open-log="workout">Log workout <span>→</span></button>
+              </article>
+            </div>
+
+            <div class="coach-insight">
+              <div class="insight-orb"><svg viewBox="0 0 24 24"><path d="m12 3 1.5 5L18 10l-4.5 2L12 17l-1.5-5L6 10l4.5-2L12 3Z"/></svg></div>
+              <div id="dashboardInsight"><span>FitWhiz setup</span><strong>Add your profile and first log</strong><p>Your dashboard will fill with calculated targets and real entries as you use FitWhiz.</p></div>
+              <button class="text-button light" data-go="coach">Talk about it <span>→</span></button>
+            </div>
+          </section>
+
+          <section class="page" id="coachPage" data-page-view="coach">
+            <div class="chat-layout">
+              <div class="chat-main">
+                <div class="chat-header">
+                  <div>
+                    <p class="eyebrow">Your personal coach</p>
+                    <h1>Ask FitWhiz</h1>
+                    <p>Nutrition, workouts, progress — it’s all connected.</p>
+                  </div>
+                  <div class="chat-header-actions">
+                    <button class="secondary-button history-button" id="chatHistoryButton" type="button" aria-expanded="false" aria-controls="chatHistoryPanel">
+                      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.7L4 8.6M4 4v4.6h4.6M12 8v4l2.8 1.8"/></svg>
+                      History
+                    </button>
+                    <button class="secondary-button" id="newChatButton" type="button"><span>＋</span> New chat</button>
+                  </div>
+                </div>
+
+                <aside class="chat-history-panel" id="chatHistoryPanel" aria-label="Conversation history" hidden>
+                  <div class="chat-history-heading"><div><p class="eyebrow">Saved chats</p><h2>Session history</h2></div><button id="closeChatHistory" type="button" aria-label="Close session history">×</button></div>
+                  <div class="chat-history-list" id="chatHistoryList"><p class="chat-history-state">Loading conversations…</p></div>
+                </aside>
+
+                <div class="conversation" id="conversation" aria-live="polite">
+                  <div class="message assistant-message">
+                    <div class="assistant-avatar"><svg viewBox="0 0 24 24"><path d="m12 3 1.5 5L18 10l-4.5 2L12 17l-1.5-5L6 10l4.5-2L12 3Z"/></svg></div>
+                    <div class="message-content">
+                      <div class="message-meta"><strong>FitWhiz</strong><span>Just now</span></div>
+                      <div class="message-bubble">
+                        <p>What would you like help with?</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="suggestion-chips" id="suggestionChips">
+                    <button>Help me plan a meal</button>
+                    <button>Help me plan a workout</button>
+                    <button>Explain my calorie and macro targets</button>
+                  </div>
+                </div>
+
+                <div class="chat-composer-wrap">
+                  <div class="chat-composer" id="chatComposer">
+                    <textarea id="chatInput" rows="1" placeholder="Ask about your food, training, or progress..."></textarea>
+                    <div class="composer-actions">
+                      <span></span>
+                      <button class="send-button" id="sendButton" aria-label="Send message"><svg viewBox="0 0 24 24"><path d="m5 12 14-7-5 14-2-6-7-1Z"/></svg></button>
+                    </div>
+                  </div>
+                  <p class="chat-disclaimer">FitWhiz provides general wellness guidance, not medical advice.</p>
+                </div>
+              </div>
+
+              <aside class="chat-context" id="chatContext" aria-labelledby="contextPanelTitle">
+                <div class="context-header">
+                  <h2 id="contextPanelTitle">Today at a glance</h2>
+                  <div class="context-header-actions">
+                    <span>Live</span>
+                    <button class="context-toggle" id="contextToggle" type="button" aria-expanded="true" aria-controls="contextPanelContent" aria-label="Collapse Today at a glance">
+                      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 7-5 5 5 5"/></svg>
+                    </button>
+                  </div>
+                </div>
+                <div id="contextPanelContent">
+                  <div class="context-ring-wrap">
+                    <div class="context-ring" id="contextCalorieRing"><div><strong id="contextCalories">0</strong><span id="contextCalorieTarget">No calorie target</span></div></div>
+                  </div>
+                  <div class="context-stat-grid">
+                    <div><span class="stat-dot protein-dot"></span><p><strong id="contextProtein">0g</strong><small>Protein</small></p></div>
+                    <div><span class="stat-dot carb-dot"></span><p><strong id="contextCarbs">0g</strong><small>Carbs</small></p></div>
+                    <div><span class="stat-dot fat-dot"></span><p><strong id="contextFat">0g</strong><small>Fats</small></p></div>
+                    <div><span class="stat-dot water-dot"></span><p><strong id="contextMeals">0</strong><small>Meals logged</small></p></div>
+                  </div>
+                  <div class="context-divider"></div>
+                  <div class="context-section">
+                    <div class="context-section-title"><h3>Logged today</h3><span id="contextWorkoutCount">0 workouts</span></div>
+                    <div id="contextRecentEntries"><p class="empty-log">No entries yet today.</p></div>
+                  </div>
+                  <div class="context-tip"><span>💡</span><p><strong>Live context</strong><span id="contextTipText">Add a profile to calculate targets, then log meals and workouts to populate this view.</span></p></div>
+                </div>
+              </aside>
+            </div>
+          </section>
+
+          <section class="page feature-page nutrition-page" id="nutritionPage" data-page-view="nutrition">
+            <div class="feature-heading nutrition-heading">
+              <div><p class="eyebrow">Daily nutrition</p><h1>Today’s meals</h1><p>Build your day one meal at a time and see where your energy is coming from.</p></div>
+              <div class="heading-actions"><button class="secondary-button" data-open-template="meal-plan">Meal plans</button><button class="primary-button" data-open-log="meal">＋ Add food</button></div>
+            </div>
+
+            <article class="nutrition-day-card">
+              <div class="nutrition-calorie-lead">
+                <span class="nutrition-day-label">Today</span>
+                <div><strong id="nutritionTodayCalories">0</strong><span>kcal</span></div>
+                <p id="nutritionCalorieMessage">Log your first meal to start the day.</p>
+                <div class="nutrition-goal-track"><i id="nutritionCalorieProgress"></i></div>
+                <small id="nutritionCalorieGoal">No calorie goal set</small>
+              </div>
+              <div class="nutrition-macro-summary">
+                <div class="protein"><span>Protein</span><strong id="nutritionTodayProtein">0g</strong><small id="nutritionProteinGoal">Daily total</small></div>
+                <div class="carbs"><span>Carbs</span><strong id="nutritionTodayCarbs">0g</strong><small id="nutritionCarbsGoal">Daily total</small></div>
+                <div class="fat"><span>Fat</span><strong id="nutritionTodayFat">0g</strong><small id="nutritionFatGoal">Daily total</small></div>
+              </div>
+            </article>
+
+            <section class="nutrition-section" aria-labelledby="mealBreakdownTitle">
+              <div class="nutrition-section-heading"><div><p class="eyebrow">Meal breakdown</p><h2 id="mealBreakdownTitle">What you’ve eaten today</h2></div><span id="nutritionMealCount">0 items logged</span></div>
+              <div class="meal-board" id="nutritionMealBoard"></div>
+            </section>
+
+            <div class="nutrition-lower-grid">
+              <article class="panel nutrition-history-panel">
+                <div class="panel-header"><div><p class="eyebrow">Weekly pattern</p><h2>How your meals add up</h2></div><span class="week-range">Last 7 days</span></div>
+                <div class="weekly-pattern-summary">
+                  <div><span>Daily average</span><strong id="weeklyPatternCalories">0 kcal</strong></div>
+                  <div><span>Protein average</span><strong id="weeklyPatternProtein">0g</strong></div>
+                  <div><span>Foods logged</span><strong id="weeklyPatternMeals">0</strong></div>
+                </div>
+                <div class="meal-pattern-legend" aria-label="Meal colors"><span class="breakfast">Breakfast</span><span class="lunch">Lunch</span><span class="dinner">Dinner</span><span class="snack">Snacks</span></div>
+                <div class="weekly-pattern-chart" id="nutritionWeeklyPattern" aria-label="Calories by meal for the last seven days"></div>
+              </article>
+              <article class="panel nutrition-template-panel">
+                <div class="panel-header"><div><p class="eyebrow">Shortcuts</p><h2>Saved meal plans</h2></div><button class="text-button" data-open-template="meal-plan">New plan ＋</button></div>
+                <div class="template-grid nutrition-template-grid" id="mealPlanTemplateList"><p class="empty-log">No meal plan templates yet.</p></div>
+              </article>
+            </div>
+          </section>
+
+          <section class="page workouts-page" id="workoutsPage" data-page-view="workouts">
+            <div class="workout-heading">
+              <div>
+                <p class="eyebrow">Training hub</p>
+                <h1>Keep your momentum going</h1>
+                <p>Plan less, train more, and keep every session in one place.</p>
+              </div>
+              <button class="secondary-button workout-template-button" data-open-template="workout">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16H6zM9 8h6M9 12h6M9 16h4"/></svg>
+                New routine
+              </button>
+            </div>
+
+            <section class="workout-hero" aria-labelledby="workoutWeekTitle">
+              <div class="workout-hero-copy">
+                <span class="workout-week-pill">Your week</span>
+                <h2 id="workoutWeekTitle">Make this session count.</h2>
+                <p id="workoutWeekMessage">Log a workout to start building your weekly rhythm.</p>
+                <div class="workout-hero-actions">
+                  <button class="workout-start-button" data-open-log="workout">
+                    <span class="workout-start-icon" aria-hidden="true">＋</span>
+                    Log a workout
+                    <span aria-hidden="true">→</span>
+                  </button>
+                  <button class="workout-hero-link" data-open-template="workout">Build a reusable routine</button>
+                </div>
+              </div>
+              <div class="workout-week-stats" aria-label="Training totals for the last seven days">
+                <article>
+                  <span class="workout-stat-icon count" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 8v8M3 10v4m15-6v8m3-6v4M6 12h12"/></svg></span>
+                  <p><strong id="workoutWeeklyCount">0</strong><small>Sessions</small></p>
+                </article>
+                <article>
+                  <span class="workout-stat-icon volume" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 19 19 5M8 5h11v11"/></svg></span>
+                  <p><strong id="workoutWeeklyVolume">0 kg</strong><small>Total volume</small></p>
+                </article>
+                <article>
+                  <span class="workout-stat-icon time" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 3h6"/></svg></span>
+                  <p><strong id="workoutWeeklyTime">0 min</strong><small>Training time</small></p>
+                </article>
+              </div>
+              <div class="workout-hero-orbit" aria-hidden="true"><span></span><span></span><span></span></div>
+            </section>
+
+            <div class="workout-content-grid">
+              <article class="panel workout-routines-panel">
+                <div class="workout-section-header">
+                  <div><p class="eyebrow">Ready when you are</p><h2>Saved routines</h2><p>Start with a familiar plan and adjust it as you go.</p></div>
+                  <button class="text-button" data-open-template="workout">New routine <span>＋</span></button>
+                </div>
+                <div class="template-grid workout-template-grid" id="workoutTemplateList"><p class="empty-log">No workout templates yet.</p></div>
+              </article>
+
+              <article class="panel workout-history-panel">
+                <div class="workout-section-header">
+                  <div><p class="eyebrow">Last 7 days</p><h2>Recent activity</h2><p>Your latest completed sessions.</p></div>
+                  <span class="workout-history-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 17 9 12l3 3 7-8M15 7h4v4"/></svg></span>
+                </div>
+                <div class="workout-log-list workout-history-list" id="workoutHistoryList"><p class="empty-log">No workouts logged yet.</p></div>
+                <button class="workout-history-action" data-open-log="workout"><span>＋</span> Log another workout</button>
+              </article>
+            </div>
+          </section>
+
+          <section class="page profile-page" id="profilePage" data-page-view="profile">
+            <div class="profile-intake">
+              <div class="profile-intake-heading"><p class="eyebrow">Personalize FitWhiz</p><h1>Your body, routine, and goal</h1><p>FitWhiz uses these details to estimate BMI, maintenance calories, and daily macro targets.</p></div>
+              <form id="profileForm" class="profile-form">
+                <fieldset><legend>About you</legend><div class="profile-grid">
+                  <label>Name <em>Optional</em><input name="display_name" autocomplete="name" maxlength="100" placeholder="Your name" /></label>
+                  <label>Age<input name="age_years" type="number" min="18" max="120" inputmode="numeric" placeholder="Years" required /></label>
+                  <label>Sex used for calorie estimate<select name="calculation_sex" required><option value="" disabled selected>Select one</option><option value="female">Female</option><option value="male">Male</option></select><small>Mifflin-St Jeor uses one of these two calculation constants.</small></label>
+                  <label>Height<div class="input-unit"><input name="height_cm" type="number" min="50" max="300" step="0.1" inputmode="decimal" placeholder="e.g. 175" required /><span>cm</span></div></label>
+                  <label>Current weight<div class="input-unit"><input name="current_weight_kg" type="number" min="20" max="500" step="0.1" inputmode="decimal" placeholder="e.g. 72" required /><span>kg</span></div></label>
+                  <label>Goal weight <em>Optional</em><div class="input-unit"><input name="goal_weight_kg" type="number" min="20" max="500" step="0.1" inputmode="decimal" placeholder="e.g. 68" /><span>kg</span></div></label>
+                </div></fieldset>
+                <fieldset><legend>Goals and routine</legend><div class="profile-grid">
+                  <label>Main goal<select name="main_goal" required><option value="" disabled selected>Select a goal</option><option value="Lose fat">Lose fat</option><option value="Build muscle">Build muscle</option><option value="Maintain weight">Maintain weight</option><option value="Improve fitness">Improve fitness</option><option value="Improve strength">Improve strength</option><option value="Improve health">Improve health</option></select></label>
+                  <label>Activity level<select name="activity_level" required><option value="" disabled selected>Select your usual activity</option><option value="sedentary">Sedentary</option><option value="light">Light</option><option value="moderate">Moderate</option><option value="very_active">Very active</option></select></label>
+                  <label class="profile-wide goal-rate-control">Weekly weight goal <output id="goalRateOutput" for="weeklyWeightChange">Maintain weight</output><input id="weeklyWeightChange" name="weekly_weight_change_kg" type="range" min="-0.5" max="0.5" step="0.25" value="0" /><span class="range-labels"><span>Lose 0.5 kg</span><span>Maintain</span><span>Gain 0.5 kg</span></span><small>A faster rate changes calories more sharply. Start conservatively and review progress after 2–4 weeks.</small></label>
+                </div></fieldset>
+                <fieldset><legend>Food, training, and wellbeing</legend><div class="profile-grid">
+                  <label>Diet preferences <em>Optional</em><input name="dietary_preferences" placeholder="e.g. vegetarian, halal" /></label>
+                  <label>Available equipment <em>Optional</em><input name="equipment" placeholder="e.g. gym, dumbbells" /></label>
+                  <label class="profile-wide">Allergies or foods to avoid <em>Optional</em><textarea name="allergies" rows="2" placeholder="Separate items with commas."></textarea></label>
+                  <label class="profile-wide">Injuries or movement limits <em>Optional</em><textarea name="injuries" rows="2" placeholder="Separate items with commas."></textarea></label>
+                </div></fieldset>
+                <div class="profile-form-footer"><p>These values are estimates, not medical advice. Your saved target will appear on the dashboard.</p><button class="primary-button" id="saveProfileButton" type="submit">Calculate and save <span>→</span></button></div>
+              </form>
+              <section class="target-results" id="targetResults" hidden aria-live="polite">
+                <div class="target-results-heading"><div><p class="eyebrow">Your daily starting point</p><h2>Calculated targets</h2></div><span id="resultGoalBadge">Maintain</span></div>
+                <div class="target-result-grid">
+                  <article><span>BMI</span><strong id="resultBmi">—</strong><small id="resultBmiCategory">Screening estimate</small></article>
+                  <article><span>Daily calories</span><strong id="resultCalories">—</strong><small id="resultMaintenance">Maintenance —</small></article>
+                  <article><span>Protein</span><strong id="resultProtein">—</strong><small>grams per day</small></article>
+                  <article><span>Carbohydrates</span><strong id="resultCarbs">—</strong><small>grams per day</small></article>
+                  <article><span>Fat</span><strong id="resultFat">—</strong><small>grams per day</small></article>
+                </div>
+                <p class="target-note" id="targetNote"></p>
+              </section>
+            </div>
+          </section>
+          <section class="page simple-page" id="settingsPage" data-page-view="settings"><div class="empty-state"><span>⚙</span><h1>Settings</h1><p>Your profile contains the preferences and calculated targets currently supported by FitWhiz.</p><button class="primary-button" data-go="profile">Edit profile</button></div></section>
+        </main>
+      </div>
+    </div>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <div class="log-modal" id="mealModal" aria-hidden="true">
+      <div class="log-dialog" role="dialog" aria-modal="true" aria-labelledby="mealLogTitle">
+        <button class="modal-close" type="button" data-close-log aria-label="Close">×</button>
+        <p class="eyebrow">Nutrition journal</p><h2 id="mealLogTitle">Add food</h2><p class="log-intro">Choose where this food belongs, then add its nutrition.</p>
+        <form id="mealForm" class="log-form">
+          <fieldset class="meal-type-picker">
+            <legend>Which meal?</legend>
+            <label><input type="radio" name="meal_type" value="breakfast" checked /><span><b>☀</b>Breakfast</span></label>
+            <label><input type="radio" name="meal_type" value="lunch" /><span><b>◒</b>Lunch</span></label>
+            <label><input type="radio" name="meal_type" value="dinner" /><span><b>☾</b>Dinner</span></label>
+            <label><input type="radio" name="meal_type" value="snack" /><span><b>✦</b>Snack</span></label>
+          </fieldset>
+          <div class="food-search-field">
+            <label for="mealFoodName">Food name</label>
+            <input id="mealFoodName" name="name" required maxlength="200" placeholder="Search or enter your own" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="foodOptions" autocomplete="off" />
+            <div class="food-options" id="foodOptions" role="listbox" hidden></div>
+          </div>
+          <div class="log-grid three"><label>Amount<input name="quantity" type="number" min="0.01" step="0.01" value="1" required /></label><label>Unit<input name="unit" value="serving" required maxlength="30" /></label><label>When<input name="eaten_at" type="datetime-local" required /></label></div>
+          <h3>Nutrition for this amount</h3><div class="log-grid four"><label>Calories<input name="calories" type="number" min="0" step="0.1" required /></label><label>Protein (g)<input name="protein_g" type="number" min="0" step="0.1" value="0" required /></label><label>Carbs (g)<input name="carbs_g" type="number" min="0" step="0.1" value="0" required /></label><label>Fat (g)<input name="fat_g" type="number" min="0" step="0.1" value="0" required /></label></div>
+          <button class="primary-button" type="submit">Save meal</button>
+        </form>
+      </div>
+    </div>
+    <div class="log-modal" id="workoutModal" aria-hidden="true">
+      <div class="log-dialog wide-dialog" role="dialog" aria-modal="true" aria-labelledby="workoutLogTitle">
+        <button class="modal-close" type="button" data-close-log aria-label="Close">×</button>
+        <p class="eyebrow">Manual entry</p><h2 id="workoutLogTitle">Log a workout</h2><p class="log-intro">Name the session, then type at least 2 characters in Exercise to search.</p>
+        <form id="workoutForm" class="log-form">
+          <div class="log-grid"><label>Workout name <em>Session label</em><input name="name" required maxlength="200" placeholder="e.g. Upper body" /></label><label>Started<input name="started_at" type="datetime-local" required /></label></div>
+          <div id="exerciseRows"></div><button class="secondary-button add-exercise" type="button" id="addExercise">＋ Add exercise</button>
+          <label>Notes <em>Optional</em><textarea name="notes" rows="2" maxlength="2000" placeholder="How did it feel?"></textarea></label>
+          <button class="primary-button" type="submit">Save workout</button>
+        </form>
+      </div>
+    </div>
+    <div class="log-modal" id="workoutTemplateModal" aria-hidden="true">
+      <div class="log-dialog wide-dialog" role="dialog" aria-modal="true" aria-labelledby="workoutTemplateTitle">
+        <button class="modal-close" type="button" data-close-log aria-label="Close">×</button>
+        <p class="eyebrow">Reusable routine</p><h2 id="workoutTemplateTitle">Create workout template</h2><p class="log-intro">Save the exercises once. You can adjust the details each time you use it.</p>
+        <form id="workoutTemplateForm" class="log-form">
+          <label>Template name<input name="name" required maxlength="200" placeholder="e.g. Monday upper body" /></label>
+          <div id="templateExerciseRows"></div><button class="secondary-button add-exercise" type="button" id="addTemplateExercise">＋ Add exercise</button>
+          <label>Notes <em>Optional</em><textarea name="notes" rows="2" maxlength="2000" placeholder="Equipment, rest times, or progression notes"></textarea></label>
+          <button class="primary-button" type="submit">Save workout template</button>
+        </form>
+      </div>
+    </div>
+    <div class="log-modal" id="mealPlanTemplateModal" aria-hidden="true">
+      <div class="log-dialog wide-dialog" role="dialog" aria-modal="true" aria-labelledby="mealPlanTemplateTitle">
+        <button class="modal-close" type="button" data-close-log aria-label="Close">×</button>
+        <p class="eyebrow">Reusable nutrition</p><h2 id="mealPlanTemplateTitle">Create meal plan</h2><p class="log-intro">Add the meals and their nutrition. Each meal can be logged later with one click.</p>
+        <form id="mealPlanTemplateForm" class="log-form">
+          <label>Plan name<input name="name" required maxlength="200" placeholder="e.g. High-protein weekday" /></label>
+          <div id="mealPlanRows" class="meal-plan-editor"></div><button class="secondary-button add-exercise" type="button" id="addMealPlanItem">＋ Add meal</button>
+          <label>Notes <em>Optional</em><textarea name="notes" rows="2" maxlength="2000" placeholder="Prep notes or substitutions"></textarea></label>
+          <button class="primary-button" type="submit">Save meal plan</button>
+        </form>
+      </div>
+    </div>
+    <div class="log-modal" id="deleteConfirmModal" aria-hidden="true">
+      <div class="log-dialog confirm-dialog" role="alertdialog" aria-modal="true" aria-labelledby="deleteConfirmTitle" aria-describedby="deleteConfirmText">
+        <p class="eyebrow">Please confirm</p>
+        <h2 id="deleteConfirmTitle">Delete this template?</h2>
+        <p id="deleteConfirmText">This template will be permanently removed.</p>
+        <div class="confirm-actions">
+          <button class="secondary-button" type="button" id="cancelTemplateDelete">Keep template</button>
+          <button class="danger-button" type="button" id="confirmTemplateDelete">Delete template</button>
+        </div>
+      </div>
+    </div>
+    <div class="toast" id="toast" role="status"></div>
+    <script src="/assets/app.js?v=20260710-11"></script>
+  </body>
+</html>
