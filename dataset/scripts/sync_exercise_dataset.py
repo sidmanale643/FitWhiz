@@ -22,6 +22,7 @@ SOURCE_COMMIT = "118e4bd6b14da6df0e36605d7169b65db18389a4"
 EXPECTED_RECORDS = 1324
 DEFAULT_DATABASE = PROJECT_ROOT / "dataset/data/exercises/exercises.sqlite3"
 DEFAULT_MEDIA = PROJECT_ROOT / ".fitwhiz/exercises-media"
+CDN_BASE = "https://cdn.jsdelivr.net/gh"
 REQUIRED_FIELDS = {
     "id",
     "name",
@@ -235,6 +236,12 @@ def replace_directory(source: Path, destination: Path) -> None:
         shutil.rmtree(backup)
 
 
+def cdn_url(commit: str) -> str:
+    """Return the jsDelivr CDN base URL for this commit."""
+    short = commit[:7]
+    return f"{CDN_BASE}/{SOURCE_REPOSITORY}@{short}"
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--commit", default=SOURCE_COMMIT)
@@ -264,6 +271,11 @@ def main() -> None:
     print(f"Exercise database: {arguments.database}")
     if not arguments.metadata_only:
         print(f"Licensed local media: {arguments.media_dir}")
+
+    base = cdn_url(arguments.commit)
+    print(f"CDN URL: {base}")
+    print(f"Example: {base}/images/1.jpg")
+    print(f"Set FITWHIZ_EXERCISE_MEDIA_CDN_URL={base} to serve from CDN")
 
 
 if __name__ == "__main__":

@@ -22,11 +22,20 @@ def normalize(value: str) -> str:
 
 
 class ExerciseCatalogStore:
-    def __init__(self, database_path: str | Path, media_path: str | Path) -> None:
+    def __init__(
+        self,
+        database_path: str | Path,
+        media_path: str | Path,
+        *,
+        cdn_url: str | None = None,
+        supabase_cdn_url: str | None = None,
+    ) -> None:
         database_candidate = Path(database_path)
         media_candidate = Path(media_path)
         self.database_path = (database_candidate if database_candidate.is_absolute() else PROJECT_ROOT / database_candidate).resolve()
         self.media_path = (media_candidate if media_candidate.is_absolute() else PROJECT_ROOT / media_candidate).resolve()
+        self.cdn_url = cdn_url.rstrip("/") if cdn_url else None
+        self.supabase_cdn_url = supabase_cdn_url.rstrip("/") if supabase_cdn_url else None
 
     def _connect(self) -> sqlite3.Connection:
         if not self.database_path.is_file():
@@ -37,6 +46,10 @@ class ExerciseCatalogStore:
         return connection
 
     def _media_url(self, relative_path: str) -> str | None:
+        if self.supabase_cdn_url:
+            return f"{self.supabase_cdn_url}/{relative_path}"
+        if self.cdn_url:
+            return f"{self.cdn_url}/{relative_path}"
         target = (self.media_path / relative_path).resolve()
         if not target.is_relative_to(self.media_path) or not target.is_file():
             return None
