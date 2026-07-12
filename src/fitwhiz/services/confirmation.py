@@ -11,6 +11,7 @@ from fitwhiz.models.domain import (
     MeasurementDraft,
     PendingAction,
     ProfileDraft,
+    ProfileSetupPendingAction,
     TargetDraft,
     WorkoutDraft,
     PlanDraft,
@@ -95,6 +96,15 @@ class ConfirmationEngine:
             draft: TargetDraft=action.draft; item_id=uuid4(); conn.execute("UPDATE targets SET active=0 WHERE user_id=?",(str(user_id),)); conn.execute("INSERT INTO targets(id,user_id,values_json,active,created_at) VALUES (?,?,?,?,?)",(str(item_id),str(user_id),draft.model_dump_json(),1,self._now()))
         elif kind == "profile":
             draft: ProfileDraft=action.draft; item_id=user_id; conn.execute("UPDATE users SET profile_json=?,display_name=? WHERE id=?",(draft.model_dump_json(),draft.display_name,str(user_id)))
+        elif kind == "profile_setup":
+            action: ProfileSetupPendingAction
+            item_id = user_id
+            conn.execute("UPDATE users SET profile_json=?,display_name=? WHERE id=?", (action.profile.model_dump_json(), action.profile.display_name, str(user_id)))
+            conn.execute("UPDATE targets SET active=0 WHERE user_id=?", (str(user_id),))
+            target_id = uuid4()
+            conn.execute("INSERT INTO targets(id,user_id,values_json,active,created_at) VALUES (?,?,?,?,?)", (str(target_id), str(user_id), action.target.model_dump_json(), 1, self._now()))
+            measurement_id = uuid4()
+            conn.execute("INSERT INTO measurements(id,user_id,measured_on,values_json,created_at) VALUES (?,?,?,?,?)", (str(measurement_id), str(user_id), action.measured_on.isoformat(), json.dumps({"measured_on": action.measured_on.isoformat(), "weight_kg": action.profile.current_weight_kg}), self._now()))
         elif kind == "plan":
             draft: PlanDraft=action.draft; item_id=uuid4(); conn.execute("INSERT INTO plans(id,user_id,kind,title,content_json,created_at) VALUES (?,?,?,?,?,?)",(str(item_id),str(user_id),draft.kind,draft.title,json.dumps(draft.content),self._now()))
         else: raise ValueError(f"Unsupported pending action: {kind}")

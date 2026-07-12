@@ -4,17 +4,19 @@ from datetime import datetime
 from typing import Annotated, Literal
 from uuid import UUID, uuid4
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, ConfigDict, Field
 
 from fitwhiz.models.domain import (
     ActivityLevel,
     FoodDraft,
+    MealType,
     MealPlanTemplateDraft,
     PendingAction,
     ProfileDraft,
     WorkoutDraft,
     WorkoutTemplateDraft,
 )
+from fitwhiz.tools.questions import AskUserQuestionOutput
 
 
 class ChatRequest(BaseModel):
@@ -27,6 +29,10 @@ class ChatRequest(BaseModel):
 class ChatResponse(BaseModel):
     session_id: UUID
     message: str
+    question: AskUserQuestionOutput | None = Field(
+        default=None,
+        description="Structured answer controls for the question currently waiting for the user.",
+    )
     pending_action: PendingAction | None = None
     tool_calls: list[str] = Field(default_factory=list)
     data_changed: bool = False
@@ -159,6 +165,7 @@ class DashboardResponse(BaseModel):
     weekly_workout_count: int = 0
     weekly_training_seconds: int = 0
     weekly_volume_kg: float = 0
+    previous_weekly_volume_kg: float = 0
 
 
 class ProfileSetupRequest(BaseModel):
@@ -192,7 +199,31 @@ class ProfileTargetsResponse(BaseModel):
     note: str
 
 
-ManualMealRequest = FoodDraft
+class MemoryEditRequest(BaseModel):
+    statement: str = Field(min_length=1, max_length=500)
+    category: Literal[
+        "goals", "food_preferences", "workout_preferences", "constraints",
+        "recurring_difficulties", "successful_strategies", "current_experiments", "uncertain",
+    ]
+    version: int = Field(ge=1)
+
+
+class MemoryVersionRequest(BaseModel):
+    version: int = Field(ge=1)
+
+
+class ManualMealRequest(BaseModel):
+    """A catalog-backed meal entry whose nutrition is calculated server-side."""
+
+    model_config = ConfigDict(extra="forbid")
+
+    food_id: str = Field(min_length=1, max_length=200)
+    quantity: Annotated[float, Field(gt=0, le=100_000)]
+    unit: Literal["g", "serving"] = "serving"
+    meal_type: MealType | None = None
+    eaten_at: datetime | None = None
+
+
 ManualWorkoutRequest = WorkoutDraft
 
 

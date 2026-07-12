@@ -42,7 +42,7 @@ class FoodCatalogStore:
         with database.transaction() as connection:
             rows = connection.execute(
                 """
-                SELECT food_name,quantity,unit,nutrition_snapshot_json,eaten_at
+                SELECT catalog_food_id,food_name,quantity,unit,nutrition_snapshot_json,eaten_at
                 FROM meal_entries
                 WHERE user_id=? AND food_name IS NOT NULL
                 ORDER BY eaten_at DESC,id DESC
@@ -52,13 +52,15 @@ class FoodCatalogStore:
 
         by_name: dict[str, dict[str, object]] = {}
         for row in rows:
+            if row["catalog_food_id"] is None:
+                continue
             normalized_name = normalize(row["food_name"])
             if clean_query not in normalized_name:
                 continue
             if normalized_name not in by_name:
                 nutrition = json.loads(row["nutrition_snapshot_json"])
                 by_name[normalized_name] = {
-                    "id": None,
+                    "id": row["catalog_food_id"],
                     "name": row["food_name"],
                     "category": None,
                     "serving_description": f'{row["quantity"]:g} {row["unit"]}',

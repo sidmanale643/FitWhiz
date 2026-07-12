@@ -10,6 +10,7 @@ from pydantic import BaseModel
 class ToolAccess(StrEnum):
     READ = "read"
     WRITE = "write"
+    MEMORY = "memory"
 
 
 class ToolDefinition:

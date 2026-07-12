@@ -52,6 +52,152 @@ MIGRATIONS = [
     ALTER TABLE workout_exercises ADD COLUMN catalog_exercise_id TEXT;
     CREATE INDEX workout_exercises_by_catalog ON workout_exercises(user_id, catalog_exercise_id);
     """,
+    """
+    ALTER TABLE meal_entries ADD COLUMN catalog_food_id TEXT;
+    CREATE INDEX meal_entries_by_catalog ON meal_entries(user_id, catalog_food_id);
+    """,
+    """
+    CREATE TABLE telegram_accounts (
+        telegram_user_id TEXT PRIMARY KEY,
+        fitwhiz_user_id TEXT NOT NULL UNIQUE REFERENCES users(id),
+        authorized_at TEXT NOT NULL
+    );
+    CREATE TABLE telegram_chat_sessions (
+        chat_id TEXT PRIMARY KEY,
+        telegram_user_id TEXT NOT NULL REFERENCES telegram_accounts(telegram_user_id),
+        fitwhiz_user_id TEXT NOT NULL REFERENCES users(id),
+        session_id TEXT NOT NULL REFERENCES sessions(id),
+        updated_at TEXT NOT NULL
+    );
+    CREATE TABLE telegram_profile_flows (
+        telegram_user_id TEXT PRIMARY KEY REFERENCES telegram_accounts(telegram_user_id),
+        chat_id TEXT NOT NULL,
+        flow_id TEXT NOT NULL UNIQUE,
+        step TEXT NOT NULL,
+        draft_json TEXT NOT NULL,
+        updated_at TEXT NOT NULL
+    );
+    CREATE TABLE telegram_update_receipts (
+        update_id INTEGER PRIMARY KEY,
+        status TEXT NOT NULL CHECK(status IN ('processing','completed','failed')),
+        received_at TEXT NOT NULL,
+        completed_at TEXT
+    );
+    CREATE TABLE telegram_interactions (
+        interaction_key TEXT PRIMARY KEY,
+        telegram_user_id TEXT NOT NULL REFERENCES telegram_accounts(telegram_user_id),
+        chat_id TEXT NOT NULL,
+        payload_json TEXT NOT NULL,
+        created_at TEXT NOT NULL,
+        consumed_at TEXT
+    );
+    """,
+    """
+    CREATE TABLE memory_outbox (
+        id TEXT PRIMARY KEY,
+        operation TEXT NOT NULL CHECK(operation IN ('add','delete')),
+        user_id TEXT NOT NULL,
+        session_id TEXT,
+        container_tag TEXT NOT NULL,
+        custom_id TEXT NOT NULL,
+        idempotency_key TEXT,
+        payload_json TEXT NOT NULL,
+        status TEXT NOT NULL CHECK(status IN ('pending','processing','completed','failed')) DEFAULT 'pending',
+        attempts INTEGER NOT NULL DEFAULT 0,
+        next_attempt_at TEXT NOT NULL,
+        last_error TEXT,
+        created_at TEXT NOT NULL,
+        completed_at TEXT
+    );
+    CREATE UNIQUE INDEX memory_outbox_idempotency
+        ON memory_outbox(operation,custom_id,idempotency_key)
+        WHERE idempotency_key IS NOT NULL;
+    CREATE INDEX memory_outbox_pending
+        ON memory_outbox(status,next_attempt_at,created_at);
+
+    CREATE TABLE coaching_strategies (
+        id TEXT PRIMARY KEY,
+        user_id TEXT NOT NULL,
+        session_id TEXT NOT NULL,
+        situation TEXT NOT NULL,
+        strategy TEXT NOT NULL,
+        expected_sessions INTEGER NOT NULL,
+        evaluation_start TEXT NOT NULL,
+        evaluation_end TEXT NOT NULL,
+        status TEXT NOT NULL CHECK(status IN ('pending','supported','partial','inconclusive')) DEFAULT 'pending',
+        outcome_json TEXT,
+        created_at TEXT NOT NULL,
+        evaluated_at TEXT
+    );
+    CREATE INDEX coaching_strategies_due
+        ON coaching_strategies(user_id,status,evaluation_end);
+    """,
+    """
+    CREATE TABLE memory_claims (
+        id TEXT PRIMARY KEY,
+        user_id TEXT NOT NULL,
+        category TEXT NOT NULL CHECK(category IN ('goals','food_preferences','workout_preferences','constraints','recurring_difficulties','successful_strategies','current_experiments','uncertain')),
+        statement TEXT,
+        normalized_hash TEXT NOT NULL,
+        status TEXT NOT NULL CHECK(status IN ('active','retired','forgotten')) DEFAULT 'active',
+        rationale TEXT NOT NULL,
+        confidence TEXT NOT NULL CHECK(confidence IN ('high','medium','low')),
+        confidence_reason TEXT NOT NULL,
+        structured_key TEXT,
+        version INTEGER NOT NULL DEFAULT 1,
+        created_at TEXT NOT NULL,
+        updated_at TEXT NOT NULL,
+        retired_at TEXT,
+        forgotten_at TEXT
+    );
+    CREATE UNIQUE INDEX memory_claim_structured_key ON memory_claims(user_id,structured_key) WHERE structured_key IS NOT NULL;
+    CREATE INDEX memory_claims_for_user ON memory_claims(user_id,status,category,updated_at DESC);
+    CREATE INDEX memory_claim_dedupe ON memory_claims(user_id,normalized_hash,status);
+
+    CREATE TABLE memory_claim_sources (
+        id TEXT PRIMARY KEY,
+        claim_id TEXT NOT NULL REFERENCES memory_claims(id) ON DELETE CASCADE,
+        source_type TEXT NOT NULL,
+        source_id TEXT NOT NULL,
+        session_id TEXT,
+        message_id TEXT,
+        channel TEXT,
+        excerpt TEXT,
+        source_at TEXT NOT NULL,
+        UNIQUE(claim_id,source_type,source_id)
+    );
+    CREATE INDEX memory_sources_for_session ON memory_claim_sources(session_id,claim_id);
+
+    CREATE TABLE memory_extraction_jobs (
+        id TEXT PRIMARY KEY,
+        user_id TEXT NOT NULL,
+        session_id TEXT NOT NULL,
+        message_id TEXT NOT NULL,
+        status TEXT NOT NULL CHECK(status IN ('pending','processing','completed','failed')) DEFAULT 'pending',
+        attempts INTEGER NOT NULL DEFAULT 0,
+        last_error TEXT,
+        created_at TEXT NOT NULL,
+        completed_at TEXT,
+        UNIQUE(user_id,message_id)
+    );
+
+    CREATE TABLE memory_forget_tombstones (
+        id TEXT PRIMARY KEY,
+        user_id TEXT NOT NULL,
+        source_type TEXT NOT NULL,
+        source_id_hash TEXT NOT NULL,
+        content_hash TEXT NOT NULL,
+        created_at TEXT NOT NULL,
+        UNIQUE(user_id,source_type,source_id_hash,content_hash)
+    );
+    """,
+    """
+    CREATE TABLE memory_index_state (
+        user_id TEXT PRIMARY KEY,
+        status TEXT NOT NULL CHECK(status IN ('ready')),
+        updated_at TEXT NOT NULL
+    );
+    """,
 ]
 
 

@@ -28,17 +28,7 @@ class ProfileTargetService:
         self.database = database
 
     def save(self, user_id: UUID, setup: ProfileSetupRequest) -> ProfileTargetsResponse:
-        profile = ProfileDraft(**setup.model_dump())
-        result = self.calculate(profile)
-        target = TargetDraft(
-            calorie_target=result.target_calories,
-            protein_target_g=result.protein_g,
-            carbs_target_g=result.carbs_g,
-            fat_target_g=result.fat_g,
-            maintenance_calories=result.maintenance_calories,
-            weekly_weight_change_kg=profile.weekly_weight_change_kg,
-            weight_target_kg=profile.goal_weight_kg,
-        )
+        profile, result, target = self.prepare(setup)
         now = datetime.now(UTC).isoformat()
         with self.database.transaction() as conn:
             conn.execute(
@@ -68,6 +58,25 @@ class ProfileTargetService:
             result.target_calories,
         )
         return result
+
+    def prepare(self, setup: ProfileSetupRequest) -> tuple[ProfileDraft, ProfileTargetsResponse, TargetDraft]:
+        """Validate a profile and calculate its target without writing any user data."""
+        profile = ProfileDraft(**setup.model_dump())
+        result = self.calculate(profile)
+        target = self.target_for(profile, result)
+        return profile, result, target
+
+    @staticmethod
+    def target_for(profile: ProfileDraft, result: ProfileTargetsResponse) -> TargetDraft:
+        return TargetDraft(
+            calorie_target=result.target_calories,
+            protein_target_g=result.protein_g,
+            carbs_target_g=result.carbs_g,
+            fat_target_g=result.fat_g,
+            maintenance_calories=result.maintenance_calories,
+            weekly_weight_change_kg=profile.weekly_weight_change_kg,
+            weight_target_kg=profile.goal_weight_kg,
+        )
 
     def get(self, user_id: UUID) -> ProfileTargetsResponse | None:
         with self.database.transaction() as conn:

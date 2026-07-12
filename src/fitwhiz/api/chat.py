@@ -4,6 +4,7 @@ import logging
 from uuid import UUID, uuid5, NAMESPACE_URL
 
 from fastapi import APIRouter, HTTPException, Request
+from fastapi.responses import StreamingResponse
 
 from fitwhiz.models.api import (
     ChatRequest,
@@ -29,9 +30,24 @@ async def chat(payload: ChatRequest, request: Request) -> ChatResponse:
     return ChatResponse(
         session_id=result.session_id,
         message=result.message,
+        question=result.question,
         tool_calls=result.tool_calls,
         data_changed=result.data_changed,
     )
+
+
+@router.post("/chat/stream")
+async def chat_stream(payload: ChatRequest, request: Request) -> StreamingResponse:
+    async def event_generator():
+        async for event in request.app.state.agent.respond_stream(
+            LOCAL_USER_ID,
+            payload.message,
+            payload.session_id,
+            payload.client_message_id,
+        ):
+            yield event
+
+    return StreamingResponse(event_generator(), media_type="text/event-stream", headers={"Cache-Control": "no-cache", "Connection": "keep-alive", "X-Accel-Buffering": "no"})
 
 
 @router.get("/sessions", response_model=ChatSessionCollectionResponse)
@@ -93,6 +109,8 @@ def inspect_session(session_id: UUID, request: Request) -> ChatSessionDetailResp
 
 @router.delete("/sessions/{session_id}", status_code=204)
 def delete_session(session_id: UUID, request: Request) -> None:
+    request.app.state.memory.enqueue_session_deletion(LOCAL_USER_ID, session_id)
+    request.app.state.memory_ledger.delete_session_sources(LOCAL_USER_ID, session_id)
     with request.app.state.database.transaction() as conn:
         conn.execute("DELETE FROM messages WHERE user_id=? AND session_id=?",(str(LOCAL_USER_ID),str(session_id)))
         conn.execute("DELETE FROM tool_traces WHERE user_id=? AND session_id=?",(str(LOCAL_USER_ID),str(session_id)))

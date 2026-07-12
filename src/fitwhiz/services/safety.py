@@ -21,6 +21,7 @@ class SafetyPolicy:
 
     def validate_action(self, action: PendingAction, injuries: list[str] | None = None, allergies: list[str] | None = None) -> None:
         if action.kind == "target": self._target(action.draft)
+        if action.kind == "profile_setup": self._target(action.target)
         if action.kind == "workout": self._workout(action.draft, injuries or [])
 
     @staticmethod

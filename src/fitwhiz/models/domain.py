@@ -148,13 +148,22 @@ class ProfilePendingAction(BaseModel):
     draft: ProfileDraft
 
 
+class ProfileSetupPendingAction(BaseModel):
+    """An atomic profile, target, and initial-weight update."""
+
+    kind: Literal["profile_setup"] = "profile_setup"
+    profile: ProfileDraft
+    target: TargetDraft
+    measured_on: date
+
+
 class PlanPendingAction(BaseModel):
     kind: Literal["plan"] = "plan"
     draft: PlanDraft
 
 
 PendingAction = Annotated[
-    FoodPendingAction | WorkoutPendingAction | MeasurementPendingAction | PendingTargetAction | ProfilePendingAction | PlanPendingAction,
+    FoodPendingAction | WorkoutPendingAction | MeasurementPendingAction | PendingTargetAction | ProfilePendingAction | ProfileSetupPendingAction | PlanPendingAction,
     Field(discriminator="kind"),
 ]
 

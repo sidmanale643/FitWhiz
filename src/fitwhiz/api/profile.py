@@ -19,4 +19,6 @@ def get_profile(request: Request) -> ProfileTargetsResponse:
 
 @router.put("", response_model=ProfileTargetsResponse)
 def save_profile(payload: ProfileSetupRequest, request: Request) -> ProfileTargetsResponse:
-    return ProfileTargetService(request.app.state.database).save(LOCAL_USER_ID, payload)
+    result = ProfileTargetService(request.app.state.database).save(LOCAL_USER_ID, payload)
+    request.app.state.memory_ledger.sync_structured(LOCAL_USER_ID)
+    return result
